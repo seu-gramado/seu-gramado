@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Seu Gramado | grama em placas direto do produtor</title>
+<meta name="description" content="Grama esmeralda e outras variedades em placas, com entrega em todo o Brasil e pagamento só na entrega.">
+<!-- Prévia do link no WhatsApp. Depois de publicar, troque MEU-LINK pelo endereço do site -->
+<meta property="og:title" content="Seu Gramado">
+<meta property="og:description" content="O verde que valoriza o seu espaço. Grama em placas com entrega em todo o Brasil.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://MEU-LINK/">
+<meta property="og:image" content="https://MEU-LINK/midia/compartilhar.jpg">
+<link rel="icon" href="midia/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Herr+Von+Muellerhoff&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Paleta tirada do logo Seu Gramado, distribuída no lugar das cores do modelo Street */
+:root{
+  --off:#F6F1E4;      /* creme do logo, fundo claro */
+  --branco:#fff;
+  --verde:#108044;    /* esmeralda, faz o papel do azul do modelo */
+  --floresta:#183b23; /* verde-floresta, painéis escuros */
+  --ouro:#C9A961;     /* dourado do logo, detalhes */
+  --preto:#111;
+  --cinza:#6B6B6B;
+  --linha:#D9D5CC;
+  --anton:Anton,Impact,"Arial Narrow",sans-serif;
+  --assin:"Herr Von Muellerhoff",cursive;
+  --inter:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--off);color:var(--preto);font:15px/1.6 var(--inter);overflow-x:clip}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--ouro);outline-offset:3px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+.etq{font:600 12px/1.4 var(--inter);letter-spacing:.22em;text-transform:uppercase}
+.tit{font:400 clamp(30px,4.4vw,44px)/1 var(--anton);text-transform:uppercase;margin:0;letter-spacing:.01em}
+.cursiva{font-family:var(--assin);text-transform:none;font-weight:400;letter-spacing:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border:2px solid var(--preto);background:var(--preto);color:var(--off);font:700 12px/1 var(--inter);letter-spacing:.2em;text-transform:uppercase;text-decoration:none;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.contorno{background:transparent;color:var(--preto)}
+.btn.verde{background:var(--verde);border-color:var(--verde);color:#fff}
+.btn.claro{background:transparent;border-color:var(--off);color:var(--off)}
+/* lacunas listradas */
+.lacuna{position:relative;background:repeating-linear-gradient(135deg,#ebe6d8 0 12px,#e0dac9 12px 24px);color:var(--cinza);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:8px;padding:18px;font-size:13px;line-height:1.4}
+.lacuna svg{width:28px;height:28px;opacity:.6}
+.lacuna b{color:var(--preto);font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+/* faixas rolando */
+.faixa{border-block:2px solid var(--preto);background:var(--off);overflow:hidden;white-space:nowrap}
+.faixa.preta{background:var(--preto);border-color:var(--preto)}
+.faixa .trilho{display:inline-flex;animation:rola 38s linear infinite;padding:12px 0}
+.faixa span{font:400 22px/1 var(--anton);color:var(--verde);text-transform:uppercase;padding-right:28px;letter-spacing:.02em}
+.faixa.preta span{color:var(--off)}
+.faixa.marcas span{color:var(--floresta);font-size:20px}
+@keyframes rola{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.barra{height:6px;background:var(--preto)}
+.menu{position:sticky;top:0;z-index:40;background:var(--off);border-bottom:2px solid var(--preto)}
+.menu .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;min-height:62px;gap:16px}
+.menu nav{display:flex;gap:22px}
+.menu nav.dir{justify-content:flex-end}
+.menu nav a{text-decoration:none;font:600 12px/1 var(--inter);letter-spacing:.16em;text-transform:uppercase}
+.menu nav a:hover{color:var(--verde)}
+.logo-nome{font:400 26px/1 var(--anton);text-transform:uppercase;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo-nome img{width:34px;height:34px;border-radius:50%;object-fit:cover;border:1.5px solid var(--preto)}
+.abre{display:none;background:none;border:2px solid var(--preto);min-height:42px;padding:0 14px;font:700 12px/1 var(--inter);letter-spacing:.16em}
+.gaveta{display:none}
+@media(max-width:860px){
+  .menu .wrap{grid-template-columns:1fr auto}
+  .menu nav{display:none}.abre{display:block}
+  .gaveta.aberta{display:flex;flex-direction:column;border-top:2px solid var(--preto);background:var(--off)}
+  .gaveta a{padding:14px 32px;text-decoration:none;font:600 13px/1 var(--inter);letter-spacing:.16em;text-transform:uppercase;border-bottom:1px solid var(--linha)}
+}
+</style>
+<div class="barra"></div>
+<header class="menu">
+  <div class="wrap">
+    <nav aria-label="Seções"><a href="#sobre">Sobre nós</a><a href="#destaques">Destaques</a><a href="#nichos">Tipos de obra</a></nav>
+    <a class="logo-nome" href="#topo"><img src="midia/logo.png" alt=""><span data-d="nome"></span></a>
+    <nav class="dir" aria-label="Mais seções"><a href="#elogios">Clientes</a><a href="#contato">Contato</a></nav>
+    <button class="abre" type="button" aria-expanded="false" aria-controls="gaveta">Menu</button>
+  </div>
+  <div class="gaveta" id="gaveta"><a href="#sobre">Sobre nós</a><a href="#destaques">Destaques</a><a href="#nichos">Tipos de obra</a><a href="#elogios">Clientes</a><a href="#contato">Contato</a></div>
+</header>
+
+<style>
+.capa{position:relative;overflow:hidden;border-bottom:2px solid var(--preto)}
+.fantasma{position:absolute;left:-2vw;top:50%;transform:translateY(-50%);font:400 clamp(120px,22vw,300px)/.85 var(--anton);text-transform:uppercase;color:transparent;-webkit-text-stroke:1.5px #ddd6c4;white-space:nowrap;pointer-events:none;user-select:none}
+.capa .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:40px;align-items:end;min-height:min(640px,calc(100vh - 68px));padding-top:48px}
+.capa .txt{padding-bottom:56px}
+.kicker{display:inline-block;border-bottom:3px solid var(--preto);padding-bottom:10px;margin-bottom:22px}
+.nome-grande{position:relative;font:400 clamp(64px,9.5vw,128px)/.88 var(--anton);text-transform:uppercase;margin:0}
+.nome-grande .a{color:var(--verde);display:block}
+.nome-grande .b{color:var(--preto);display:block}
+.nome-bloco{position:relative;display:inline-block;padding-bottom:18px}
+.assinatura{position:absolute;right:-.6em;bottom:-.1em;font:400 clamp(48px,6vw,84px)/1 var(--assin);color:var(--preto);transform:rotate(-10deg);white-space:nowrap;pointer-events:none}
+.linha-nicho{margin:22px 0 6px;font-weight:600;font-size:16px}
+.frase{margin:0 0 6px;max-width:46ch;font-size:16px}
+.slogan{margin:0 0 22px;color:var(--cinza);font-size:15px}
+.provas{display:flex;flex-wrap:wrap;gap:12px 32px;margin:0 0 26px;padding:16px 0;border-block:1px solid var(--linha)}
+.provas div{display:flex;flex-direction:column}
+.provas b{font:400 30px/1 var(--anton);color:var(--verde)}
+.provas span{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--cinza);margin-top:6px}
+.botoes{display:flex;flex-wrap:wrap;gap:12px}
+.foto-capa{position:relative;align-self:end;height:min(600px,calc(100vh - 116px))}
+.foto-capa img,.foto-capa .lacuna{width:100%;height:100%;object-fit:cover;border:2px solid var(--preto);border-bottom:0}
+/* etiqueta de roupa */
+.etiqueta{position:absolute;top:26px;left:-34px;z-index:2;width:128px;padding:30px 12px 16px;background:var(--verde);color:#fff;text-align:center;transform:rotate(-8deg);clip-path:polygon(18% 0,82% 0,100% 12%,100% 100%,0 100%,0 12%);box-shadow:0 10px 20px rgba(0,0,0,.18)}
+.etiqueta::before{content:"";position:absolute;inset:7px;border:1.5px dashed rgba(255,255,255,.85);clip-path:inherit}
+.etiqueta::after{content:"";position:absolute;top:11px;left:50%;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:var(--off);box-shadow:inset 0 0 0 2px rgba(0,0,0,.25)}
+.etiqueta b{display:block;font:400 32px/1 var(--anton);letter-spacing:.02em}
+.etiqueta small{display:block;margin-top:6px;font:700 9.5px/1.3 var(--inter);letter-spacing:.14em}
+@media(max-width:860px){
+  .capa .wrap{grid-template-columns:minmax(0,1fr);min-height:0;gap:28px;padding-top:32px}
+  .capa .txt{padding-bottom:0}
+  .foto-capa{height:auto;aspect-ratio:4/5;max-height:560px;margin-left:24px}
+  .assinatura{right:0}
+}
+</style>
+<section class="capa" id="topo">
+  <div class="fantasma" aria-hidden="true" data-d="nome"></div>
+  <div class="wrap">
+    <div class="txt">
+      <p class="etq kicker" data-d="kicker"></p>
+      <div class="nome-bloco"><h1 class="nome-grande"><span class="a" id="nomeA"></span><span class="b" id="nomeB"></span></h1>
+      <span class="assinatura" aria-hidden="true" data-d="nome"></span></div>
+      <p class="linha-nicho" id="linhaNicho"></p>
+      <p class="frase" data-d="frase"></p>
+      <p class="slogan" data-d="slogan"></p>
+      <div class="provas" id="provasCapa"></div>
+      <div class="botoes"><a class="btn" href="#destaques">Ver nossos gramados</a><a class="btn contorno" href="#contato">Falar com a gente</a></div>
+    </div>
+    <div class="foto-capa">
+      <div class="etiqueta" aria-hidden="true"><b id="etqG"></b><small id="etqP"></small></div>
+      <div id="fotoCapa"></div>
+    </div>
+  </div>
+</section>
+<div class="faixa" aria-hidden="true"><div class="trilho" id="faixa1"></div></div>
+
+<style>
+.sobre{padding:72px 0}
+.sobre .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:20px}
+.painel{border:2px solid var(--preto);padding:36px}
+.painel.cinza{background:#ebe6d8;display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:28px;align-items:start}
+.painel.cinza .tit{color:var(--verde);margin-bottom:16px}
+.painel.cinza p{margin:0 0 12px;font-size:15px}
+.nums{display:flex;flex-wrap:wrap;gap:16px 28px;margin-top:20px}
+.nums b{display:block;font:400 38px/1 var(--anton);color:var(--verde)}
+.nums span{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--cinza)}
+.foto-sobre img,.foto-sobre .lacuna{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:18px;border:2px solid var(--preto)}
+.painel.verde{background:var(--floresta);color:var(--off);border-color:var(--floresta);display:flex;flex-direction:column}
+.painel.verde .tit{color:#fff;margin-bottom:26px}
+.difs{list-style:none;margin:0 0 28px;padding:0 0 0 22px;position:relative;display:flex;flex-direction:column;gap:16px}
+.difs::before{content:"";position:absolute;left:6px;top:10px;bottom:10px;width:2px;background:rgba(246,241,228,.45)}
+.difs li{position:relative;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:12px 18px;font-size:15px}
+.difs li::before{content:"";position:absolute;left:-21px;top:50%;width:12px;height:12px;margin-top:-6px;border-radius:50%;background:var(--ouro)}
+.selo{margin-top:auto;border:1.5px solid #fff;padding:12px 16px;font-size:13px;letter-spacing:.06em}
+@media(max-width:960px){.sobre .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.painel{padding:24px}.painel.cinza{grid-template-columns:minmax(0,1fr)}.foto-sobre{max-width:300px}}
+</style>
+<section class="sobre" id="sobre">
+  <div class="wrap">
+    <div class="painel cinza">
+      <div>
+        <h2 class="tit">Sobre nós</h2>
+        <div id="sobreTexto"></div>
+        <div class="nums" id="provasSobre"></div>
+      </div>
+      <div class="foto-sobre" id="fotoSobre"></div>
+    </div>
+    <div class="painel verde">
+      <h2 class="tit">A gente entrega</h2>
+      <ul class="difs" id="difs"></ul>
+      <p class="selo" id="selo"></p>
+    </div>
+  </div>
+</section>
+<div class="faixa marcas" aria-label="Gramas que trabalhamos"><div class="trilho" id="faixaMarcas"></div></div>
+
+<style>
+.destaques{background:var(--verde);padding:72px 0;border-block:2px solid var(--preto)}
+.destaques .topo{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px;margin-bottom:28px;color:#fff}
+.destaques .topo p{margin:0;max-width:42ch;font-size:15px;color:#eaf4ee}
+.grade{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) minmax(0,1fr) 110px;gap:16px;align-items:start}
+.card{background:var(--off);border:2px solid var(--preto);padding:12px;display:flex;flex-direction:column;gap:10px}
+.card .rot{font:400 18px/1 var(--anton);text-transform:uppercase}
+.card.forte .rot{color:var(--verde)}
+.midia{position:relative;aspect-ratio:9/16;background:#000;overflow:hidden;cursor:pointer}
+.midia video,.midia img{width:100%;height:100%;object-fit:cover}
+.midia.vazio{cursor:default}
+.midia .pendente{position:absolute;left:8px;right:8px;bottom:8px;background:repeating-linear-gradient(135deg,#ebe6d8 0 10px,#e0dac9 10px 20px);color:var(--preto);font-size:12px;line-height:1.35;padding:8px 10px;text-align:center}
+.midia .play{position:absolute;left:50%;top:50%;width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:50%;background:rgba(0,0,0,.55);display:grid;place-items:center}
+.res{position:absolute;top:10px;left:10px;background:var(--ouro);color:var(--preto);font:700 12px/1 var(--inter);letter-spacing:.1em;text-transform:uppercase;padding:7px 10px}
+.card h3{margin:0;font-size:15px;line-height:1.3}
+.card .meta{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--cinza)}
+.vertical{align-self:stretch;border:2px solid var(--preto);background:var(--off);display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:18px 0;overflow:hidden}
+.vertical b{writing-mode:vertical-rl;transform:rotate(180deg);font:400 56px/1 var(--anton);color:var(--verde);text-transform:uppercase;white-space:nowrap}
+.vertical span{font:400 40px/1 var(--assin);transform:rotate(-10deg)}
+@media(max-width:960px){.grade{grid-template-columns:repeat(3,minmax(0,1fr))}.vertical{display:none}}
+@media(max-width:520px){.grade{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:0 -16px;padding:0 16px 8px}.grade .card{flex:0 0 78%;scroll-snap-align:center}}
+</style>
+<section class="destaques" id="destaques">
+  <div class="wrap">
+    <div class="topo"><h2 class="tit">Destaques</h2><p>Os melhores na frente. Toque para ver em tela cheia.</p></div>
+    <div class="grade" id="grade"></div>
+  </div>
+</section>
+
+<div class="faixa preta" aria-hidden="true"><div class="trilho" id="faixa2"></div></div>
+<style>
+.nichos{padding:72px 0}
+.nichos .tit{margin-bottom:24px}
+.nichos .tit .cursiva{color:var(--verde);font-size:1.3em;margin-left:8px}
+.abas{display:flex;flex-wrap:wrap;margin-bottom:24px}
+.aba{min-height:48px;padding:0 20px;border:2px solid var(--preto);margin:0 -2px -2px 0;background:var(--off);font:700 12px/1 var(--inter);letter-spacing:.16em;text-transform:uppercase}
+.aba[aria-selected=true]{background:var(--preto);color:var(--off)}
+.aviso{font-size:13px;color:var(--cinza);border-left:3px solid var(--ouro);padding:6px 12px;margin:0 0 18px}
+.lista{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.item .midia{border:2px solid var(--preto)}
+.item .lacuna{aspect-ratio:9/16;border:2px solid var(--preto)}
+.legenda{display:flex;justify-content:space-between;font:400 16px/1 var(--anton);text-transform:uppercase;margin-top:8px}
+.legenda span:last-child{color:var(--verde)}
+@media(max-width:860px){.lista{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="nichos" id="nichos">
+  <div class="wrap">
+    <h2 class="tit">Tipos de obra<span class="cursiva">prova</span></h2>
+    <div class="abas" role="tablist" id="abas"></div>
+    <div id="painelNicho" role="tabpanel"></div>
+  </div>
+</section>
+
+<style>
+.elogios{background:var(--preto);color:var(--off);padding:72px 0}
+.elogios .tit{color:#fff;margin-bottom:36px}
+.elogios .tit .cursiva{color:var(--ouro);font-size:1.3em;margin-left:8px}
+.deps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.dep{padding:0 28px;border-left:1px solid #3a3a3a}
+.dep:first-child{padding-left:0;border-left:0}
+.dep blockquote{margin:0 0 16px;font-size:16px;line-height:1.55}
+.dep b{display:block;font:400 20px/1.1 var(--anton);text-transform:uppercase;color:#fff}
+.dep small{color:#b9b5aa;font-size:13px}
+.dep .lacuna{min-height:170px;background:repeating-linear-gradient(135deg,#1f1f1f 0 12px,#262626 12px 24px);color:#b9b5aa;border:1px dashed #555}
+.dep .lacuna b{color:#fff;font:700 12px/1.3 var(--inter);letter-spacing:.14em}
+.marcas-lista{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:48px;padding-top:24px;border-top:1px solid #3a3a3a}
+.marcas-lista span{font:400 26px/1.2 var(--anton);color:#8f8b82;text-transform:uppercase}
+.marcas-lista p{width:100%;margin:0 0 4px}
+@media(max-width:860px){.deps{grid-template-columns:minmax(0,1fr);gap:20px}.dep{padding:20px 0 0;border-left:0;border-top:1px solid #3a3a3a}.dep:first-child{border-top:0;padding-top:0}}
+</style>
+<section class="elogios" id="elogios">
+  <div class="wrap">
+    <h2 class="tit">O que os clientes falam<span class="cursiva">feedback</span></h2>
+    <div class="deps" id="deps"></div>
+    <div class="marcas-lista" id="marcasLista"><p class="etq">Gramas que trabalhamos</p></div>
+  </div>
+</section>
+
+<style>
+.contato{padding:80px 0 56px}
+.contato .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px}
+.chamado{position:relative;font:400 clamp(56px,8vw,104px)/.9 var(--anton);text-transform:uppercase;color:var(--verde);margin:0 0 18px;padding-top:24px}
+.chamado .cursiva{position:absolute;top:-6px;left:12px;font-size:.62em;color:var(--preto);transform:rotate(-8deg)}
+.contato .sub{font-size:16px;margin:0 0 24px;max-width:44ch}
+.form{display:grid;gap:12px;margin-top:28px;max-width:520px}
+.form label{display:flex;flex-direction:column;gap:4px;font:600 12px/1.3 var(--inter);letter-spacing:.14em;text-transform:uppercase}
+.form input{min-height:48px;border:2px solid var(--preto);background:var(--branco);padding:0 14px;font:16px var(--inter);letter-spacing:0;text-transform:none}
+.form .esconde{position:absolute;left:-9999px}
+.ok{font:400 28px/1.1 var(--anton);text-transform:uppercase;color:var(--verde)}
+.duvidas{list-style:none;margin:0;padding:0}
+.duvidas li{border-top:2px solid var(--preto);padding:16px 0}
+.duvidas b{display:block;font:400 20px/1.1 var(--anton);text-transform:uppercase;margin-bottom:6px}
+.duvidas p{margin:0;font-size:15px}
+.rodape{border-top:2px solid var(--preto);padding:22px 0 90px}
+.rodape .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font-size:13px}
+.rodape b{font:400 20px/1 var(--anton);text-transform:uppercase}
+@media(max-width:860px){.contato .wrap{grid-template-columns:minmax(0,1fr);gap:28px}}
+</style>
+<section class="contato" id="contato">
+  <div class="wrap">
+    <div>
+      <h2 class="chamado"><span class="cursiva">contato</span>Bora plantar junto?</h2>
+      <p class="sub">Manda a metragem e a cidade da entrega que a gente prepara o seu orçamento.</p>
+      <div class="botoes" id="botoesContato"></div>
+      <div id="formArea"></div>
+    </div>
+    <ul class="duvidas" id="duvidas" aria-label="Dúvidas frequentes"></ul>
+  </div>
+</section>
+<footer class="rodape"><div class="wrap"><b data-d="nome"></b><span id="rodapeTxt"></span></div></footer>
+
+<style>
+.flutua{position:fixed;right:16px;bottom:16px;z-index:50;width:54px;height:54px;border-radius:50%;background:var(--verde);color:#fff;display:grid;place-items:center;border:2px solid var(--preto);box-shadow:0 8px 18px rgba(0,0,0,.2)}
+.flutua svg{width:26px;height:26px}
+.player{position:fixed;inset:0;z-index:60;background:rgba(10,14,11,.88);display:flex;align-items:center;justify-content:center;padding:20px}
+.player[hidden]{display:none}
+.player video{max-height:88vh;max-width:min(92vw,500px);aspect-ratio:9/16;background:#000;border:2px solid var(--off)}
+.player .x{position:absolute;top:14px;right:14px;width:48px;height:48px;border-radius:50%;border:2px solid var(--off);background:transparent;color:var(--off);font-size:22px;line-height:1}
+@media(max-width:520px){.wrap{padding:0 16px}.sobre,.destaques,.nichos,.elogios{padding:52px 0}.contato{padding:56px 0 40px}.botoes .btn{flex:1 1 100%}.etiqueta{left:-14px;width:112px}}
+</style>
+<a class="flutua" id="flutua" target="_blank" rel="noopener" aria-label="Falar com a Seu Gramado"></a>
+<div class="player" id="player" hidden role="dialog" aria-modal="true" aria-label="Vídeo">
+  <button class="x" type="button" aria-label="Fechar">✕</button>
+  <video id="playerVideo" controls playsinline></video>
+</div>
+
+<script>
+// ===== Código do site. Para trocar textos, fotos e vídeos, mexa só no objeto DADOS, lá embaixo. =====
+function iniciar(){
+  const D = DADOS;
+  const $ = s => document.querySelector(s);
+  const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const slug = v => String(v || '').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+  const icone = {
+    foto:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-8 8"/></svg>',
+    video:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="m16 10 5-3v10l-5-3z"/></svg>',
+    frase:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5h16v11H8l-4 4z"/></svg>',
+    play:'<svg width="22" height="22" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg>',
+    zap:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3a.5.5 0 0 0 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3z"/></svg>',
+    mail:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>'
+  };
+  const lacuna = (tipo, titulo, dica) => `<div class="lacuna">${icone[tipo]}<b>${esc(titulo)}</b><span>${esc(dica)}</span></div>`;
+
+  // textos simples
+  document.querySelectorAll('[data-d]').forEach(el => { el.textContent = D[el.dataset.d] || ''; });
+  const [p1, ...resto] = D.nome.split(' ');
+  $('#nomeA').textContent = p1; $('#nomeB').textContent = resto.join(' ');
+  $('#linhaNicho').textContent = 'Grama em placas · ' + D.nichosResumo;
+  $('#etqG').textContent = D.etiqueta.grande; $('#etqP').textContent = D.etiqueta.pequeno;
+  $('#rodapeTxt').textContent = D.rodape;
+  const provas = D.provas.map(p => `<div><b>${esc(p.numero)}</b><span>${esc(p.rotulo)}</span></div>`).join('');
+  $('#provasCapa').innerHTML = provas; $('#provasSobre').innerHTML = provas;
+
+  // fotos
+  $('#fotoCapa').outerHTML = D.fotoCapa ? `<img src="${esc(D.fotoCapa)}" alt="Gramado em frente de casa">` : lacuna('foto','Foto da capa','Foto real de um gramado pronto, com luz natural. É a primeira impressão da marca');
+  $('#fotoSobre').innerHTML = D.fotoSobre ? `<img src="${esc(D.fotoSobre)}" alt="Placas de grama sendo plantadas" loading="lazy">` : lacuna('foto','Foto do dia a dia','Entrega, colheita ou plantio de verdade');
+  $('#sobreTexto').innerHTML = D.sobreTexto.map(t => `<p>${esc(t)}</p>`).join('');
+  $('#difs').innerHTML = D.diferenciais.map(t => `<li>${esc(t)}</li>`).join('');
+  $('#selo').textContent = '✦ ' + D.selo;
+
+  // faixas rolando (o texto se repete para o movimento ficar contínuo)
+  const faixa = itens => { const t = itens.map(i => `<span>/ ${esc(i)}</span>`).join(''); return t + t + t + t; };
+  $('#faixa1').innerHTML = faixa(D.faixa);
+  $('#faixa2').innerHTML = faixa(['Tipos de obra', 'Tipos de obra', 'Tipos de obra']);
+  $('#faixaMarcas').innerHTML = faixa(D.marcas);
+
+  // cartão de vídeo
+  const cartaoMidia = (v, lugar, primeiro) => {
+    if (v.video) {
+      const src = esc(v.video) + '#t=0.1';
+      const auto = primeiro ? ' muted autoplay loop playsinline data-auto' : ' muted loop playsinline';
+      return `<div class="midia" data-video="${esc(v.video)}" data-titulo="${esc(v.titulo)}" tabindex="0" role="button" aria-label="Ver vídeo ${esc(v.titulo)}">
+        <video src="${src}" preload="metadata"${auto}${v.capa ? ` poster="${esc(v.capa)}"` : ''}></video>
+        ${v.res ? `<span class="res">${esc(v.res)}</span>` : ''}${primeiro ? '' : `<span class="play">${icone.play}</span>`}</div>`;
+    }
+    if (v.capa) return `<div class="midia vazio"><img src="${esc(v.capa)}" alt="${esc(v.titulo)}" loading="lazy"><span class="pendente">Vídeo pendente · coloque em ${esc(lugar)}</span></div>`;
+    return `<div class="midia vazio">${lacuna('video','Vídeo vertical 9:16', 'Os melhores na frente, não os mais recentes. Arquivo em ' + lugar)}</div>`;
+  };
+
+  // destaques
+  const nomes = ['/ O mais forte', '/ Destaque 02', '/ Destaque 03'];
+  $('#grade').innerHTML = D.destaques.slice(0,3).map((v,i) => `<article class="card${i===0?' forte':''}">
+      <span class="rot">${nomes[i]}</span>${cartaoMidia(v, 'midia/destaques/' + (i+1) + '.mp4', i===0)}
+      <h3>${esc(v.titulo)}</h3><span class="meta">${esc(v.nicho)} · ${esc(v.formato)}</span></article>`).join('')
+    + `<div class="vertical" aria-hidden="true"><b>${esc(p1)}</b><span>verde</span></div>`;
+
+  // nichos em abas
+  const montarNicho = i => {
+    const n = D.nichos[i];
+    document.querySelectorAll('.aba').forEach((a,k) => a.setAttribute('aria-selected', k===i));
+    const pasta = 'midia/nichos/' + slug(n.nome) + '/';
+    const vids = n.videos.slice();
+    let html = vids.length < 3 ? `<p class="aviso">Mínimo 3 vídeos: com menos, tire o nicho. Coloque os vídeos em ${esc(pasta)}</p>` : '';
+    const cards = vids.map(v => cartaoMidia(v, pasta, false));
+    while (cards.length < 3) cards.push(cards.length === 0 && n.capa ? cartaoMidia({titulo:n.nome, capa:n.capa}, pasta, false) : `<div class="lacuna" style="aspect-ratio:9/16;border:2px solid #111">${icone.video}<b>Vídeo ${cards.length+1}</b><span>Vídeo vertical 9:16 em ${esc(pasta)}</span></div>`);
+    html += `<div class="lista">${cards.map((c,k) => `<div class="item">${c}<div class="legenda"><span>/ ${esc(n.nome)}</span><span>${String(k+1).padStart(2,'0')}</span></div></div>`).join('')}</div>`;
+    $('#painelNicho').innerHTML = html;
+    ligarVideos($('#painelNicho'));
+  };
+  $('#abas').innerHTML = D.nichos.map((n,i) => `<button class="aba" role="tab" type="button" data-i="${i}">${esc(n.nome)}</button>`).join('');
+  $('#abas').addEventListener('click', e => { const b = e.target.closest('.aba'); if (b) montarNicho(+b.dataset.i); });
+
+  // depoimentos: nunca inventar, mostra a lacuna
+  $('#deps').innerHTML = D.elogios.slice(0,3).map(e => e.texto
+    ? `<div class="dep"><blockquote>“${esc(e.texto)}”</blockquote><b>${esc(e.marca)}</b><small>${esc(e.detalhe)}</small></div>`
+    : `<div class="dep"><div class="lacuna">${icone.frase}<b>Depoimento</b><span>Cole aqui a frase ou o print real do cliente</span></div></div>`).join('');
+  $('#marcasLista').insertAdjacentHTML('beforeend', D.marcas.map(m => `<span>${esc(m)}</span>`).join(''));
+
+  // contato
+  const msg = D.mensagemPronta;
+  const zap = D.whatsapp ? 'https://wa.me/' + D.whatsapp.replace(/\D/g,'') + '?text=' + encodeURIComponent(msg) : '';
+  const mail = 'mailto:' + D.email + '?subject=' + encodeURIComponent('Orçamento de grama') + '&body=' + encodeURIComponent(msg);
+  const principal = zap || mail;
+  $('#botoesContato').innerHTML = `<a class="btn verde" href="${esc(principal)}" target="_blank" rel="noopener">${zap ? 'Chamar no WhatsApp' : 'Pedir orçamento por e-mail'}</a>`
+    + (D.instagram ? `<a class="btn contorno" href="https://instagram.com/${esc(D.instagram.replace('@',''))}" target="_blank" rel="noopener">Instagram</a>` : '');
+  const fl = $('#flutua'); fl.href = principal; fl.innerHTML = zap ? icone.zap : icone.mail;
+  $('#duvidas').innerHTML = D.duvidas.map(d => `<li><b>${esc(d.pergunta)}</b><p>${esc(d.resposta)}</p></li>`).join('');
+
+  // formulário (só aparece se DADOS.formspree estiver preenchido)
+  if (D.formspree) {
+    $('#formArea').innerHTML = `<form class="form" id="orc" novalidate>
+      <label>Nome<input name="nome" required autocomplete="name"></label>
+      <label>Cidade e CEP da entrega<input name="empresa" required></label>
+      <label>Metragem em m²<input name="produto" required inputmode="decimal"></label>
+      <label>Para quando precisa<input name="prazo" required></label>
+      <label>WhatsApp<input name="whatsapp" required inputmode="tel" autocomplete="tel"></label>
+      <input class="esconde" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Pedir orçamento</button><p class="erro" id="erro" hidden></p></form>`;
+    $('#orc').addEventListener('submit', async e => {
+      e.preventDefault(); const f = e.target;
+      if (!f.checkValidity()) { f.reportValidity(); return; }
+      const b = f.querySelector('button'); b.disabled = true; b.textContent = 'Enviando...';
+      try {
+        const r = await fetch(D.formspree, { method:'POST', body:new FormData(f), headers:{ Accept:'application/json' } });
+        if (!r.ok) throw new Error();
+        $('#formArea').innerHTML = '<p class="ok">Recebi! Te chamo em breve.</p>';
+      } catch {
+        b.disabled = false; b.textContent = 'Pedir orçamento';
+        const er = $('#erro'); er.hidden = false;
+        er.innerHTML = `Não deu para enviar agora. <a class="btn verde" href="${esc(principal)}" target="_blank" rel="noopener">Falar direto com a gente</a>`;
+      }
+    });
+  }
+
+  // player grande
+  const player = $('#player'), pv = $('#playerVideo');
+  const abrirPlayer = (src, titulo) => {
+    pv.src = src; player.hidden = false; pv.muted = false; pv.play().catch(() => {});
+    player.querySelector('.x').focus();
+    if (window.umami && typeof window.umami.track === 'function') {
+      try { window.umami.track(('video-' + slug(titulo)).slice(0,50)); } catch {}
+    }
+  };
+  const fecharPlayer = () => { pv.pause(); pv.removeAttribute('src'); pv.load(); player.hidden = true; };
+  player.addEventListener('click', e => { if (e.target === player || e.target.closest('.x')) fecharPlayer(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !player.hidden) fecharPlayer(); });
+
+  const toque = matchMedia('(hover: none)').matches;
+  const calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function ligarVideos(raiz){
+    raiz.querySelectorAll('.midia[data-video]').forEach(m => {
+      const v = m.querySelector('video');
+      m.addEventListener('click', () => abrirPlayer(m.dataset.video, m.dataset.titulo));
+      m.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); abrirPlayer(m.dataset.video, m.dataset.titulo); } });
+      if (!v.hasAttribute('data-auto') && !toque) {
+        m.addEventListener('mouseenter', () => v.play().catch(() => {}));
+        m.addEventListener('mouseleave', () => v.pause());
+      }
+    });
+    // só o primeiro destaque toca sozinho, sem som, quando aparece na tela
+    const auto = raiz.querySelector('video[data-auto]');
+    if (auto) {
+      auto.removeAttribute('autoplay'); auto.pause();
+      if (!calmo && 'IntersectionObserver' in window) {
+        const io = new IntersectionObserver(es => es.forEach(x => x.isIntersecting ? auto.play().catch(() => {}) : auto.pause()), { threshold:.4 });
+        io.observe(auto);
+      }
+    }
+  }
+  ligarVideos(document);
+
+  // abre na aba certa com ?c=nome-do-nicho
+  const pedido = new URLSearchParams(location.search).get('c');
+  const idx = pedido ? D.nichos.findIndex(n => slug(n.nome) === slug(pedido)) : -1;
+  montarNicho(idx >= 0 ? idx : 0);
+  if (idx >= 0) setTimeout(() => document.getElementById('nichos').scrollIntoView(), 60);
+
+  // menu do celular
+  const abre = $('.abre'), gav = $('#gaveta');
+  abre.addEventListener('click', () => { const a = gav.classList.toggle('aberta'); abre.setAttribute('aria-expanded', a); });
+  gav.addEventListener('click', e => { if (e.target.closest('a')) { gav.classList.remove('aberta'); abre.setAttribute('aria-expanded', 'false'); } });
+
+  // métricas Umami, criadas só se DADOS.umami tiver o ID
+  if (D.umami) {
+    const s = document.createElement('script');
+    s.src = 'https://cloud.umami.is/script.js'; s.defer = true; s.setAttribute('data-website-id', D.umami);
+    document.head.appendChild(s);
+  }
+}
+document.addEventListener('DOMContentLoaded', iniciar);
+</script>
+
+<script>
+// =====================================================================
+// DADOS DO SITE. Troque aqui e a página inteira se atualiza sozinha.
+// Deixe "" (vazio) no que ainda não tiver: o site mostra um espaço listrado com dica.
+// =====================================================================
+const DADOS = {
+  // Nome da marca. A primeira palavra fica verde e a segunda preta na capa
+  nome: "Seu Gramado",
+
+  // Instagram, sem o @
+  instagram: "seugramado",
+
+  // WhatsApp só com números, com 55 e DDD, ex. "5515999998888". Vazio = o botão vira e-mail
+  whatsapp: "",
+
+  // E-mail que recebe os pedidos quando não há WhatsApp
+  email: "seugramado@gmail.com",
+
+  // Endereço do site depois de publicado. Troque também MEU-LINK nas tags og do topo do arquivo
+  site: "",
+
+  // Link do formulário do Formspree, ex. "https://formspree.io/f/abcdwxyz". Vazio = sem formulário
+  formspree: "",
+
+  // ID do site no Umami (métricas de acesso e vídeos mais vistos). Vazio = sem métricas
+  umami: "",
+
+  // Linha que aparece abaixo do nome na capa
+  nichosResumo: "grama esmeralda, São Carlos e outras variedades · Itapetininga, SP",
+
+  // Frase do que a marca faz e o slogan
+  frase: "Nós vendemos grama com tradição, qualidade, comprometimento e um prazo curto de entrega!",
+  slogan: "O verde que valoriza o seu espaço.",
+
+  // Texto pequeno acima do nome, separado em três linhas por " / "
+  kicker: "Grama em placas / direto do produtor / pra o seu espaço",
+
+  // Os 3 números da capa e do Sobre nós
+  provas: [
+    { numero: "40+",       rotulo: "vídeos gravados" },
+    { numero: "350+",      rotulo: "marcas atendidas" },
+    { numero: "até 7 dias", rotulo: "para a entrega" }
+  ],
+
+  // Etiqueta verde no canto da foto da capa
+  etiqueta: { grande: "DIRETO", pequeno: "DO PRODUTOR · SP" },
+
+  // Fotos (caminho dentro da pasta do site)
+  fotoCapa: "midia/capa.jpg",
+  fotoSobre: "midia/sobre.jpg",
+
+  // Sobre nós, um parágrafo por item
+  sobreTexto: [
+    "Somos a Seu Gramado, de Itapetininga, no interior de São Paulo. Trabalhamos com grama em placas direto do produtor, colhida fresca e levada até o seu endereço.",
+    "A gente acompanha cada pedido de perto, do cálculo dos metros até a grama chegar na sua casa, obra ou condomínio.",
+    "Quem compra com a gente quer um gramado bonito sem dor de cabeça. É isso que a gente entrega."
+  ],
+
+  // Os três diferenciais do painel verde
+  diferenciais: [
+    "Grama colhida fresca e entregue em poucos dias",
+    "Você só paga quando recebe e confere a grama",
+    "A gente calcula os m² e orienta o plantio com você"
+  ],
+
+  // Selo do painel verde
+  selo: "Entrega em todo o Brasil a partir de 100 m²",
+
+  // Palavras da faixa verde que rola abaixo da capa
+  faixa: ["Esmeralda", "São Carlos", "Entrega em todo o Brasil", "Pagamento na entrega"],
+
+  // Os 3 MELHORES vídeos (o primeiro é o mais forte). video = "midia/destaques/1.mp4" quando tiver o arquivo
+  // capa = foto mostrada enquanto o vídeo não chega. res = resultado real, ex. "116 vendas" (vazio se não tiver)
+  destaques: [
+    { titulo: "Talude gramado de ponta a ponta", nicho: "Taludes", formato: "nativo", video: "", capa: "midia/fotos/talude.jpg", res: "" },
+    { titulo: "Rega certa nos primeiros dias", nicho: "Residencial", formato: "tutorial", video: "", capa: "midia/fotos/irrigacao.jpg", res: "" },
+    { titulo: "Área comum de condomínio", nicho: "Condomínios", formato: "nativo", video: "", capa: "midia/fotos/condominio.jpg", res: "" }
+  ],
+
+  // Tipos de obra (abas). Cada um precisa de pelo menos 3 vídeos na pasta midia/nichos/nome-do-nicho/
+  // Ex. de vídeo: { titulo: "Quintal pronto", video: "midia/nichos/residencial/1.mp4" }
+  nichos: [
+    { nome: "Residencial", capa: "midia/fotos/casa-campo.jpg", videos: [] },
+    { nome: "Condomínios", capa: "midia/fotos/capela.jpg", videos: [] },
+    { nome: "Taludes e calçadas", capa: "midia/fotos/calcada.jpg", videos: [] }
+  ],
+
+  // Depoimentos REAIS de clientes. Nunca invente. Vazio = espaço listrado com dica
+  elogios: [
+    { texto: "", marca: "", detalhe: "" },
+    { texto: "", marca: "", detalhe: "" },
+    { texto: "", marca: "", detalhe: "" }
+  ],
+
+  // Gramas que trabalhamos (faixa e lista)
+  marcas: ["Esmeralda", "São Carlos Plus", "Bermudas Celebration", "Coreana", "Santo Agostinho", "Batatais"],
+
+  // Mensagem que já vai pronta no WhatsApp ou no e-mail
+  mensagemPronta: "Oi, Seu Gramado! Vi o site e quero um orçamento de grama.",
+
+  // Dúvidas do contato
+  duvidas: [
+    { pergunta: "Qual o pedido mínimo?", resposta: "Entregamos a partir de 100 m², em qualquer cidade do Brasil." },
+    { pergunta: "Quanto custa o frete?", resposta: "O frete é calculado pela nossa central a partir do seu CEP e da metragem. Você recebe o valor total antes de fechar." },
+    { pergunta: "Como funciona o pagamento?", resposta: "Você só paga quando a grama chega e você confere a qualidade e a quantidade." },
+    { pergunta: "Qual o prazo?", resposta: "A entrega acontece em até 7 dias, conforme a região." }
+  ],
+
+  // Texto do rodapé
+  rodape: "Grama em placas · Itapetininga, SP"
+};
+</script>
+</body>
+</html>
