@@ -85,6 +85,8 @@ h1,h2{color:var(--cor)}
   .menu nav{display:none}.abre{display:block}
   .gaveta.aberta{display:flex;flex-direction:column;border-top:1px solid rgba(246,241,228,.2);padding:6px 0 12px}
   .gaveta a{padding:12px 32px;text-decoration:none;font-weight:500;color:var(--creme)}
+  .gaveta a.btn{padding:0 24px;margin:8px 16px 4px;color:var(--verde-escuro);font-weight:600}
+  .menu .wrap{min-height:62px}.marca img{height:44px}
 }
 </style>
 <div class="cabeca">
@@ -93,12 +95,12 @@ h1,h2{color:var(--cor)}
     <div class="wrap">
       <a class="marca" href="#topo"><img src="midia/logo-claro.png" alt="Seu Gramado, o verde que valoriza seu espaço"></a>
       <nav aria-label="Seções">
-        <a href="#sobre">Sobre nós</a><a href="#produtos">Nossos produtos</a><a href="#duvidas">Perguntas</a><a href="#contato">Contato</a>
-        <a class="btn vivo" href="#contato" data-orc>Falar com a gente</a>
+        <a href="#sobre">Sobre nós</a><a href="#produtos">Nossos produtos</a><a href="#duvidas">Perguntas</a>
+        <a class="btn vivo" href="#contato">Falar com a gente</a>
       </nav>
       <button class="abre" type="button" aria-expanded="false" aria-controls="gaveta">Menu</button>
     </div>
-    <div class="gaveta" id="gaveta"><a href="#sobre">Sobre nós</a><a href="#produtos">Nossos produtos</a><a href="#duvidas">Perguntas</a><a href="#contato">Contato</a></div>
+    <div class="gaveta" id="gaveta"><a href="#sobre">Sobre nós</a><a href="#produtos">Nossos produtos</a><a href="#duvidas">Perguntas</a><a class="btn vivo" href="#contato">Falar com a gente</a></div>
   </header>
 </div>
 
@@ -123,8 +125,8 @@ h1,h2{color:var(--cor)}
 .selo-gira svg{position:absolute;inset:0;width:100%;height:100%;animation:gira 22s linear infinite}
 .selo-gira .centro{width:44px;height:44px;border-radius:50%;background:var(--cor-fundo);display:grid;place-items:center;color:var(--cor);font-size:20px}
 @keyframes gira{to{transform:rotate(360deg)}}
-@media(max-width:860px){.capa{padding:32px 0 56px}.capa .wrap{grid-template-columns:minmax(0,1fr);gap:36px}.selo-gira{left:12px;bottom:-24px;width:104px;height:104px}}
-@media(max-width:520px){.numeros div{padding:0 12px}.numeros b{font-size:20px}.lead{font-size:16px}}
+@media(max-width:860px){.capa{padding:28px 0 52px}.capa .wrap{grid-template-columns:minmax(0,1fr);gap:28px}.foto img{aspect-ratio:4/3}.selo-gira{left:auto;right:12px;bottom:-22px;width:96px;height:96px}}
+@media(max-width:520px){.nome{margin:2px 0 14px}.numeros{margin-bottom:22px}.numeros div{padding:0 10px}.numeros b{font-size:19px}.numeros span{font-size:12px;line-height:1.35;display:block}.lead{font-size:15.5px}.lead2{font-size:14.5px}.slogan{margin-bottom:18px}.garantias{gap:6px 14px;font-size:12.5px}}
 </style>
 <section class="capa" id="topo">
   <div class="wrap">
@@ -156,7 +158,7 @@ h1,h2{color:var(--cor)}
 .difs li{display:flex;gap:12px;align-items:flex-start;font-weight:500;color:var(--titulo)}
 .difs li::before{content:"";flex:none;width:24px;height:24px;margin-top:1px;border-radius:50%;background:var(--verde-escuro) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 12 4 4 8-8'/%3E%3C/svg%3E") center/14px no-repeat}
 .selo{display:inline-flex;flex-wrap:wrap;gap:4px;background:#fff;border:1px solid var(--linha);border-radius:999px;padding:10px 18px;font-size:13.5px;font-weight:500;margin:0}
-@media(max-width:860px){.sobre .wrap{grid-template-columns:minmax(0,1fr);gap:32px}.foto-sobre{max-width:420px}}
+@media(max-width:860px){.sobre .wrap{grid-template-columns:minmax(0,1fr);gap:24px}.foto-sobre{order:2}.foto-sobre img{aspect-ratio:16/10}.difs{margin:16px 0 20px;gap:10px}}
 .faixa{background:var(--cor);overflow:hidden;white-space:nowrap}
 .faixa .trilho{display:inline-flex;gap:44px;padding:18px 0;animation:rola 50s linear infinite}
 .faixa span{color:#fff;font-weight:600;font-size:15px}
@@ -184,20 +186,22 @@ h1,h2{color:var(--cor)}
 .chip{border:1px solid var(--linha);background:#fff;border-radius:999px;padding:9px 16px;font-size:14px;font-weight:500;display:inline-flex;align-items:center;gap:6px}
 .chip:hover{border-color:var(--verde-escuro)}
 .chip[aria-pressed=true]{background:var(--verde-escuro);border-color:var(--verde-escuro);color:#fff}
-.atalhos{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:36px}
-.atalhos a{font-size:13px;color:var(--cor);text-decoration:none;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--cor-fundo)}
-.gramas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.gramas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:start;margin-top:28px}
 .grama{background:#fff;border:1px solid var(--linha);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:opacity .25s,transform .25s,box-shadow .25s;scroll-margin-top:130px}
 .grama:hover{box-shadow:0 14px 34px rgba(24,59,35,.10);transform:translateY(-2px)}
 .grama.apagada{opacity:.35;transform:none;box-shadow:none}
 .grama .img{position:relative;aspect-ratio:16/10;background:var(--verde-escuro);overflow:hidden}
 .grama .img img,.grama .img svg{width:100%;height:100%;object-fit:cover;display:block}
-.grama .rot{position:absolute;left:14px;bottom:12px;right:14px;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.35)}
-.grama .rot small{display:block;font-size:11px;letter-spacing:.14em;font-weight:600;opacity:.9}
-.grama .rot strong{color:#fff;font-size:22px;font-weight:700;letter-spacing:-.02em;line-height:1.1}
-.grama .tag{position:absolute;top:12px;left:12px;background:var(--verde-tarja);color:var(--verde-escuro);font-size:11.5px;font-weight:700;padding:4px 10px;border-radius:999px}
-.grama .corpo{padding:18px 20px 20px;display:flex;flex-direction:column;gap:14px;flex:1}
-.grama .cient{font-size:12.5px;color:var(--apoio);font-style:italic;margin:-6px 0 0}
+.grama .tag{position:absolute;top:12px;left:12px;background:var(--verde-tarja);color:var(--verde-escuro);font-size:11.5px;font-weight:700;padding:4px 10px;border-radius:999px;line-height:1.3}
+.grama .topo{padding:16px 20px 20px;display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.grama .topo small{font-size:11px;letter-spacing:.14em;font-weight:600;color:var(--apoio)}
+.grama h3{font-size:22px;font-weight:700;letter-spacing:-.02em;color:var(--verde-escuro);line-height:1.1;margin-top:-6px}
+.mais{background:none;border:0;padding:2px 0;font-weight:600;font-size:14px;color:var(--cor);display:inline-flex;align-items:center;gap:6px}
+.mais svg{width:18px;height:18px;transition:transform .2s}
+.grama.aberta .mais svg{transform:rotate(180deg)}
+.grama .info{display:none;flex-direction:column;gap:12px;padding:0 20px 20px}
+.grama.aberta .info{display:flex}
+.grama .cient{font-size:12.5px;color:var(--apoio);font-style:italic;margin:0}
 .grama .ideal{margin:0;font-size:14.5px}
 .medidas{display:grid;gap:8px;margin:0;padding:12px 0;border-block:1px solid var(--linha)}
 .medida{display:grid;grid-template-columns:118px 1fr auto;align-items:center;gap:10px;font-size:13px}
@@ -209,10 +213,27 @@ h1,h2{color:var(--cor)}
 .pontos{list-style:none;margin:0;padding:0;display:grid;gap:7px;font-size:13.5px}
 .pontos li{display:flex;gap:8px}
 .pontos li::before{content:"✦";color:var(--cor);font-size:11px;margin-top:3px}
-.grama .btn{margin-top:auto;min-height:46px;font-size:14px;width:100%;background:var(--verde-escuro);color:#fff}
+.grama .btn{min-height:46px;font-size:14px;width:100%;margin-top:6px;background:var(--verde-escuro);color:#fff}
 .nota{font-size:12.5px;color:var(--apoio);margin:24px 0 0}
 @media(max-width:960px){.gramas{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:620px){.gramas{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:620px){
+  .prod-topo{margin-bottom:18px}
+  .filtros{flex-wrap:nowrap;overflow-x:auto;margin:0 -16px;padding:2px 16px 6px;scrollbar-width:none}
+  .filtros::-webkit-scrollbar{display:none}
+  .filtros small{flex:none}.chip{flex:none;padding:8px 14px;font-size:13px}
+  .gramas{grid-template-columns:minmax(0,1fr);gap:14px;margin-top:16px}
+  .grama{display:grid;grid-template-columns:42% minmax(0,1fr);grid-template-areas:"img topo" "info info";border-radius:18px}
+  .grama:nth-child(even){grid-template-columns:minmax(0,1fr) 42%;grid-template-areas:"topo img" "info info"}
+  .grama:hover{transform:none}
+  .grama .img{grid-area:img;aspect-ratio:auto;height:100%;min-height:168px}
+  .grama .tag{top:8px;left:8px;right:8px;width:max-content;max-width:calc(100% - 16px);font-size:10px;padding:3px 8px}
+  .grama .topo{grid-area:topo;justify-content:center;padding:14px}
+  .grama h3{font-size:17.5px;overflow-wrap:anywhere}
+  .grama .topo small{font-size:10px}
+  .grama .btn{min-height:42px;font-size:13.5px;padding:0 14px}
+  .grama .info{grid-area:info;padding:14px 16px 16px;border-top:1px solid var(--linha)}
+  .medida{grid-template-columns:112px 1fr auto}
+}
 </style>
 <section class="secao" id="produtos">
   <div class="wrap">
@@ -221,7 +242,6 @@ h1,h2{color:var(--cor)}
       <p class="apoio">Cada espaço pede uma grama. Veja onde cada uma vai melhor, compare e peça o orçamento da sua.</p>
     </div>
     <div class="filtros" id="filtros" role="group" aria-label="Filtrar pelo seu espaço"><small>Qual é o seu espaço?</small></div>
-    <nav class="atalhos" id="atalhos" aria-label="Ir direto para uma grama"></nav>
     <div class="gramas" id="gramas"></div>
     <p class="nota">Ficou na dúvida entre duas? Fala com a gente que ajudamos a escolher pelo sol, pelo uso e pelo seu orçamento.</p>
   </div>
@@ -286,6 +306,9 @@ h1,h2{color:var(--cor)}
 .rodape .links{display:flex;flex-wrap:wrap;gap:20px;font-size:14px}
 .rodape .links a{text-decoration:none;color:var(--apoio)}
 .rodape .links a:hover{color:var(--cor)}
+.rodape .insta{width:46px;height:46px;border-radius:50%;background:var(--verde-escuro);color:var(--creme)!important;display:grid;place-items:center;transition:background .2s}
+.rodape .insta:hover{background:var(--cor)}
+.rodape .insta svg{width:22px;height:22px}
 .barra-rod{background:var(--verde-escuro);color:rgba(246,241,228,.85);font-size:13px}
 .barra-rod .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding-top:14px;padding-bottom:14px}
 .coracao{display:inline-block;width:15px;height:15px;vertical-align:-2px;margin-left:4px}
@@ -317,7 +340,7 @@ h1,h2{color:var(--cor)}
 .form .esconde{position:absolute;left:-9999px}
 .form .btn{grid-column:1/-1}
 .ok{font-size:18px;font-weight:600;color:var(--verde-escuro);margin:20px 0 0}
-@media(max-width:520px){.wrap{padding:0 16px}.secao{padding:60px 0}.botoes .btn{flex:1 1 100%}.form{grid-template-columns:minmax(0,1fr)}.caixa{padding:24px 18px}.rodape .topo-rod{padding:24px 16px}}
+@media(max-width:520px){.wrap{padding:0 16px}.secao{padding:48px 0}.tit{font-size:27px}.pilula{margin-bottom:12px}.botoes .btn{flex:1 1 100%}.form{grid-template-columns:minmax(0,1fr)}.caixa{padding:24px 18px}.rodape .topo-rod{padding:18px 16px!important;flex-wrap:nowrap}.rodape .topo-rod img{height:50px}.barra-rod .wrap{flex-direction:column;align-items:center;text-align:center;gap:2px;font-size:12px}.faq .cab{margin-bottom:22px}.faq summary{font-size:15px;padding:15px 2px;gap:14px}.faq summary i{width:28px;height:28px}.faq details p{padding:0 8px 16px 2px;font-size:14px}.contato .sub{margin-bottom:22px}.faixa .trilho{padding:13px 0}.sobe{right:20px;bottom:80px;width:44px;height:44px}.flutua{width:50px;height:50px}}
 </style>
 <a class="sobe" id="sobe" href="#topo" aria-label="Voltar ao topo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#108044" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
 <button class="flutua" id="flutua" type="button" data-orc aria-label="Fazer orçamento com a Seu Gramado"></button>
@@ -343,6 +366,7 @@ function iniciar(){
     caminhao:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h11v9H3zM14 9h4l3 3v3h-7"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg>',
     zap:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3a.5.5 0 0 0 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3z"/></svg>',
     mail:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3 7 9 6 9-6"/></svg>',
+    insta:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><path d="M17.3 6.7h.01"/></svg>',
     lista:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg>'
   };
 
@@ -379,12 +403,17 @@ function iniciar(){
   };
   const nivel = n => [1,2,3].map(k => `<i class="${k <= n ? 'on' : ''}"></i>`).join('');
   const nomeNivel = n => ['','Baixa','Média','Alta'][n];
+  const seta = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
   $('#gramas').innerHTML = D.gramas.map(g => `
     <article class="grama" id="grama-${slug(g.nome)}" data-sombra="${g.sombra}" data-pisoteio="${g.pisoteio}" data-manutencao="${g.manutencao}">
       <div class="img">${g.foto ? `<img src="${esc(g.foto)}" alt="Grama ${esc(g.nome)}" loading="lazy">` : folha(g.folha, g.tom)}
-        ${g.destaque ? `<span class="tag">${esc(g.destaque)}</span>` : ''}
-        <div class="rot"><small>GRAMA</small><strong>${esc(g.nome)}</strong></div></div>
-      <div class="corpo">
+        ${g.destaque ? `<span class="tag">${esc(g.destaque)}</span>` : ''}</div>
+      <div class="topo">
+        <small>GRAMA</small><h3>${esc(g.nome)}</h3>
+        <button class="mais" type="button" aria-expanded="false" aria-controls="info-${slug(g.nome)}">Saber mais ${seta}</button>
+        <button class="btn" type="button" data-grama="${esc(g.nome)}">Fazer orçamento</button>
+      </div>
+      <div class="info" id="info-${slug(g.nome)}">
         <p class="cient">${esc(g.cientifico)}</p>
         <p class="ideal">${neg(g.ideal)}</p>
         <div class="medidas">
@@ -393,10 +422,13 @@ function iniciar(){
           <div class="medida"><span>Manutenção</span><div class="barra">${nivel(g.manutencao)}</div><em>${nomeNivel(g.manutencao)}</em></div>
         </div>
         <ul class="pontos">${g.pontos.map(p => `<li>${esc(p)}</li>`).join('')}</ul>
-        <button class="btn" type="button" data-grama="${esc(g.nome)}">Orçar a ${esc(g.nome)}</button>
       </div>
     </article>`).join('');
-  $('#atalhos').innerHTML = D.gramas.map(g => `<a href="#grama-${slug(g.nome)}">${esc(g.nome)}</a>`).join('');
+  $('#gramas').addEventListener('click', e => {
+    const m = e.target.closest('.mais'); if (!m) return;
+    const card = m.closest('.grama'); const aberto = card.classList.toggle('aberta');
+    m.setAttribute('aria-expanded', aberto); m.firstChild.textContent = aberto ? 'Ver menos ' : 'Saber mais ';
+  });
 
   // filtros por espaço
   const filtros = [
@@ -430,7 +462,7 @@ function iniciar(){
   const contato = txt => num ? linkZap(txt) : linkMail(txt);
   $('#botoesContato').innerHTML = `<button class="btn ouro" type="button" id="abreOrc">${ic.lista}Fazer orçamento</button>`;
   const fl = $('#flutua'); fl.innerHTML = num ? ic.zap : ic.mail;
-  $('#linksRodape').innerHTML = (D.instagram ? `<a href="https://instagram.com/${esc(D.instagram)}" target="_blank" rel="noopener">Instagram @${esc(D.instagram)}</a>` : '') + `<a href="mailto:${esc(D.email)}">${esc(D.email)}</a>`;
+  $('#linksRodape').innerHTML = D.instagram ? `<a class="insta" href="https://instagram.com/${esc(D.instagram)}" target="_blank" rel="noopener" aria-label="Instagram @${esc(D.instagram)}">${ic.insta}</a>` : '';
   $('#direitos').textContent = '© ' + new Date().getFullYear() + ' Seu Gramado. Todos os direitos reservados.';
 
   // perguntas frequentes (abre e fecha)
@@ -494,7 +526,7 @@ function iniciar(){
 
   // abre na grama certa com ?c=nome-da-grama
   const pedido = new URLSearchParams(location.search).get('c');
-  if (pedido) { const alvo = document.getElementById('grama-' + slug(pedido)); if (alvo) setTimeout(() => alvo.scrollIntoView(), 80); }
+  if (pedido) { const alvo = document.getElementById('grama-' + slug(pedido)); if (alvo) { alvo.classList.add('aberta'); setTimeout(() => alvo.scrollIntoView(), 80); } }
 
   // métricas Umami, criadas só se DADOS.umami tiver o ID
   if (D.umami) {
@@ -517,7 +549,7 @@ const DADOS = {
 
   // WhatsApp só com números, com 55 e DDD, ex. "5515999998888".
   // Enquanto estiver vazio, o botão de WhatsApp não aparece e os pedidos vão por e-mail
-  whatsapp: "5511933665478",
+  whatsapp: "5515991824899",
   email: "seugramado@gmail.com",
   site: "https://seu-gramado.github.io/seu-gramado/",
 
