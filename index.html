@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Seu Gramado | grama em placas direto do produtor</title>
-<meta name="description" content="Grama esmeralda e outras variedades em placas, com entrega em todo o Brasil e pagamento só na entrega.">
+<meta name="description" content="Grama em placas direto do produtor, com entrega em todo o Brasil a partir de 100 m², pagamento na entrega ou em até 5x sem juros.">
 <!-- Prévia do link no WhatsApp. Se o endereço do site mudar, troque nas duas linhas og:url e og:image -->
 <meta property="og:title" content="Seu Gramado">
-<meta property="og:description" content="O verde que valoriza o seu espaço. Grama em placas com entrega em todo o Brasil.">
+<meta property="og:description" content="O verde que valoriza o seu espaço. Grama em placas com entrega em todo o Brasil e pagamento na entrega.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://seu-gramado.github.io/seu-gramado/">
 <meta property="og:image" content="https://seu-gramado.github.io/seu-gramado/midia/compartilhar.jpg">
@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-/* Modelo Básico. O único toque de cor é o verde esmeralda do logo (no lugar do roxo do modelo) */
+/* Modelo Básico com as cores do logo Seu Gramado */
 :root{
   --branco:#fff;
   --cinza-fundo:#F6F6F4;
@@ -24,19 +24,23 @@
   --titulo:#141414;
   --texto:#2B2B2B;
   --apoio:#6B6B66;
-  --cor:#108044;      /* verde esmeralda do logo */
-  --cor-fundo:#E8F3EC;/* verde bem claro, no lugar do lavanda */
-  --verde-escuro:#183b23; /* verde-floresta do nome no logo: menu e números */
+  --cor:#108044;          /* verde esmeralda das folhas do logo: títulos */
+  --cor-fundo:#E8F3EC;    /* verde bem claro: etiquetas */
+  --verde-escuro:#183b23; /* verde-floresta do nome no logo: menu, números e negritos */
+  --verde-vivo:#3DD16F;   /* verde chamativo: botão principal */
+  --verde-tarja:#A9EE8A;  /* verde claro da tarja do topo */
+  --ouro:#C9A961;         /* dourado do logo: botão de orçamento */
   --creme:#F6F1E4;
 }
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
+html{scroll-behavior:smooth;scroll-padding-top:120px}
 body{margin:0;background:var(--branco);color:var(--texto);font:15px/1.65 Poppins,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
-img,video{display:block;max-width:100%}
+img{display:block;max-width:100%}
 a{color:inherit}
 button{font:inherit;cursor:pointer;color:inherit}
+b,strong{color:var(--verde-escuro);font-weight:600}
 :focus-visible{outline:3px solid var(--cor);outline-offset:3px}
-h1,h2,h3{color:var(--titulo);margin:0}
+h1,h2,h3{margin:0;color:var(--titulo)}
 h1,h2{color:var(--cor)}
 .wrap{max-width:1180px;margin:0 auto;padding:0 32px}
 .secao{padding:88px 0}
@@ -44,89 +48,100 @@ h1,h2{color:var(--cor)}
 .pilula{display:inline-flex;align-items:center;gap:6px;background:var(--cor-fundo);color:var(--cor);font-size:12.5px;font-weight:600;padding:6px 14px;border-radius:999px;margin-bottom:16px}
 .tit{font-size:clamp(28px,3.6vw,42px);font-weight:600;letter-spacing:-.035em;line-height:1.12;margin-bottom:12px}
 .apoio{color:var(--apoio)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 26px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid var(--titulo);background:var(--titulo);color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 28px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid transparent;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn.vivo{background:var(--verde-vivo);color:var(--verde-escuro);box-shadow:0 8px 22px rgba(61,209,111,.35)}
+.btn.vivo:hover{box-shadow:0 10px 26px rgba(61,209,111,.5)}
+.btn.ouro{background:var(--ouro);color:var(--verde-escuro)}
+.btn.zap{background:var(--cor);color:#fff}
 .btn.borda{background:#fff;color:var(--titulo);border-color:var(--linha)}
-.btn.borda:hover{border-color:var(--titulo)}
+.btn svg{width:20px;height:20px}
 .botoes{display:flex;flex-wrap:wrap;gap:12px}
-/* lacunas listradas */
-.lacuna{background:repeating-linear-gradient(135deg,#f1f1ee 0 12px,#e9e9e5 12px 24px);color:var(--apoio);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:6px;padding:18px;font-size:13px;line-height:1.45}
-.lacuna svg{width:28px;height:28px;opacity:.55}
-.lacuna b{color:var(--titulo);font-size:13px;font-weight:600}
+.lacuna{background:repeating-linear-gradient(135deg,#f1f1ee 0 12px,#e9e9e5 12px 24px);color:var(--apoio);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:6px;padding:18px;font-size:13px}
+.lacuna b{color:var(--titulo)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 
 <style>
-.menu{position:sticky;top:0;z-index:40;background:var(--verde-escuro)}
-.menu .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:68px}
-.marca{display:flex;align-items:center;text-decoration:none}
+.cabeca{position:sticky;top:0;z-index:40}
+.tarja{background:var(--verde-tarja);color:var(--verde-escuro);overflow:hidden;white-space:nowrap;border-bottom:1px solid rgba(24,59,35,.12)}
+.tarja .trilho{display:inline-flex;animation:rola 30s linear infinite}
+.tarja span{display:inline-flex;align-items:center;gap:10px;padding:9px 34px;font-size:13px;font-weight:700;letter-spacing:.06em}
+.tarja svg{width:18px;height:18px;flex:none}
+@keyframes rola{to{transform:translateX(-50%)}}
+.menu{background:var(--verde-escuro)}
+.menu .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:70px}
+.marca{display:flex;align-items:center}
 .marca img{height:52px;width:auto}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .menu nav{display:flex;align-items:center;gap:26px}
-.menu nav a{text-decoration:none;color:rgba(246,241,228,.78);font-size:14px;font-weight:500}
+.menu nav a{text-decoration:none;color:rgba(246,241,228,.8);font-size:14px;font-weight:500}
 .menu nav a:hover{color:#fff}
-.menu .btn{min-height:42px;padding:0 20px;font-size:14px;background:var(--creme);border-color:var(--creme);color:var(--verde-escuro)}
+.menu nav .btn{min-height:42px;padding:0 20px;font-size:14px;color:var(--verde-escuro)}
 .abre{display:none;min-height:42px;padding:0 18px;border:1px solid rgba(246,241,228,.5);border-radius:999px;background:transparent;color:var(--creme);font-weight:600;font-size:14px}
-.gaveta{display:none}
+.gaveta{display:none;background:var(--verde-escuro)}
 @media(max-width:900px){
   .menu nav{display:none}.abre{display:block}
   .gaveta.aberta{display:flex;flex-direction:column;border-top:1px solid rgba(246,241,228,.2);padding:6px 0 12px}
   .gaveta a{padding:12px 32px;text-decoration:none;font-weight:500;color:var(--creme)}
 }
 </style>
-<header class="menu">
-  <div class="wrap">
-    <a class="marca" href="#topo"><img src="midia/logo-claro.png" alt="Seu Gramado, o verde que valoriza seu espaço"></a>
-    <nav aria-label="Seções">
-      <a href="#sobre">Sobre nós</a><a href="#destaques">Destaques</a><a href="#nichos">Tipos de obra</a><a href="#elogios">Clientes</a><a href="#contato">Contato</a>
-      <a class="btn" href="#contato">Falar com a gente</a>
-    </nav>
-    <button class="abre" type="button" aria-expanded="false" aria-controls="gaveta">Menu</button>
-  </div>
-  <div class="gaveta" id="gaveta"><a href="#sobre">Sobre nós</a><a href="#destaques">Destaques</a><a href="#nichos">Tipos de obra</a><a href="#elogios">Clientes</a><a href="#contato">Contato</a></div>
-</header>
+<div class="cabeca">
+  <div class="tarja" aria-label="Aviso"><div class="trilho" id="tarja"></div></div>
+  <header class="menu">
+    <div class="wrap">
+      <a class="marca" href="#topo"><img src="midia/logo-claro.png" alt="Seu Gramado, o verde que valoriza seu espaço"></a>
+      <nav aria-label="Seções">
+        <a href="#sobre">Sobre nós</a><a href="#produtos">Nossos produtos</a><a href="#duvidas">Perguntas</a><a href="#contato">Contato</a>
+        <a class="btn vivo" href="#contato">Falar com a gente</a>
+      </nav>
+      <button class="abre" type="button" aria-expanded="false" aria-controls="gaveta">Menu</button>
+    </div>
+    <div class="gaveta" id="gaveta"><a href="#sobre">Sobre nós</a><a href="#produtos">Nossos produtos</a><a href="#duvidas">Perguntas</a><a href="#contato">Contato</a></div>
+  </header>
+</div>
 
 <style>
-.capa{padding:64px 0 80px}
+.capa{padding:60px 0 84px}
 .capa .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:56px;align-items:center}
-.nome{font-size:clamp(44px,6.2vw,78px);font-weight:700;letter-spacing:-.045em;line-height:1;margin:4px 0 14px}
-.linha-nicho{color:var(--apoio);font-size:16px;margin:0 0 14px}
-.frase{font-size:16px;margin:0 0 4px;max-width:46ch;color:var(--texto)}
-.slogan{color:var(--apoio);margin:0 0 26px}
-.numeros{display:flex;margin:0 0 30px}
-.numeros div{padding:0 26px;border-left:1px solid var(--linha)}
+.nome{font-size:clamp(44px,6.2vw,78px);font-weight:700;letter-spacing:-.045em;line-height:1;margin:4px 0 18px}
+.lead{font-size:17px;line-height:1.6;margin:0 0 10px;max-width:50ch;color:var(--texto)}
+.lead2{font-size:15.5px;margin:0 0 6px;max-width:50ch}
+.slogan{color:var(--apoio);margin:0 0 24px;font-style:italic}
+.numeros{display:flex;margin:0 0 28px}
+.numeros div{padding:0 24px;border-left:1px solid var(--linha)}
 .numeros div:first-child{padding-left:0;border-left:0}
 .numeros b{display:block;font-size:26px;font-weight:700;letter-spacing:-.03em;color:var(--verde-escuro);line-height:1.1;white-space:nowrap}
 .numeros span{font-size:13px;color:var(--apoio)}
+.garantias{list-style:none;padding:0;margin:20px 0 0;display:flex;flex-wrap:wrap;gap:8px 20px;font-size:13px;color:var(--apoio)}
+.garantias li{display:flex;align-items:center;gap:6px}
+.garantias li::before{content:"✓";color:var(--cor);font-weight:700}
 .foto{position:relative}
-.foto img,.foto .lacuna{width:100%;aspect-ratio:4/5;max-height:620px;object-fit:cover;border-radius:24px}
+.foto img{width:100%;aspect-ratio:4/5;max-height:620px;object-fit:cover;border-radius:24px}
 .selo-gira{position:absolute;left:-28px;bottom:28px;width:124px;height:124px;border-radius:50%;background:#fff;border:1px solid var(--linha);display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.06)}
-.selo-gira svg.texto{position:absolute;inset:0;width:100%;height:100%;animation:gira 22s linear infinite}
+.selo-gira svg{position:absolute;inset:0;width:100%;height:100%;animation:gira 22s linear infinite}
 .selo-gira .centro{width:44px;height:44px;border-radius:50%;background:var(--cor-fundo);display:grid;place-items:center;color:var(--cor);font-size:20px}
 @keyframes gira{to{transform:rotate(360deg)}}
-@media(max-width:860px){
-  .capa{padding:36px 0 56px}
-  .capa .wrap{grid-template-columns:minmax(0,1fr);gap:36px}
-  .selo-gira{left:12px;bottom:-24px;width:104px;height:104px}
-}
-@media(max-width:520px){.numeros div{padding:0 14px}.numeros b{font-size:21px}}
+@media(max-width:860px){.capa{padding:32px 0 56px}.capa .wrap{grid-template-columns:minmax(0,1fr);gap:36px}.selo-gira{left:12px;bottom:-24px;width:104px;height:104px}}
+@media(max-width:520px){.numeros div{padding:0 12px}.numeros b{font-size:20px}.lead{font-size:16px}}
 </style>
 <section class="capa" id="topo">
   <div class="wrap">
     <div>
       <span class="pilula" id="etiquetaCapa"></span>
       <h1 class="nome" data-d="nome"></h1>
-      <p class="linha-nicho" id="linhaNicho"></p>
-      <p class="frase" data-d="frase"></p>
+      <p class="lead" id="lead"></p>
+      <p class="lead2" id="lead2"></p>
       <p class="slogan" data-d="slogan"></p>
       <div class="numeros" id="numeros"></div>
-      <div class="botoes"><a class="btn" href="#destaques">Ver nossos gramados</a><a class="btn borda" href="#contato">Falar com a gente</a></div>
+      <div class="botoes"><a class="btn vivo" href="#contato">Falar com a gente</a></div>
+      <ul class="garantias" id="garantias"></ul>
     </div>
     <div class="foto">
-      <div id="fotoCapa"></div>
+      <img src="midia/capa.jpg" alt="Gramado verde em frente de casa">
       <div class="selo-gira" aria-hidden="true">
-        <svg class="texto" viewBox="0 0 124 124"><defs><path id="circ" d="M62,62 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs><text font-size="10.5" font-weight="600" letter-spacing="2.2" fill="#141414"><textPath href="#circ" id="seloTexto"></textPath></text></svg>
+        <svg viewBox="0 0 124 124"><defs><path id="circ" d="M62,62 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs><text font-size="10.5" font-weight="600" letter-spacing="2.2" fill="#183b23"><textPath href="#circ" id="seloTexto"></textPath></text></svg>
         <span class="centro">✦</span>
       </div>
     </div>
@@ -135,22 +150,21 @@ h1,h2{color:var(--cor)}
 
 <style>
 .sobre .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:64px;align-items:center}
-.foto-sobre img,.foto-sobre .lacuna{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:24px}
+.foto-sobre img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:24px}
 .sobre p{margin:0 0 14px}
 .difs{list-style:none;padding:0;margin:22px 0 26px;display:grid;gap:12px}
 .difs li{display:flex;gap:12px;align-items:flex-start;font-weight:500;color:var(--titulo)}
-.difs li::before{content:"";flex:none;width:24px;height:24px;margin-top:1px;border-radius:50%;background:var(--titulo) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 12 4 4 8-8'/%3E%3C/svg%3E") center/14px no-repeat}
-.selo{display:inline-flex;flex-wrap:wrap;gap:4px;background:#fff;border:1px solid var(--linha);border-radius:999px;padding:10px 18px;font-size:13.5px;font-weight:500}
-.selo b{color:var(--cor);font-weight:600}
+.difs li::before{content:"";flex:none;width:24px;height:24px;margin-top:1px;border-radius:50%;background:var(--verde-escuro) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 12 4 4 8-8'/%3E%3C/svg%3E") center/14px no-repeat}
+.selo{display:inline-flex;flex-wrap:wrap;gap:4px;background:#fff;border:1px solid var(--linha);border-radius:999px;padding:10px 18px;font-size:13.5px;font-weight:500;margin:0}
 @media(max-width:860px){.sobre .wrap{grid-template-columns:minmax(0,1fr);gap:32px}.foto-sobre{max-width:420px}}
-.faixa{border-block:1px solid var(--linha);overflow:hidden;white-space:nowrap;background:#fff}
+.faixa{background:var(--cor);overflow:hidden;white-space:nowrap}
 .faixa .trilho{display:inline-flex;gap:44px;padding:18px 0;animation:rola 50s linear infinite}
-.faixa span{color:var(--apoio);font-weight:600;font-size:15px;letter-spacing:-.01em}
-@keyframes rola{to{transform:translateX(-50%)}}
+.faixa span{color:#fff;font-weight:600;font-size:15px}
+.faixa span::before{content:"✦";margin-right:44px;color:var(--verde-tarja)}
 </style>
 <section class="secao cinza sobre" id="sobre">
   <div class="wrap">
-    <div class="foto-sobre" id="fotoSobre"></div>
+    <div class="foto-sobre"><img src="midia/sobre.jpg" alt="Placas de grama sendo plantadas" loading="lazy"></div>
     <div>
       <span class="pilula">Sobre nós</span>
       <h2 class="tit" id="tituloSobre"></h2>
@@ -163,313 +177,313 @@ h1,h2{color:var(--cor)}
 <div class="faixa" aria-label="Gramas que trabalhamos"><div class="trilho" id="faixa"></div></div>
 
 <style>
-.topo-secao{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px 24px;margin-bottom:36px}
-.topo-secao p{margin:0;max-width:44ch}
-.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
-.vid{position:relative;aspect-ratio:9/16;border-radius:16px;overflow:hidden;background:#111;cursor:pointer}
-.vid video,.vid img{width:100%;height:100%;object-fit:cover}
-.vid.vazio{cursor:default;background:var(--cinza-fundo)}
-.vid .lacuna{height:100%}
-.vid .pendente{position:absolute;left:10px;right:10px;bottom:10px;background:rgba(255,255,255,.94);color:var(--texto);font-size:12px;line-height:1.4;padding:8px 10px;border-radius:12px;text-align:center}
-.vid .play{position:absolute;left:50%;top:50%;width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:50%;background:rgba(255,255,255,.92);display:grid;place-items:center}
-.res{position:absolute;top:12px;left:12px;background:var(--cor-fundo);color:var(--cor);font-size:12px;font-weight:600;padding:5px 12px;border-radius:999px}
-.dest.forte .vid{outline:2px solid var(--cor);outline-offset:4px}
-.forte-leg{display:inline-flex;margin-top:14px;font-size:12.5px;font-weight:600;color:var(--cor)}
-.dest h3{font-size:16px;font-weight:600;letter-spacing:-.02em;margin-top:12px}
-.dest .forte-leg+h3{margin-top:4px}
-.dest small{color:var(--apoio);font-size:13px}
-@media(max-width:520px){.trio{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:0 -16px;padding:6px 16px 10px}.trio .dest{flex:0 0 76%;scroll-snap-align:center}}
+.prod-topo{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px 32px;margin-bottom:28px}
+.prod-topo p{margin:0;max-width:46ch}
+.filtros{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:12px}
+.filtros small{font-size:13px;color:var(--apoio);margin-right:4px;font-weight:500}
+.chip{border:1px solid var(--linha);background:#fff;border-radius:999px;padding:9px 16px;font-size:14px;font-weight:500;display:inline-flex;align-items:center;gap:6px}
+.chip:hover{border-color:var(--verde-escuro)}
+.chip[aria-pressed=true]{background:var(--verde-escuro);border-color:var(--verde-escuro);color:#fff}
+.atalhos{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:36px}
+.atalhos a{font-size:13px;color:var(--cor);text-decoration:none;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--cor-fundo)}
+.gramas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.grama{background:#fff;border:1px solid var(--linha);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:opacity .25s,transform .25s,box-shadow .25s;scroll-margin-top:130px}
+.grama:hover{box-shadow:0 14px 34px rgba(24,59,35,.10);transform:translateY(-2px)}
+.grama.apagada{opacity:.35;transform:none;box-shadow:none}
+.grama .img{position:relative;aspect-ratio:16/10;background:var(--verde-escuro);overflow:hidden}
+.grama .img img,.grama .img svg{width:100%;height:100%;object-fit:cover;display:block}
+.grama .rot{position:absolute;left:14px;bottom:12px;right:14px;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.35)}
+.grama .rot small{display:block;font-size:11px;letter-spacing:.14em;font-weight:600;opacity:.9}
+.grama .rot strong{color:#fff;font-size:22px;font-weight:700;letter-spacing:-.02em;line-height:1.1}
+.grama .tag{position:absolute;top:12px;left:12px;background:var(--verde-tarja);color:var(--verde-escuro);font-size:11.5px;font-weight:700;padding:4px 10px;border-radius:999px}
+.grama .corpo{padding:18px 20px 20px;display:flex;flex-direction:column;gap:14px;flex:1}
+.grama .cient{font-size:12.5px;color:var(--apoio);font-style:italic;margin:-6px 0 0}
+.grama .ideal{margin:0;font-size:14.5px}
+.medidas{display:grid;gap:8px;margin:0;padding:12px 0;border-block:1px solid var(--linha)}
+.medida{display:grid;grid-template-columns:118px 1fr auto;align-items:center;gap:10px;font-size:13px}
+.medida span:first-child{color:var(--apoio)}
+.barra{display:flex;gap:4px}
+.barra i{flex:1;height:7px;border-radius:99px;background:#E7EBE6}
+.barra i.on{background:var(--cor)}
+.medida em{font-style:normal;font-weight:600;color:var(--verde-escuro);font-size:12.5px;min-width:42px;text-align:right}
+.pontos{list-style:none;margin:0;padding:0;display:grid;gap:7px;font-size:13.5px}
+.pontos li{display:flex;gap:8px}
+.pontos li::before{content:"✦";color:var(--cor);font-size:11px;margin-top:3px}
+.grama .btn{margin-top:auto;min-height:46px;font-size:14px;width:100%;background:var(--verde-escuro);color:#fff}
+.nota{font-size:12.5px;color:var(--apoio);margin:24px 0 0}
+@media(max-width:960px){.gramas{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.gramas{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="secao" id="destaques">
+<section class="secao" id="produtos">
   <div class="wrap">
-    <div class="topo-secao"><div><span class="pilula">Destaques</span><h2 class="tit">Nossos melhores vídeos</h2></div><p class="apoio">Os melhores na frente. Toque em um vídeo para ver com som.</p></div>
-    <div class="trio" id="trio"></div>
-  </div>
-</section>
-
-<style>
-.atalhos{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 48px}
-.atalhos a{border:1px solid var(--linha);border-radius:999px;padding:9px 18px;text-decoration:none;font-weight:500;font-size:14px;background:#fff}
-.atalhos a:hover{border-color:var(--titulo)}
-.nicho{margin-bottom:64px;scroll-margin-top:88px}
-.nicho:last-child{margin-bottom:0}
-.nicho-topo{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding-bottom:16px;border-bottom:1px solid var(--linha);margin-bottom:22px}
-.nicho-topo h3{font-size:24px;font-weight:600;letter-spacing:-.03em;color:var(--cor)}
-.nicho-topo .qtd{color:var(--apoio);font-size:14px;margin-left:8px;font-weight:400}
-.nicho-topo .min{display:inline-flex;background:var(--cor-fundo);color:var(--cor);font-size:12px;font-weight:600;padding:4px 12px;border-radius:999px;margin-top:6px}
-.setas{display:flex;gap:8px;flex:none}
-.setas button{width:44px;height:44px;border-radius:50%;border:1px solid var(--linha);background:#fff;display:grid;place-items:center}
-.setas button:hover:not(:disabled){border-color:var(--titulo)}
-.setas button:disabled{opacity:.35;cursor:default}
-.carrossel{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;cursor:grab}
-.carrossel::-webkit-scrollbar{display:none}
-.carrossel.arrastando{cursor:grabbing;scroll-snap-type:none}
-.carrossel .item{flex:0 0 calc((100% - 60px)/4);scroll-snap-align:start}
-.item .leg{display:flex;justify-content:space-between;margin-top:10px;font-size:13px;color:var(--apoio)}
-.item .leg b{color:var(--titulo);font-weight:600}
-@media(max-width:900px){.carrossel .item{flex-basis:calc((100% - 20px)/2)}}
-@media(max-width:520px){.carrossel .item{flex-basis:78%}.nicho-topo h3{font-size:20px}.nicho-topo .qtd{display:block;margin-left:0}}
-</style>
-<section class="secao" id="nichos" style="border-top:1px solid var(--linha)">
-  <div class="wrap">
-    <span class="pilula">Tipos de obra</span>
-    <h2 class="tit">Ache o vídeo da sua obra</h2>
-    <nav class="atalhos" id="atalhos" aria-label="Atalhos para cada tipo de obra"></nav>
-    <div id="listaNichos"></div>
+    <div class="prod-topo">
+      <div><span class="pilula">Nossos produtos</span><h2 class="tit">Conheça nossa grama</h2></div>
+      <p class="apoio">Cada espaço pede uma grama. Veja onde cada uma vai melhor, compare e peça o orçamento da sua.</p>
+    </div>
+    <div class="filtros" id="filtros" role="group" aria-label="Filtrar pelo seu espaço"><small>Qual é o seu espaço?</small></div>
+    <nav class="atalhos" id="atalhos" aria-label="Ir direto para uma grama"></nav>
+    <div class="gramas" id="gramas"></div>
+    <p class="nota">Ficou na dúvida entre duas? Fala com a gente que ajudamos a escolher pelo sol, pelo uso e pelo seu orçamento.</p>
   </div>
 </section>
 
 <style>
 .deps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.dep{background:#fff;border:1px solid var(--linha);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:14px}
-.dep blockquote{margin:0;font-size:15.5px;color:var(--titulo)}
-.dep b{font-weight:600;color:var(--titulo)}
-.dep small{color:var(--apoio)}
-.dep.vazio{border-style:dashed;align-items:center;justify-content:center;text-align:center;min-height:190px;color:var(--apoio);font-size:14px}
-.dep.vazio svg{width:28px;height:28px;opacity:.5}
-.marcas{display:flex;flex-wrap:wrap;gap:10px;margin-top:40px}
-.marcas p{width:100%;margin:0 0 4px;font-size:13px;color:var(--apoio);font-weight:500}
-.marcas span{background:#fff;border:1px solid var(--linha);border-radius:999px;padding:8px 18px;font-weight:500;font-size:14px;color:var(--titulo)}
+.dep{background:#fff;border:1px solid var(--linha);border-radius:20px;padding:28px}
+.dep.vazio{border-style:dashed;text-align:center;color:var(--apoio);font-size:14px;min-height:170px;display:grid;place-items:center}
 @media(max-width:860px){.deps{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="secao" id="elogios">
+<!-- Depoimentos: escondido por enquanto. Para mostrar, mude mostrarDepoimentos para true no DADOS -->
+<section class="secao cinza" id="elogios" hidden>
   <div class="wrap">
     <span class="pilula">Clientes</span>
     <h2 class="tit">O que os clientes falam</h2>
-    <p class="apoio" style="margin:0 0 36px">Depoimentos reais de quem já recebeu a grama em casa ou na obra.</p>
     <div class="deps" id="deps"></div>
-    <div class="marcas" id="marcas"><p>Gramas que trabalhamos</p></div>
   </div>
 </section>
 
 <style>
-#elogios{background:var(--cinza-fundo)}
-.contato{text-align:center}
-.contato .tit{max-width:18ch;margin:0 auto 14px}
-.contato .sub{max-width:48ch;margin:0 auto 28px}
+.contato{background:var(--cinza-fundo);text-align:center}
+.contato .tit{max-width:18ch;margin:0 auto 8px}
+.contato h3{font-size:clamp(19px,2.2vw,24px);font-weight:600;letter-spacing:-.02em;color:var(--verde-escuro);margin-bottom:10px}
+.contato .sub{max-width:46ch;margin:0 auto 30px}
 .contato .botoes{justify-content:center}
-.form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:620px;margin:36px auto 0;text-align:left}
-.form label{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:500;color:var(--apoio)}
-.form .inteiro{grid-column:1/-1}
-.form input{min-height:50px;border:1px solid var(--linha);border-radius:14px;padding:0 16px;font:16px Poppins,system-ui,sans-serif;color:var(--titulo);background:#fff}
-.form input:focus{border-color:var(--titulo);outline:0}
-.form .esconde{position:absolute;left:-9999px}
-.form .btn{grid-column:1/-1;justify-self:center}
-.ok{font-size:22px;font-weight:600;color:var(--titulo);margin-top:28px}
-.erro{grid-column:1/-1;text-align:center;color:var(--apoio)}
-.duvidas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:72px;text-align:left}
-.duvidas div{border-top:1px solid var(--linha);padding-top:18px}
-.duvidas b{display:block;font-weight:600;color:var(--titulo);margin-bottom:6px;letter-spacing:-.01em}
-.duvidas p{margin:0;font-size:14px;color:var(--apoio)}
-.rodape{border-top:1px solid var(--linha);padding:26px 0 96px}
-.rodape .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;font-size:13.5px;color:var(--apoio)}
-.rodape img{height:64px;width:auto}
-@media(max-width:900px){.duvidas{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:520px){.form,.duvidas{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="secao contato" id="contato">
   <div class="wrap">
     <span class="pilula">Contato</span>
-    <h2 class="tit">Bora deixar o seu espaço verde?</h2>
-    <p class="sub apoio">Manda a metragem e a cidade da entrega que a gente prepara o seu orçamento.</p>
+    <h2 class="tit" id="contatoTitulo"></h2>
+    <h3 id="contatoSub"></h3>
+    <p class="sub apoio" id="contatoTexto"></p>
     <div class="botoes" id="botoesContato"></div>
-    <div id="formArea"></div>
-    <div class="duvidas" id="duvidas"></div>
   </div>
 </section>
-<footer class="rodape"><div class="wrap"><a href="#topo"><img src="midia/logo-cor.png" alt="Seu Gramado, o verde que valoriza seu espaço" loading="lazy"></a><span id="rodapeTxt"></span></div></footer>
 
 <style>
-.flutua{position:fixed;right:18px;bottom:18px;z-index:50;width:54px;height:54px;border-radius:50%;background:var(--titulo);color:#fff;display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.18)}
+.faq{max-width:860px;margin:0 auto}
+.faq .cab{text-align:center;margin-bottom:36px}
+.faq details{border-bottom:1px solid var(--linha)}
+.faq details:first-of-type{border-top:1px solid var(--linha)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px 4px;font-weight:600;font-size:16px;color:var(--titulo);letter-spacing:-.01em}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary i{flex:none;width:32px;height:32px;border-radius:50%;border:1px solid var(--linha);display:grid;place-items:center;transition:transform .2s,background .2s}
+.faq summary i::before{content:"+";font-style:normal;color:var(--cor);font-size:20px;line-height:1}
+.faq details[open] summary i{transform:rotate(45deg);background:var(--cor-fundo);border-color:var(--cor-fundo)}
+.faq details p{margin:0;padding:0 52px 22px 4px;color:var(--apoio)}
+.faq summary:hover{color:var(--cor)}
+</style>
+<section class="secao" id="duvidas">
+  <div class="wrap faq">
+    <div class="cab"><span class="pilula">Dúvidas</span><h2 class="tit">Perguntas frequentes</h2><p class="apoio" style="margin:0">Clique na pergunta para ver a resposta.</p></div>
+    <div id="faq"></div>
+  </div>
+</section>
+
+<style>
+.rodape{border-top:1px solid var(--linha)}
+.rodape .topo-rod{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;padding:28px 32px}
+.rodape .topo-rod img{height:64px;width:auto}
+.rodape .links{display:flex;flex-wrap:wrap;gap:20px;font-size:14px}
+.rodape .links a{text-decoration:none;color:var(--apoio)}
+.rodape .links a:hover{color:var(--cor)}
+.barra-rod{background:var(--verde-escuro);color:rgba(246,241,228,.85);font-size:13px}
+.barra-rod .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding-top:14px;padding-bottom:14px}
+.coracao{display:inline-block;width:15px;height:15px;vertical-align:-2px;margin-left:4px}
+</style>
+<footer class="rodape">
+  <div class="wrap topo-rod" style="padding-left:32px;padding-right:32px"><a href="#topo"><img src="midia/logo-cor.png" alt="Seu Gramado, o verde que valoriza seu espaço" loading="lazy"></a><div class="links" id="linksRodape"></div></div>
+  <div class="barra-rod"><div class="wrap"><span id="direitos"></span><span>Desenvolvido por Seu Gramado <svg class="coracao" viewBox="0 0 24 24" aria-label="coração"><path d="M12 21s-7.5-4.6-10-9.3C.5 8.4 2.4 4.5 6.2 4.5c2.3 0 3.9 1.3 5.8 3.5 1.9-2.2 3.5-3.5 5.8-3.5 3.8 0 5.7 3.9 4.2 7.2C19.5 16.4 12 21 12 21z" fill="#183b23" stroke="#F6F1E4" stroke-width="1.6"/></svg></span></div></div>
+</footer>
+
+<style>
+.flutua{position:fixed;right:18px;bottom:18px;z-index:50;width:54px;height:54px;border-radius:50%;background:var(--verde-escuro);color:#fff;display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.18)}
 .flutua svg{width:24px;height:24px}
 .sobe{position:fixed;right:21px;bottom:84px;z-index:50;width:48px;height:48px;border-radius:50%;background:#fff;border:1px solid var(--linha);display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.08);opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .25s,transform .25s,visibility .25s}
 .sobe.mostra{opacity:1;visibility:visible;transform:none}
 .sobe:hover{border-color:var(--cor)}
-.player{position:fixed;inset:0;z-index:60;background:rgba(20,20,20,.86);display:flex;align-items:center;justify-content:center;padding:20px}
-.player[hidden]{display:none}
-.player video{max-height:88vh;max-width:min(92vw,500px);aspect-ratio:9/16;background:#000;border-radius:16px}
-.player .x{position:absolute;top:16px;right:16px;width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.5);background:transparent;color:#fff;font-size:20px}
-@media(max-width:520px){.wrap{padding:0 16px}.secao{padding:60px 0}.botoes .btn{flex:1 1 100%}}
+/* janela do orçamento */
+.janela{position:fixed;inset:0;z-index:100;background:rgba(14,30,19,.6);display:flex;align-items:flex-start;justify-content:center;padding:4vh 14px;overflow-y:auto}
+.janela[hidden]{display:none}
+.caixa{background:#fff;border-radius:24px;width:min(620px,100%);padding:30px;position:relative;text-align:left}
+.caixa h3{font-size:24px;font-weight:600;letter-spacing:-.02em;color:var(--cor);margin-bottom:4px}
+.caixa .x{position:absolute;top:16px;right:16px;width:42px;height:42px;border-radius:50%;border:1px solid var(--linha);background:#fff;font-size:18px}
+.form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:20px}
+.form label{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:500;color:var(--apoio)}
+.form .inteiro{grid-column:1/-1}
+.form input,.form select{min-height:50px;border:1px solid var(--linha);border-radius:14px;padding:0 14px;font:16px Poppins,system-ui,sans-serif;color:var(--titulo);background:#fff}
+.form input:focus,.form select:focus{border-color:var(--verde-escuro);outline:0}
+.form .dica{font-size:12.5px;color:var(--apoio);margin:-4px 0 0}
+.form .aviso{grid-column:1/-1;font-size:13px;color:#8a5300;margin:0;min-height:1em}
+.form .esconde{position:absolute;left:-9999px}
+.form .btn{grid-column:1/-1}
+.ok{font-size:18px;font-weight:600;color:var(--verde-escuro);margin:20px 0 0}
+@media(max-width:520px){.wrap{padding:0 16px}.secao{padding:60px 0}.botoes .btn{flex:1 1 100%}.form{grid-template-columns:minmax(0,1fr)}.caixa{padding:24px 18px}.rodape .topo-rod{padding:24px 16px}}
 </style>
 <a class="sobe" id="sobe" href="#topo" aria-label="Voltar ao topo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#108044" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
 <a class="flutua" id="flutua" target="_blank" rel="noopener" aria-label="Falar com a Seu Gramado"></a>
-<div class="player" id="player" hidden role="dialog" aria-modal="true" aria-label="Vídeo">
-  <button class="x" type="button" aria-label="Fechar">✕</button>
-  <video id="playerVideo" controls playsinline></video>
+<div class="janela" id="janela" hidden role="dialog" aria-modal="true" aria-labelledby="tOrc">
+  <div class="caixa">
+    <button class="x" type="button" aria-label="Fechar">✕</button>
+    <h3 id="tOrc">Fazer orçamento</h3>
+    <p class="apoio" style="margin:0">Preencha rapidinho e a gente responde com o valor da grama e do frete.</p>
+    <div id="formArea"></div>
+  </div>
 </div>
 
 <script>
-// ===== Código do site. Para trocar textos, fotos e vídeos, mexa só no objeto DADOS, lá embaixo. =====
+// ===== Código do site. Para trocar textos e fotos, mexa só no objeto DADOS, lá embaixo. =====
 function iniciar(){
   const D = DADOS;
   const $ = s => document.querySelector(s);
   const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  // **texto** vira negrito em verde-escuro
+  const neg = v => esc(v).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
   const slug = v => String(v || '').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
   const ic = {
-    foto:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-8 8"/></svg>',
-    video:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="6" width="13" height="12" rx="3"/><path d="m16 10 5-3v10l-5-3z"/></svg>',
-    frase:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5h16v11H8l-4 4z"/></svg>',
-    play:'<svg width="20" height="20" viewBox="0 0 24 24" fill="#141414"><path d="M8 5v14l11-7z"/></svg>',
-    esq:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m15 6-6 6 6 6"/></svg>',
-    dir:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m9 6 6 6-6 6"/></svg>',
+    caminhao:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h11v9H3zM14 9h4l3 3v3h-7"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg>',
     zap:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3a.5.5 0 0 0 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3z"/></svg>',
-    mail:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3 7 9 6 9-6"/></svg>'
+    mail:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3 7 9 6 9-6"/></svg>',
+    lista:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg>'
   };
-  const lacuna = (tipo, titulo, dica) => `<div class="lacuna">${ic[tipo]}<b>${esc(titulo)}</b><span>${esc(dica)}</span></div>`;
 
-  // textos
+  // tarja do topo, repetida para rolar sem emenda
+  const t = `<span>${ic.caminhao}${esc(D.tarja)}</span>`;
+  $('#tarja').innerHTML = t.repeat(8);
+
+  // capa
   document.querySelectorAll('[data-d]').forEach(el => { el.textContent = D[el.dataset.d] || ''; });
   $('#etiquetaCapa').textContent = '✦ ' + D.etiquetaCapa;
-  $('#linhaNicho').textContent = 'Grama em placas · ' + D.nichosResumo;
+  $('#lead').innerHTML = neg(D.capaTexto[0]);
+  $('#lead2').innerHTML = neg(D.capaTexto[1]);
   $('#numeros').innerHTML = D.provas.map(p => `<div><b>${esc(p.numero)}</b><span>${esc(p.rotulo)}</span></div>`).join('');
+  $('#garantias').innerHTML = D.garantias.map(g => `<li>${esc(g)}</li>`).join('');
   $('#seloTexto').textContent = D.seloGira;
+
+  // sobre
   $('#tituloSobre').textContent = D.tituloSobre;
-  $('#sobreTexto').innerHTML = D.sobreTexto.map(t => `<p>${esc(t)}</p>`).join('');
-  $('#difs').innerHTML = D.diferenciais.map(t => `<li>${esc(t)}</li>`).join('');
+  $('#sobreTexto').innerHTML = D.sobreTexto.map(p => `<p>${neg(p)}</p>`).join('');
+  $('#difs').innerHTML = D.diferenciais.map(x => `<li>${esc(x)}</li>`).join('');
   $('#selo').innerHTML = `✦ ${esc(D.selo.antes)} <b>${esc(D.selo.destaque)}</b>`;
-  $('#rodapeTxt').textContent = D.rodape;
+  const fx = D.gramas.map(g => `<span>${esc(g.nome)}</span>`).join('');
+  $('#faixa').innerHTML = fx + fx + fx;
 
-  // fotos
-  $('#fotoCapa').outerHTML = D.fotoCapa ? `<img src="${esc(D.fotoCapa)}" alt="Gramado em frente de casa">` : lacuna('foto','Foto da capa','Foto real de um gramado pronto, com luz natural. É a primeira impressão da marca');
-  $('#fotoSobre').innerHTML = D.fotoSobre ? `<img src="${esc(D.fotoSobre)}" alt="Placas de grama sendo plantadas" loading="lazy">` : lacuna('foto','Foto do dia a dia','Entrega, colheita ou plantio de verdade');
-
-  // faixa das gramas (texto repetido para rolar sem emenda)
-  const fx = D.marcas.map(m => `<span>${esc(m)}</span>`).join('');
-  $('#faixa').innerHTML = fx + fx + fx + fx;
-
-  // cartão de vídeo
-  const cartao = (v, lugar, auto) => {
-    if (v.video) {
-      return `<div class="vid" data-video="${esc(v.video)}" data-titulo="${esc(v.titulo)}" tabindex="0" role="button" aria-label="Ver vídeo ${esc(v.titulo)}">
-        <video src="${esc(v.video)}#t=0.1" preload="metadata" muted loop playsinline${auto ? ' data-auto' : ''}${v.capa ? ` poster="${esc(v.capa)}"` : ''}></video>
-        ${v.res ? `<span class="res">${esc(v.res)}</span>` : ''}${auto ? '' : `<span class="play">${ic.play}</span>`}</div>`;
+  // gramas: desenho da folha quando não há foto (largura da folha muda conforme a grama)
+  const folha = (largura, tom) => {
+    const w = {fina:3, media:6, larga:11}[largura] || 6;
+    let s = '';
+    for (let i = 0; i < 34; i++) {
+      const x = 4 + i * 10 + (i % 3) * 2, h = 110 + ((i * 37) % 75), inc = ((i * 13) % 24) - 12;
+      s += `<path d="M${x} 200 Q${x + inc / 2} ${200 - h / 2} ${x + inc} ${200 - h} Q${x + inc + w / 2} ${200 - h / 2} ${x + w} 200Z" fill="${i % 2 ? tom : '#108044'}" opacity="${0.75 + (i % 4) * 0.06}"/>`;
     }
-    if (v.capa) return `<div class="vid vazio"><img src="${esc(v.capa)}" alt="${esc(v.titulo)}" loading="lazy"><span class="pendente">Vídeo pendente · coloque em ${esc(lugar)}</span></div>`;
-    return `<div class="vid vazio">${lacuna('video','Vídeo vertical 9:16','Os melhores na frente, não os mais recentes. Arquivo em ' + lugar)}</div>`;
+    return `<svg viewBox="0 0 340 200" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect width="340" height="200" fill="#183b23"/>${s}</svg>`;
   };
+  const nivel = n => [1,2,3].map(k => `<i class="${k <= n ? 'on' : ''}"></i>`).join('');
+  const nomeNivel = n => ['','Baixa','Média','Alta'][n];
+  $('#gramas').innerHTML = D.gramas.map(g => `
+    <article class="grama" id="grama-${slug(g.nome)}" data-sombra="${g.sombra}" data-pisoteio="${g.pisoteio}" data-manutencao="${g.manutencao}">
+      <div class="img">${g.foto ? `<img src="${esc(g.foto)}" alt="Grama ${esc(g.nome)}" loading="lazy">` : folha(g.folha, g.tom)}
+        ${g.destaque ? `<span class="tag">${esc(g.destaque)}</span>` : ''}
+        <div class="rot"><small>GRAMA</small><strong>${esc(g.nome)}</strong></div></div>
+      <div class="corpo">
+        <p class="cient">${esc(g.cientifico)}</p>
+        <p class="ideal">${neg(g.ideal)}</p>
+        <div class="medidas">
+          <div class="medida"><span>Tolera sombra</span><div class="barra">${nivel(g.sombra)}</div><em>${nomeNivel(g.sombra)}</em></div>
+          <div class="medida"><span>Aguenta pisoteio</span><div class="barra">${nivel(g.pisoteio)}</div><em>${nomeNivel(g.pisoteio)}</em></div>
+          <div class="medida"><span>Manutenção</span><div class="barra">${nivel(g.manutencao)}</div><em>${nomeNivel(g.manutencao)}</em></div>
+        </div>
+        <ul class="pontos">${g.pontos.map(p => `<li>${esc(p)}</li>`).join('')}</ul>
+        <button class="btn" type="button" data-grama="${esc(g.nome)}">Orçar a ${esc(g.nome)}</button>
+      </div>
+    </article>`).join('');
+  $('#atalhos').innerHTML = D.gramas.map(g => `<a href="#grama-${slug(g.nome)}">${esc(g.nome)}</a>`).join('');
 
-  // destaques: 3 do mesmo tamanho, o primeiro é o mais forte
-  $('#trio').innerHTML = D.destaques.slice(0,3).map((v,i) => `<article class="dest${i===0?' forte':''}">
-      ${cartao(v, 'midia/destaques/' + (i+1) + '.mp4', i===0)}
-      ${i===0 ? '<span class="forte-leg">✦ o mais forte</span>' : ''}
-      <h3>${esc(v.titulo)}</h3><small>${esc(v.nicho)} · ${esc(v.formato)}</small></article>`).join('');
-
-  // tipos de obra: uma "página" por tipo, com carrossel
-  $('#atalhos').innerHTML = D.nichos.map(n => `<a href="#nicho-${slug(n.nome)}">${esc(n.nome)}</a>`).join('');
-  $('#listaNichos').innerHTML = D.nichos.map(n => {
-    const pasta = 'midia/nichos/' + slug(n.nome) + '/';
-    const cards = n.videos.map(v => cartao(v, pasta, false));
-    while (cards.length < 4) cards.push(cards.length === 0 && n.capa ? cartao({titulo:n.nome, capa:n.capa}, pasta, false) : `<div class="vid vazio">${lacuna('video','Vídeo ' + (cards.length+1), 'Vídeo vertical 9:16 em ' + pasta)}</div>`);
-    const qtd = n.videos.length;
-    return `<div class="nicho" id="nicho-${slug(n.nome)}">
-      <div class="nicho-topo"><div><h3>${esc(n.nome)}<span class="qtd">${qtd} ${qtd===1?'vídeo':'vídeos'}</span></h3>${qtd < 3 ? '<span class="min">mínimo 3 vídeos</span>' : ''}</div>
-        <div class="setas"><button type="button" data-dir="-1" aria-label="Voltar">${ic.esq}</button><button type="button" data-dir="1" aria-label="Avançar">${ic.dir}</button></div></div>
-      <div class="carrossel">${cards.map((c,k) => `<div class="item">${c}<div class="leg"><b>${esc(n.nome)}</b><span>${String(k+1).padStart(2,'0')}</span></div></div>`).join('')}</div></div>`;
-  }).join('');
-
-  document.querySelectorAll('.nicho').forEach(bloco => {
-    const tr = bloco.querySelector('.carrossel'), [ant, prox] = bloco.querySelectorAll('.setas button');
-    const atualiza = () => { ant.disabled = tr.scrollLeft <= 2; prox.disabled = tr.scrollLeft + tr.clientWidth >= tr.scrollWidth - 2; };
-    bloco.querySelector('.setas').addEventListener('click', e => {
-      const b = e.target.closest('button'); if (!b) return;
-      tr.scrollBy({ left: +b.dataset.dir * tr.clientWidth, behavior: 'smooth' });
-    });
-    tr.addEventListener('scroll', atualiza, { passive:true });
-    new ResizeObserver(atualiza).observe(tr);
-    // arrastar com o mouse
-    let x0 = null, s0 = 0, moveu = false;
-    tr.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') return; x0 = e.clientX; s0 = tr.scrollLeft; moveu = false; });
-    window.addEventListener('pointermove', e => { if (x0 === null) return; const dx = e.clientX - x0; if (Math.abs(dx) > 5) { moveu = true; tr.classList.add('arrastando'); tr.scrollLeft = s0 - dx; } });
-    window.addEventListener('pointerup', () => { if (x0 === null) return; x0 = null; tr.classList.remove('arrastando'); });
-    tr.addEventListener('click', e => { if (moveu) { e.stopPropagation(); e.preventDefault(); moveu = false; } }, true);
+  // filtros por espaço
+  const filtros = [
+    { id:'todas', nome:'Todas', ok:() => true },
+    { id:'sol', nome:'☀ Sol o dia todo', ok:c => +c.dataset.sombra <= 2 },
+    { id:'sombra', nome:'🌳 Tem sombra', ok:c => +c.dataset.sombra >= 2 },
+    { id:'pisoteio', nome:'⚽ Muito uso e pisoteio', ok:c => +c.dataset.pisoteio === 3 },
+    { id:'facil', nome:'✂ Pouca manutenção', ok:c => +c.dataset.manutencao === 1 }
+  ];
+  $('#filtros').insertAdjacentHTML('beforeend', filtros.map((f,i) => `<button class="chip" type="button" data-f="${f.id}" aria-pressed="${i===0}">${f.nome}</button>`).join(''));
+  $('#filtros').addEventListener('click', e => {
+    const b = e.target.closest('.chip'); if (!b) return;
+    document.querySelectorAll('.chip').forEach(c => c.setAttribute('aria-pressed', c === b));
+    const f = filtros.find(x => x.id === b.dataset.f);
+    document.querySelectorAll('.grama').forEach(c => c.classList.toggle('apagada', !f.ok(c)));
   });
 
-  // depoimentos: nunca inventar
-  $('#deps').innerHTML = D.elogios.slice(0,3).map(e => e.texto
-    ? `<div class="dep"><blockquote>“${esc(e.texto)}”</blockquote><div><b>${esc(e.marca)}</b><br><small>${esc(e.detalhe)}</small></div></div>`
-    : `<div class="dep vazio">${ic.frase}<span>Cole aqui a frase ou o print real do cliente</span></div>`).join('');
-  $('#marcas').insertAdjacentHTML('beforeend', D.marcas.map(m => `<span>${esc(m)}</span>`).join(''));
+  // depoimentos (escondidos enquanto mostrarDepoimentos for false)
+  if (D.mostrarDepoimentos) {
+    $('#elogios').hidden = false;
+    $('#deps').innerHTML = D.elogios.map(e => e.texto ? `<div class="dep"><p>“${esc(e.texto)}”</p><b>${esc(e.marca)}</b></div>` : '<div class="dep vazio">Cole aqui a frase ou o print real do cliente</div>').join('');
+  }
 
   // contato
-  const msg = D.mensagemPronta;
-  const zap = D.whatsapp ? 'https://wa.me/' + D.whatsapp.replace(/\D/g,'') + '?text=' + encodeURIComponent(msg) : '';
-  const mail = 'mailto:' + D.email + '?subject=' + encodeURIComponent('Orçamento de grama') + '&body=' + encodeURIComponent(msg);
-  const principal = zap || mail;
-  $('#botoesContato').innerHTML = `<a class="btn" href="${esc(principal)}" target="_blank" rel="noopener">${zap ? 'Chamar no WhatsApp' : 'Pedir orçamento por e-mail'}</a>`
-    + (D.instagram ? `<a class="btn borda" href="https://instagram.com/${esc(D.instagram.replace('@',''))}" target="_blank" rel="noopener">Instagram</a>` : '');
-  const fl = $('#flutua'); fl.href = principal; fl.innerHTML = zap ? ic.zap : ic.mail;
-  $('#duvidas').innerHTML = D.duvidas.map(d => `<div><b>${esc(d.pergunta)}</b><p>${esc(d.resposta)}</p></div>`).join('');
+  $('#contatoTitulo').textContent = D.contato.titulo;
+  $('#contatoSub').textContent = D.contato.subtitulo;
+  $('#contatoTexto').textContent = D.contato.texto;
+  const num = D.whatsapp.replace(/\D/g,'');
+  const linkZap = txt => 'https://wa.me/' + num + '?text=' + encodeURIComponent(txt);
+  const linkMail = txt => 'mailto:' + D.email + '?subject=' + encodeURIComponent('Orçamento de grama') + '&body=' + encodeURIComponent(txt);
+  const contato = txt => num ? linkZap(txt) : linkMail(txt);
+  $('#botoesContato').innerHTML = `<button class="btn ouro" type="button" id="abreOrc">${ic.lista}Fazer orçamento</button>`
+    + (num ? `<a class="btn zap" href="${esc(linkZap(D.mensagemPronta))}" target="_blank" rel="noopener">${ic.zap}WhatsApp</a>` : '');
+  const fl = $('#flutua'); fl.href = contato(D.mensagemPronta); fl.innerHTML = num ? ic.zap : ic.mail;
+  $('#linksRodape').innerHTML = (D.instagram ? `<a href="https://instagram.com/${esc(D.instagram)}" target="_blank" rel="noopener">Instagram @${esc(D.instagram)}</a>` : '') + `<a href="mailto:${esc(D.email)}">${esc(D.email)}</a>`;
+  $('#direitos').textContent = '© ' + new Date().getFullYear() + ' Seu Gramado. Todos os direitos reservados.';
 
-  // formulário (só aparece se DADOS.formspree estiver preenchido)
-  if (D.formspree) {
-    $('#formArea').innerHTML = `<form class="form" id="orc" novalidate>
-      <label>Nome<input name="nome" required autocomplete="name"></label>
-      <label>WhatsApp<input name="whatsapp" required inputmode="tel" autocomplete="tel"></label>
-      <label>Cidade e CEP da entrega<input name="empresa" required></label>
-      <label>Metragem em m²<input name="produto" required inputmode="decimal"></label>
-      <label class="inteiro">Para quando precisa<input name="prazo" required></label>
+  // perguntas frequentes (abre e fecha)
+  $('#faq').innerHTML = D.duvidas.map(d => `<details><summary>${esc(d.pergunta)}<i aria-hidden="true"></i></summary><p>${neg(d.resposta)}</p></details>`).join('');
+
+  // janela de orçamento
+  const jan = $('#janela');
+  $('#formArea').innerHTML = `<form class="form" id="orc" novalidate>
+      <label>Seu nome<input name="nome" required autocomplete="name"></label>
+      <label>Cidade e CEP da entrega<input name="cidade" required placeholder="Ex. Sorocaba, 18000-000"></label>
+      <label>Metragem em m²<input name="m2" required inputmode="decimal" placeholder="Ex. 150"></label>
+      <label>Tipo de grama<select name="grama">${D.gramas.map(g => `<option>${esc(g.nome)}</option>`).join('')}<option>Ainda não sei, quero ajuda</option></select></label>
+      <p class="dica inteiro">Não sabe a metragem? Multiplique o comprimento pela largura da área. Ex. 5 m × 8 m = 40 m².</p>
+      <label>Para quando precisa<input name="prazo" required placeholder="Ex. próxima semana"></label>
+      <label>É para<select name="para"><option>Minha casa</option><option>Uma obra ou cliente</option><option>Condomínio ou empresa</option><option>Sítio ou chácara</option></select></label>
       <input class="esconde" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <button class="btn" type="submit">Pedir orçamento</button><p class="erro" id="erro" hidden></p></form>`;
-    $('#orc').addEventListener('submit', async e => {
-      e.preventDefault(); const f = e.target;
-      if (!f.checkValidity()) { f.reportValidity(); return; }
-      const b = f.querySelector('button'); b.disabled = true; b.textContent = 'Enviando...';
-      try {
-        const r = await fetch(D.formspree, { method:'POST', body:new FormData(f), headers:{ Accept:'application/json' } });
-        if (!r.ok) throw new Error();
-        $('#formArea').innerHTML = '<p class="ok">Recebi! Te chamo em breve.</p>';
-      } catch {
-        b.disabled = false; b.textContent = 'Pedir orçamento';
-        const er = $('#erro'); er.hidden = false;
-        er.innerHTML = `Não deu para enviar agora. <a class="btn" href="${esc(principal)}" target="_blank" rel="noopener">Falar direto com a gente</a>`;
-      }
-    });
-  }
-
-  // player grande
-  const player = $('#player'), pv = $('#playerVideo');
-  const abrirPlayer = (src, titulo) => {
-    pv.src = src; player.hidden = false; pv.muted = false; pv.play().catch(() => {});
-    player.querySelector('.x').focus();
-    if (window.umami && typeof window.umami.track === 'function') {
-      try { window.umami.track(('video-' + slug(titulo)).slice(0,50)); } catch {}
-    }
-  };
-  const fecharPlayer = () => { pv.pause(); pv.removeAttribute('src'); pv.load(); player.hidden = true; };
-  player.addEventListener('click', e => { if (e.target === player || e.target.closest('.x')) fecharPlayer(); });
-  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !player.hidden) fecharPlayer(); });
-
-  const toque = matchMedia('(hover: none)').matches;
-  const calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  document.querySelectorAll('.vid[data-video]').forEach(m => {
-    const v = m.querySelector('video');
-    m.addEventListener('click', () => abrirPlayer(m.dataset.video, m.dataset.titulo));
-    m.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); abrirPlayer(m.dataset.video, m.dataset.titulo); } });
-    if (!v.hasAttribute('data-auto') && !toque) {
-      m.addEventListener('mouseenter', () => v.play().catch(() => {}));
-      m.addEventListener('mouseleave', () => v.pause());
-    }
+      <p class="aviso" id="avisoOrc" role="status"></p>
+      <button class="btn vivo" type="submit">${num ? 'Enviar pelo WhatsApp' : 'Enviar pedido de orçamento'}</button></form>`;
+  const form = $('#orc');
+  const abrir = grama => { if (grama) form.grama.value = grama; jan.hidden = false; form.nome.focus(); };
+  const fechar = () => { jan.hidden = true; };
+  $('#abreOrc').addEventListener('click', () => abrir());
+  $('#gramas').addEventListener('click', e => { const b = e.target.closest('[data-grama]'); if (b) abrir(b.dataset.grama); });
+  jan.addEventListener('click', e => { if (e.target === jan || e.target.closest('.x')) fechar(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !jan.hidden) fechar(); });
+  form.m2.addEventListener('input', () => {
+    const m = parseFloat(form.m2.value.replace(',', '.'));
+    $('#avisoOrc').textContent = m > 0 && m < 100 ? 'Nosso pedido mínimo é de 100 m². Se quiser, envie mesmo assim que a gente conversa.' : '';
   });
-  // só o primeiro destaque toca sozinho, sem som, quando aparece na tela
-  const auto = document.querySelector('video[data-auto]');
-  if (auto && !calmo && 'IntersectionObserver' in window) {
-    const io = new IntersectionObserver(es => es.forEach(x => x.isIntersecting ? auto.play().catch(() => {}) : auto.pause()), { threshold:.4 });
-    io.observe(auto);
-  }
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    if (!form.checkValidity()) { form.reportValidity(); return; }
+    const f = Object.fromEntries(new FormData(form));
+    const msg = `Oi, Seu Gramado! Quero um orçamento.\nNome ${f.nome}\nEntrega em ${f.cidade}\nMetragem ${f.m2} m²\nGrama ${f.grama}\nPrazo ${f.prazo}\nÉ para ${f.para}`;
+    if (D.formspree) { try { await fetch(D.formspree, { method:'POST', body:new FormData(form), headers:{ Accept:'application/json' } }); } catch {} }
+    window.open(contato(msg), '_blank', 'noopener');
+    $('#formArea').innerHTML = `<p class="ok">Prontinho! Abrimos a mensagem com o seu pedido. É só enviar que a gente responde com o valor.</p><p class="apoio" style="margin:8px 0 0">Se a mensagem não abriu, <a href="${esc(contato(msg))}" target="_blank" rel="noopener">clique aqui</a>.</p>`;
+  });
 
-  // abre no tipo de obra certo com ?c=nome
-  const pedido = new URLSearchParams(location.search).get('c');
-  if (pedido) { const alvo = document.getElementById('nicho-' + slug(pedido)); if (alvo) setTimeout(() => alvo.scrollIntoView(), 80); }
-
-  // botão de voltar ao topo aparece depois de rolar um pouco
+  // botão de voltar ao topo
   const sobe = $('#sobe');
   const vigia = () => sobe.classList.toggle('mostra', scrollY > 500);
   addEventListener('scroll', vigia, { passive:true }); vigia();
 
   // menu do celular
-  const abre = $('.abre'), gav = $('#gaveta');
-  abre.addEventListener('click', () => { const a = gav.classList.toggle('aberta'); abre.setAttribute('aria-expanded', a); });
-  gav.addEventListener('click', e => { if (e.target.closest('a')) { gav.classList.remove('aberta'); abre.setAttribute('aria-expanded','false'); } });
+  const ab = $('.abre'), gav = $('#gaveta');
+  ab.addEventListener('click', () => { const a = gav.classList.toggle('aberta'); ab.setAttribute('aria-expanded', a); });
+  gav.addEventListener('click', e => { if (e.target.closest('a')) { gav.classList.remove('aberta'); ab.setAttribute('aria-expanded','false'); } });
+
+  // abre na grama certa com ?c=nome-da-grama
+  const pedido = new URLSearchParams(location.search).get('c');
+  if (pedido) { const alvo = document.getElementById('grama-' + slug(pedido)); if (alvo) setTimeout(() => alvo.scrollIntoView(), 80); }
 
   // métricas Umami, criadas só se DADOS.umami tiver o ID
   if (D.umami) {
@@ -484,111 +498,116 @@ document.addEventListener('DOMContentLoaded', iniciar);
 <script>
 // =====================================================================
 // DADOS DO SITE. Troque aqui e a página inteira se atualiza sozinha.
-// Deixe "" (vazio) no que ainda não tiver: o site mostra um espaço listrado com dica.
+// Para deixar um trecho em negrito verde-escuro, coloque entre **asteriscos**.
 // =====================================================================
 const DADOS = {
-  // Nome da marca
   nome: "Seu Gramado",
-
-  // Instagram, sem o @
   instagram: "seugramado",
 
-  // WhatsApp só com números, com 55 e DDD, ex. "5515999998888". Vazio = o botão vira e-mail
+  // WhatsApp só com números, com 55 e DDD, ex. "5515999998888".
+  // Enquanto estiver vazio, o botão de WhatsApp não aparece e os pedidos vão por e-mail
   whatsapp: "",
-
-  // E-mail que recebe os pedidos quando não há WhatsApp
   email: "seugramado@gmail.com",
-
-  // Endereço do site publicado. Se mudar, troque também nas tags og do topo do arquivo
   site: "https://seu-gramado.github.io/seu-gramado/",
 
-  // Link do formulário do Formspree, ex. "https://formspree.io/f/abcdwxyz". Vazio = sem formulário
+  // Formspree (opcional). Se preencher, o pedido de orçamento também chega por lá
   formspree: "",
-
-  // ID do site no Umami (métricas de acesso e vídeos mais vistos). Vazio = sem métricas
+  // ID do Umami para contar os acessos. Vazio = sem métricas
   umami: "",
 
-  // Etiqueta verde acima do nome, na capa
-  etiquetaCapa: "Grama em placas · direto do produtor",
+  // Tarja verde que passa no topo
+  tarja: "ENTREGA PARA TODO O PAÍS A PARTIR DE 100 M² · FRETE CALCULADO NA NEGOCIAÇÃO",
 
-  // Linha que aparece abaixo do nome na capa
-  nichosResumo: "grama esmeralda, São Carlos e outras variedades · Itapetininga, SP",
-
-  // Frase do que a marca faz e o slogan
-  frase: "Nós vendemos grama com tradição, qualidade, comprometimento e um prazo curto de entrega!",
-  slogan: "O verde que valoriza o seu espaço.",
-
-  // Os 3 números da capa
-  provas: [
-    { numero: "40+",        rotulo: "vídeos gravados" },
-    { numero: "350+",       rotulo: "marcas atendidas" },
-    { numero: "até 7 dias", rotulo: "para a entrega" }
+  // Capa
+  etiquetaCapa: "Direto do produtor · Itapetininga, SP",
+  capaTexto: [
+    "Grama em placas de **altíssima qualidade**, colhida fresca e entregue **em 2 a 7 dias** na sua cidade, em qualquer lugar do Brasil.",
+    "Aqui você **só paga quando a grama chega** e confere tudo de perto. Prefere o cartão? Parcelamos **em até 5x sem juros**."
   ],
-
-  // Texto do selo redondo que gira no canto da foto da capa
+  slogan: "O verde que valoriza o seu espaço.",
+  provas: [
+    { numero: "+1000",      rotulo: "clientes atendidos" },
+    { numero: "até 7 dias", rotulo: "para entrega" },
+    { numero: "Na entrega", rotulo: "você paga" }
+  ],
+  garantias: ["Nada de pagar adiantado", "Grama colhida no dia", "A gente calcula os seus m²"],
   seloGira: "SEU GRAMADO · DIRETO DO PRODUTOR · ",
 
-  // Fotos (caminho dentro da pasta do site)
-  fotoCapa: "midia/capa.jpg",
-  fotoSobre: "midia/sobre.jpg",
-
-  // Sobre nós. Título e um parágrafo por item
+  // Sobre nós
   tituloSobre: "Prazer, nós somos a Seu Gramado.",
   sobreTexto: [
-    "Somos a Seu Gramado, de Itapetininga, no interior de São Paulo. Trabalhamos com grama em placas direto do produtor, colhida fresca e levada até o seu endereço.",
-    "A gente acompanha cada pedido de perto, do cálculo dos metros até a grama chegar na sua casa, obra ou condomínio.",
-    "Quem compra com a gente quer um gramado bonito sem dor de cabeça. É isso que a gente entrega."
+    "Uma empresa tradicional, de Itapetininga, no interior de São Paulo. Trabalhamos com grama de **altíssima qualidade direto do produtor**, colhida fresca e levada até o seu endereço.",
+    "Acompanhamos cada pedido de perto, do cálculo dos m² até a grama chegar na sua casa, obra, condomínio ou cliente.",
+    "Quem compra com a gente quer um gramado bonito sem dor de cabeça. Essa é a nossa **missão e compromisso com você!**"
   ],
-
-  // Os três diferenciais (aparecem com o check)
   diferenciais: [
     "Grama colhida fresca e entregue em poucos dias",
     "Você só paga quando recebe e confere a grama",
-    "A gente calcula os m² e orienta o plantio com você"
+    "A gente calcula os m² e orienta os próximos passos"
   ],
-
-  // Selo em pílula branca do Sobre nós. "destaque" aparece em verde
   selo: { antes: "Entrega em todo o Brasil", destaque: "a partir de 100 m²" },
 
-  // Os 3 MELHORES vídeos (o primeiro é o mais forte). video = "midia/destaques/1.mp4" quando tiver o arquivo
-  // capa = foto mostrada enquanto o vídeo não chega. res = resultado real, ex. "116 vendas" (vazio se não tiver)
-  destaques: [
-    { titulo: "Talude gramado de ponta a ponta", nicho: "Taludes", formato: "nativo", video: "", capa: "midia/fotos/talude.jpg", res: "" },
-    { titulo: "Rega certa nos primeiros dias", nicho: "Residencial", formato: "tutorial", video: "", capa: "midia/fotos/irrigacao.jpg", res: "" },
-    { titulo: "Área comum de condomínio", nicho: "Condomínios", formato: "nativo", video: "", capa: "midia/fotos/condominio.jpg", res: "" }
+  // Nossos produtos. sombra, pisoteio e manutenção vão de 1 (baixa) a 3 (alta)
+  // folha = fina, media ou larga (muda o desenho quando não há foto). foto = caminho da imagem, se tiver
+  gramas: [
+    { nome: "Esmeralda", cientifico: "Zoysia japonica", destaque: "A mais vendida do Brasil", foto: "midia/fotos/placas.jpg", folha: "fina", tom: "#2E9A57",
+      ideal: "A escolha certa para **quintais, jardins e áreas de lazer** que pegam sol.",
+      sombra: 1, pisoteio: 3, manutencao: 1,
+      pontos: ["Folhas finas e macias, forma um tapete denso", "Aguenta bem a rotina de crianças e pets", "Cresce devagar, então pede poucos cortes", "Precisa de sol direto boa parte do dia"] },
+    { nome: "São Carlos Plus", cientifico: "Axonopus sp.", destaque: "Vai bem na meia-sombra", foto: "", folha: "larga", tom: "#1F7A45",
+      ideal: "Para **cantos com sombra de árvores ou muros** e casas de campo.",
+      sombra: 2, pisoteio: 2, manutencao: 2,
+      pontos: ["Folhas largas e verde intenso", "Cresce a pleno sol ou em meia-sombra", "Mantém a cor bonita mesmo no frio", "Gosta de rega regular, sofre na seca"] },
+    { nome: "Bermudas Celebration", cientifico: "Cynodon dactylon 'Celebration'", destaque: "Padrão de estádio", foto: "", folha: "fina", tom: "#2B6E4C",
+      ideal: "Para **campos de futebol e áreas de uso intenso**.",
+      sombra: 1, pisoteio: 3, manutencao: 3,
+      pontos: ["Folha fina, verde-azulado escuro", "Altíssima resistência ao pisoteio", "Se recupera rápido do desgaste", "Pede sol pleno, cortes frequentes e adubação"] },
+    { nome: "Coreana", cientifico: "Zoysia tenuifolia", destaque: "Visual de tapete fofo", foto: "", folha: "fina", tom: "#3DA265",
+      ideal: "Para **jardins ornamentais**, canteiros e entre pedras, com pouca circulação.",
+      sombra: 1, pisoteio: 1, manutencao: 1,
+      pontos: ["Folhas muito finas, aspecto macio e almofadado", "Cresce muito devagar, quase não precisa cortar", "Não é indicada para pisoteio frequente", "Prefere sol, regas e adubação em dia"] },
+    { nome: "Santo Agostinho", cientifico: "Stenotaphrum secundatum", destaque: "A mais tolerante à sombra", foto: "", folha: "larga", tom: "#24804A",
+      ideal: "Para **áreas sombreadas e casas no litoral**.",
+      sombra: 3, pisoteio: 1, manutencao: 2,
+      pontos: ["Folhas largas, macias e verde-escuro", "Lida bem com sombra parcial", "Tolera a maresia do litoral", "Não aguenta pisoteio intenso"] },
+    { nome: "Batatais", cientifico: "Paspalum notatum", destaque: "Nativa e muito rústica", foto: "", folha: "media", tom: "#4FA86C",
+      ideal: "Para **sítios, áreas grandes e campos** com sol o dia todo.",
+      sombra: 1, pisoteio: 3, manutencao: 1,
+      pontos: ["Nativa do Brasil, muito resistente", "Aguenta seca e pisoteio", "Pede pouca adubação", "Não vai bem na sombra"] }
   ],
 
-  // Tipos de obra. Cada um precisa de pelo menos 3 vídeos na pasta midia/nichos/nome-do-tipo/
-  // Ex. de vídeo: { titulo: "Quintal pronto", video: "midia/nichos/residencial/1.mp4" }
-  nichos: [
-    { nome: "Residencial", capa: "midia/fotos/casa-campo.jpg", videos: [] },
-    { nome: "Condomínios", capa: "midia/fotos/capela.jpg", videos: [] },
-    { nome: "Taludes e calçadas", capa: "midia/fotos/calcada.jpg", videos: [] }
-  ],
-
-  // Depoimentos REAIS de clientes. Nunca invente. Vazio = espaço tracejado com dica
+  // Depoimentos REAIS de clientes. Escondidos por enquanto (mude para true para mostrar)
+  mostrarDepoimentos: false,
   elogios: [
-    { texto: "", marca: "", detalhe: "" },
-    { texto: "", marca: "", detalhe: "" },
-    { texto: "", marca: "", detalhe: "" }
+    { texto: "", marca: "" },
+    { texto: "", marca: "" },
+    { texto: "", marca: "" }
   ],
 
-  // Gramas que trabalhamos (faixa e pílulas)
-  marcas: ["Esmeralda", "São Carlos Plus", "Bermudas Celebration", "Coreana", "Santo Agostinho", "Batatais"],
-
-  // Mensagem que já vai pronta no WhatsApp ou no e-mail
+  // Contato
+  contato: {
+    titulo: "Deixe o seu espaço mais verde",
+    subtitulo: "Vamos começar a tocar o seu projeto?",
+    texto: "Deixe aqui algumas informações importantes para prepararmos o seu orçamento. Leva apenas 5 minutinhos!"
+  },
   mensagemPronta: "Oi, Seu Gramado! Vi o site e quero um orçamento de grama.",
 
-  // Dúvidas do contato
+  // Perguntas frequentes
   duvidas: [
-    { pergunta: "Qual o pedido mínimo?", resposta: "Entregamos a partir de 100 m², em qualquer cidade do Brasil." },
-    { pergunta: "Quanto custa o frete?", resposta: "O frete é calculado pela nossa central a partir do seu CEP e da metragem. Você recebe o valor total antes de fechar." },
-    { pergunta: "Como funciona o pagamento?", resposta: "Você só paga quando a grama chega e você confere a qualidade e a quantidade." },
-    { pergunta: "Qual o prazo?", resposta: "A entrega acontece em até 7 dias, conforme a região." }
-  ],
-
-  // Texto do rodapé
-  rodape: "Grama em placas · Itapetininga, SP"
+    { pergunta: "Qual o pedido mínimo?", resposta: "Entregamos a partir de **100 m²**, em qualquer cidade do Brasil." },
+    { pergunta: "Quanto custa o frete?", resposta: "O frete é calculado na negociação, pela nossa central, a partir do seu CEP e da metragem. Você recebe o **valor total antes de fechar**, sem surpresa." },
+    { pergunta: "Como funciona o pagamento?", resposta: "Você **só paga quando a grama chega** e confere a qualidade e a quantidade. Se preferir, parcelamos **em até 5x sem juros no cartão**." },
+    { pergunta: "Em quanto tempo a grama chega?", resposta: "A entrega leva de **2 a 7 dias**, conforme a região e a quantidade." },
+    { pergunta: "Vocês entregam na minha cidade?", resposta: "Sim. Entregamos em **todo o Brasil** a partir de 100 m². Manda o seu CEP que a gente confirma o prazo e o frete." },
+    { pergunta: "Quantas placas eu preciso?", resposta: "Meça o comprimento e a largura da área e multiplique um pelo outro. Na medida mais comum, **4 placas cobrem 1 m²**. Some uma pequena margem para os recortes nos cantos. Se preferir, a gente faz a conta com você." },
+    { pergunta: "Qual grama é a melhor para o meu espaço?", resposta: "Depende do sol e do uso. Para quintais com sol, a **Esmeralda** é a mais escolhida. Com sombra, **São Carlos Plus** ou **Santo Agostinho**. Para muito pisoteio, **Bermudas Celebration** ou **Batatais**. Veja a seção Nossos produtos ou fale com a gente." },
+    { pergunta: "A grama chega fresca?", resposta: "Sim. A grama é **colhida perto do dia da entrega**, direto do produtor, para chegar viva e bem verde. Você confere tudo antes de pagar." },
+    { pergunta: "Vocês fazem o plantio?", resposta: "Nós vendemos e entregamos a grama. O plantio fica com você ou com o seu jardineiro, e a gente **orienta o passo a passo** do preparo do solo até a primeira rega." },
+    { pergunta: "Preciso plantar no mesmo dia?", resposta: "O ideal é plantar **no dia da entrega**. Se não der, guarde as placas na sombra e molhe levemente até o plantio." },
+    { pergunta: "Como preparo o terreno?", resposta: "Tire pedras, entulho, mato e raízes, afofe a terra e deixe o terreno bem nivelado. Um solo bem preparado faz a grama **enraizar mais rápido**." },
+    { pergunta: "Atendem paisagistas, construtoras e condomínios?", resposta: "Sim. Atendemos pedidos grandes e recorrentes, com **prazo combinado e atendimento direto**. Fale com a gente para montar a proposta." },
+    { pergunta: "Posso plantar em qualquer época do ano?", resposta: "Pode. Na primavera e no verão a grama enraíza mais rápido. No outono e no inverno ela cresce mais devagar, mas funciona bem com a **rega em dia**." }
+  ]
 };
 </script>
 </body>
