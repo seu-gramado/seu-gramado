@@ -94,7 +94,7 @@ h1,h2{color:var(--cor)}
       <a class="marca" href="#topo"><img src="midia/logo-claro.png" alt="Seu Gramado, o verde que valoriza seu espaço"></a>
       <nav aria-label="Seções">
         <a href="#sobre">Sobre nós</a><a href="#produtos">Nossos produtos</a><a href="#duvidas">Perguntas</a><a href="#contato">Contato</a>
-        <a class="btn vivo" href="#contato">Falar com a gente</a>
+        <a class="btn vivo" href="#contato" data-orc>Falar com a gente</a>
       </nav>
       <button class="abre" type="button" aria-expanded="false" aria-controls="gaveta">Menu</button>
     </div>
@@ -135,7 +135,7 @@ h1,h2{color:var(--cor)}
       <p class="lead2" id="lead2"></p>
       <p class="slogan" data-d="slogan"></p>
       <div class="numeros" id="numeros"></div>
-      <div class="botoes"><a class="btn vivo" href="#contato">Falar com a gente</a></div>
+      <div class="botoes"><a class="btn vivo" href="#contato" data-orc>Falar com a gente</a></div>
       <ul class="garantias" id="garantias"></ul>
     </div>
     <div class="foto">
@@ -296,7 +296,7 @@ h1,h2{color:var(--cor)}
 </footer>
 
 <style>
-.flutua{position:fixed;right:18px;bottom:18px;z-index:50;width:54px;height:54px;border-radius:50%;background:var(--verde-escuro);color:#fff;display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.18)}
+.flutua{border:0;cursor:pointer;position:fixed;right:18px;bottom:18px;z-index:50;width:54px;height:54px;border-radius:50%;background:var(--verde-escuro);color:#fff;display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.18)}
 .flutua svg{width:24px;height:24px}
 .sobe{position:fixed;right:21px;bottom:84px;z-index:50;width:48px;height:48px;border-radius:50%;background:#fff;border:1px solid var(--linha);display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.08);opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .25s,transform .25s,visibility .25s}
 .sobe.mostra{opacity:1;visibility:visible;transform:none}
@@ -320,7 +320,7 @@ h1,h2{color:var(--cor)}
 @media(max-width:520px){.wrap{padding:0 16px}.secao{padding:60px 0}.botoes .btn{flex:1 1 100%}.form{grid-template-columns:minmax(0,1fr)}.caixa{padding:24px 18px}.rodape .topo-rod{padding:24px 16px}}
 </style>
 <a class="sobe" id="sobe" href="#topo" aria-label="Voltar ao topo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#108044" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
-<a class="flutua" id="flutua" target="_blank" rel="noopener" aria-label="Falar com a Seu Gramado"></a>
+<button class="flutua" id="flutua" type="button" data-orc aria-label="Fazer orçamento com a Seu Gramado"></button>
 <div class="janela" id="janela" hidden role="dialog" aria-modal="true" aria-labelledby="tOrc">
   <div class="caixa">
     <button class="x" type="button" aria-label="Fechar">✕</button>
@@ -428,9 +428,8 @@ function iniciar(){
   const linkZap = txt => 'https://wa.me/' + num + '?text=' + encodeURIComponent(txt);
   const linkMail = txt => 'mailto:' + D.email + '?subject=' + encodeURIComponent('Orçamento de grama') + '&body=' + encodeURIComponent(txt);
   const contato = txt => num ? linkZap(txt) : linkMail(txt);
-  $('#botoesContato').innerHTML = `<button class="btn ouro" type="button" id="abreOrc">${ic.lista}Fazer orçamento</button>`
-    + (num ? `<a class="btn zap" href="${esc(linkZap(D.mensagemPronta))}" target="_blank" rel="noopener">${ic.zap}WhatsApp</a>` : '');
-  const fl = $('#flutua'); fl.href = contato(D.mensagemPronta); fl.innerHTML = num ? ic.zap : ic.mail;
+  $('#botoesContato').innerHTML = `<button class="btn ouro" type="button" id="abreOrc">${ic.lista}Fazer orçamento</button>`;
+  const fl = $('#flutua'); fl.innerHTML = num ? ic.zap : ic.mail;
   $('#linksRodape').innerHTML = (D.instagram ? `<a href="https://instagram.com/${esc(D.instagram)}" target="_blank" rel="noopener">Instagram @${esc(D.instagram)}</a>` : '') + `<a href="mailto:${esc(D.email)}">${esc(D.email)}</a>`;
   $('#direitos').textContent = '© ' + new Date().getFullYear() + ' Seu Gramado. Todos os direitos reservados.';
 
@@ -454,6 +453,7 @@ function iniciar(){
   const abrir = grama => { if (grama) form.grama.value = grama; jan.hidden = false; form.nome.focus(); };
   const fechar = () => { jan.hidden = true; };
   $('#abreOrc').addEventListener('click', () => abrir());
+  document.addEventListener('click', e => { const b = e.target.closest('[data-orc]'); if (b) { e.preventDefault(); abrir(); } });
   $('#gramas').addEventListener('click', e => { const b = e.target.closest('[data-grama]'); if (b) abrir(b.dataset.grama); });
   jan.addEventListener('click', e => { if (e.target === jan || e.target.closest('.x')) fechar(); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && !jan.hidden) fechar(); });
