@@ -447,7 +447,7 @@ function iniciar(){
       <p class="dica inteiro">Não sabe a metragem? Multiplique o comprimento pela largura da área. Ex. 5 m × 8 m = 40 m².</p>
       <label>Para quando precisa<input name="prazo" required placeholder="Ex. próxima semana"></label>
       <label>É para<select name="para"><option>Minha casa</option><option>Uma obra ou cliente</option><option>Condomínio ou empresa</option><option>Sítio ou chácara</option></select></label>
-      <input class="esconde" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input class="esconde" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
       <p class="aviso" id="avisoOrc" role="status"></p>
       <button class="btn vivo" type="submit">${num ? 'Enviar pelo WhatsApp' : 'Enviar pedido de orçamento'}</button></form>`;
   const form = $('#orc');
@@ -465,10 +465,21 @@ function iniciar(){
     e.preventDefault();
     if (!form.checkValidity()) { form.reportValidity(); return; }
     const f = Object.fromEntries(new FormData(form));
+    if (form.botcheck.checked) return;
     const msg = `Oi, Seu Gramado! Quero um orçamento.\nNome ${f.nome}\nEntrega em ${f.cidade}\nMetragem ${f.m2} m²\nGrama ${f.grama}\nPrazo ${f.prazo}\nÉ para ${f.para}`;
-    if (D.formspree) { try { await fetch(D.formspree, { method:'POST', body:new FormData(form), headers:{ Accept:'application/json' } }); } catch {} }
+    const btn = form.querySelector('button[type=submit]'); btn.disabled = true; btn.textContent = 'Enviando...';
+    // 1. manda para o e-mail pelo Web3Forms
+    const envio = D.web3forms ? fetch('https://api.web3forms.com/submit', {
+      method:'POST',
+      headers:{ 'Content-Type':'application/json', Accept:'application/json' },
+      body: JSON.stringify({ access_key:D.web3forms, subject:'Novo pedido de orçamento pelo site: ' + f.nome, from_name:'Site Seu Gramado',
+        'Nome':f.nome, 'Cidade e CEP':f.cidade, 'Metragem (m²)':f.m2, 'Tipo de grama':f.grama, 'Para quando':f.prazo, 'É para':f.para })
+    }).then(r => r.json()).then(j => !!j.success).catch(() => false) : Promise.resolve(false);
+    // 2. abre o WhatsApp com a mensagem pronta (ou o e-mail, se não houver número)
     window.open(contato(msg), '_blank', 'noopener');
-    $('#formArea').innerHTML = `<p class="ok">Prontinho! Abrimos a mensagem com o seu pedido. É só enviar que a gente responde com o valor.</p><p class="apoio" style="margin:8px 0 0">Se a mensagem não abriu, <a href="${esc(contato(msg))}" target="_blank" rel="noopener">clique aqui</a>.</p>`;
+    const foiEmail = await envio;
+    $('#formArea').innerHTML = `<p class="ok">Prontinho! Recebemos o seu pedido.</p><p class="apoio" style="margin:8px 0 0">Abrimos o WhatsApp com a mensagem pronta. É só apertar enviar que a gente responde com o valor. Se não abriu, <a href="${esc(contato(msg))}" target="_blank" rel="noopener">clique aqui</a>.</p>`;
+    if (!foiEmail && D.web3forms) console.warn('O envio por e-mail não confirmou.');
   });
 
   // botão de voltar ao topo
@@ -506,12 +517,12 @@ const DADOS = {
 
   // WhatsApp só com números, com 55 e DDD, ex. "5515999998888".
   // Enquanto estiver vazio, o botão de WhatsApp não aparece e os pedidos vão por e-mail
-  whatsapp: "",
+  whatsapp: "5511933665478",
   email: "seugramado@gmail.com",
   site: "https://seu-gramado.github.io/seu-gramado/",
 
-  // Formspree (opcional). Se preencher, o pedido de orçamento também chega por lá
-  formspree: "",
+  // Chave do Web3Forms. Com ela, cada pedido de orçamento chega no e-mail cadastrado no Web3Forms
+  web3forms: "6bec251f-9241-4c4c-a613-1f3353e02db4",
   // ID do Umami para contar os acessos. Vazio = sem métricas
   umami: "",
 
