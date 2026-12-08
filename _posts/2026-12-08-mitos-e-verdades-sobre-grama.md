@@ -70,7 +70,7 @@ Quem pensa em colocar grama no terreno costuma ouvir de tudo. Que dá trabalho d
 
 ### "A grama Esmeralda aguenta sombra"
 
-**Mito.** A Esmeralda precisa de sol direto boa parte do dia. Em sombra de árvore copada ou de muro alto, ela afina e abre falhas. Para esses cantos, São Carlos e Santo Agostinho costumam ir melhor. Veja a comparação completa em [Esmeralda ou São Carlos]({{ '/blog/grama-esmeralda-ou-sao-carlos/' | relative_url }}).
+**Mito.** A Esmeralda precisa de sol direto boa parte do dia. Em sombra de árvore copada ou de muro alto, ela afina e abre falhas. Para esses cantos, a São Carlos Plus costuma ir melhor. Veja a comparação completa em [Esmeralda ou São Carlos]({{ '/blog/grama-esmeralda-ou-sao-carlos/' | relative_url }}).
 
 ### "Xixi de cachorro mata a grama"
 

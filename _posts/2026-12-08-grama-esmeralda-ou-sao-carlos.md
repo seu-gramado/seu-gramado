@@ -24,7 +24,7 @@ pontos_chave:
   - "O preço final depende mais do frete do que da diferença entre as gramas."
 faq:
   - p: "A grama Esmeralda aguenta sombra?"
-    r: "Aguenta pouca. Em meia-sombra leve ela até sobrevive, mas fica mais rala e demora a fechar falhas. Debaixo de árvore copada ou do lado sul de um muro alto, a São Carlos ou a Santo Agostinho costumam dar resultado melhor."
+    r: "Aguenta pouca. Em meia-sombra leve ela até sobrevive, mas fica mais rala e demora a fechar falhas. Debaixo de árvore copada ou do lado sul de um muro alto, a São Carlos Plus costuma dar resultado melhor."
   - p: "Qual das duas fica amarelada no inverno?"
     r: "A Esmeralda pode perder um pouco da cor e crescer bem menos nos meses frios, principalmente em regiões de geada, e volta a ficar verde com o calor. A São Carlos mantém a cor melhor no frio, por isso é muito usada no Sul e em regiões serranas."
   - p: "Qual grama é melhor para quem tem cachorro?"
@@ -38,7 +38,7 @@ fontes:
     url: "https://edisciplinas.usp.br/pluginfile.php/2331322/mod_resource/content/2/Aula%20%20Gramados.pdf"
   - nome: "Prefeitura de Belo Horizonte, caderno técnico com as gramas usadas em obras públicas"
     url: "https://prefeitura.pbh.gov.br/sites/default/files/estrutura-de-governo/sudecap/normas-padroes/VA-CADERNO/Capitulo21/CAP21-22-08-02.pdf"
-  - nome: "UNESP, estudo com as gramas Esmeralda, São Carlos Plus, Zeon e Bermudas Celebration"
+  - nome: "UNESP, estudo comparativo de gramas, incluindo Esmeralda e São Carlos Plus"
     url: "https://repositorio.unesp.br/bitstreams/291fc32f-cca2-4e09-bbf1-b7c7c1974558/download"
 desdobramento:
   - "Post de pergunta 'Seu quintal é time sol ou time sombra?'"
@@ -71,7 +71,7 @@ Num dia de sol, observe a área de manhã, ao meio-dia e no meio da tarde. Depoi
 2. **Tem árvore copada, muro alto ou construção que faz sombra metade do dia ou mais?** Nesse trecho, prefira a São Carlos.
 3. **Vai ter futebol, criança brincando ou cachorro correndo?** Ponto para a Esmeralda.
 4. **A cidade tem geada ou inverno rigoroso?** Ponto para a São Carlos.
-5. **Quase não bate sol?** Aí vale olhar a Santo Agostinho, que é a mais tolerante à sombra, ou repensar a área com forração e canteiros.
+5. **Quase não bate sol?** Aí nenhuma grama fica bonita, e vale repensar a área com forração e canteiros.
 {: .passos}
 
 <div class="dica"><span class="ic">☀️</span><p><strong>Dica rápida.</strong> Fotografe a área às 9h, às 12h e às 15h e mande para a gente no WhatsApp. Com as fotos fica fácil indicar a grama certa para cada parte do terreno.</p></div>
@@ -107,14 +107,11 @@ Em troca, ela pede rega mais regular no calor e não aguenta tanto pisoteio pesa
 
 É mais comum do que parece. Nesse caso, a melhor solução costuma ser **usar as duas gramas**. Esmeralda na parte aberta e São Carlos no trecho sombreado. A diferença de folha aparece na divisa, então capriche no acabamento com um caminho de pedras, uma borda ou um canteiro entre elas.
 
-## Outras gramas que vale conhecer
+## E a grama Batatais?
 
-- **Bermudas Celebration.** Padrão de campo de futebol, altíssima resistência ao pisoteio, mas pede sol pleno, cortes frequentes e adubação.
-- **Santo Agostinho.** A mais tolerante à sombra entre as gramas comuns e boa para o litoral, mas não aguenta muito pisoteio.
-- **Batatais.** Nativa e muito rústica, ótima para áreas grandes com sol e pouca manutenção.
-- **Coreana.** Visual de tapete fofo para jardins ornamentais com pouca circulação.
+Além da Esmeralda e da São Carlos Plus, a gente também trabalha com a **Batatais**. Nativa do Brasil e muito rústica, ela aguenta seca e pisoteio e pede pouca adubação. É uma ótima escolha para sítios, chácaras e áreas grandes com sol o dia todo, mas não vai bem na sombra.
 
-Veja todas elas comparadas em [Nossos produtos]({{ '/#produtos' | relative_url }}), com filtros para sol, sombra, pisoteio e manutenção.
+Veja as três comparadas em [Nossos produtos]({{ '/#produtos' | relative_url }}), com filtros para sol, sombra, pisoteio e manutenção.
 
 ## O custo não é só o preço do m²
 

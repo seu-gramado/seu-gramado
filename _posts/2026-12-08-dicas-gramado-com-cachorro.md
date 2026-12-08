@@ -24,7 +24,7 @@ pontos_chave:
   - "Adubo e produtos de jardim pedem cuidado com o pet, sempre seguindo o rótulo."
 faq:
   - p: "Qual a melhor grama para quem tem cachorro?"
-    r: "Para quintal com sol, a Esmeralda é a mais indicada, porque aguenta pisoteio e se recupera bem. Para cachorros grandes e muito ativos em áreas com sol pleno, a Bermudas Celebration é ainda mais resistente, mas pede mais manutenção. Gramas como a Coreana e a Santo Agostinho não são indicadas para muito pisoteio."
+    r: "Para quintal com sol, a Esmeralda é a mais indicada, porque aguenta pisoteio e se recupera bem. Em sítios e chácaras com sol pleno, a Batatais também aguenta bem o vai e vem dos pets e pede pouca manutenção. Em cantos com meia-sombra, a São Carlos Plus funciona, mas com uso moderado."
   - p: "Existe algum produto que dá na comida para o xixi não queimar a grama?"
     r: "Não há comprovação de que funcione. A Colorado State University desaconselha suplementos que mudam o pH da urina e lembra que nenhum spray tem efeito comprovado contra as manchas. Antes de mudar a alimentação ou dar qualquer suplemento, converse com o veterinário."
   - p: "Meu cachorro cava a grama. O que faço?"
@@ -48,15 +48,13 @@ Gramado e cachorro combinam muito. O pet ganha espaço para correr, deitar no fr
 
 ## 1. Escolha uma grama que aguente pisoteio
 
-A grama certa resolve metade do problema. Para quintal com sol, a **Esmeralda** é a mais indicada. Ela forma um tapete denso, aguenta bem o vai e vem do dia a dia e se recupera com facilidade. Para cachorros grandes e muito ativos em áreas com sol pleno, a **Bermudas Celebration** é ainda mais resistente, mas pede cortes frequentes e adubação.
+A grama certa resolve metade do problema. Para quintal com sol, a **Esmeralda** é a mais indicada. Ela forma um tapete denso, aguenta bem o vai e vem do dia a dia e se recupera com facilidade. Para áreas grandes com sol pleno, como sítios e chácaras, a **Batatais** também é muito resistente e pede pouca manutenção.
 
 | Grama | Pisoteio | Combina com pet? |
 |---|---|---|
 | Esmeralda | Alto | Sim, a escolha mais comum para quintais com sol |
-| Bermudas Celebration | Muito alto | Sim, para pets muito ativos e quem não se importa com manutenção |
 | Batatais | Alto | Sim, em áreas grandes como sítios e chácaras |
-| São Carlos | Médio | Com moderação, em áreas com meia-sombra |
-| Coreana e Santo Agostinho | Baixo | Não indicadas para corridas frequentes |
+| São Carlos Plus | Médio | Com moderação, em áreas com meia-sombra |
 
 Veja as características de cada uma em [Nossos produtos]({{ '/#produtos' | relative_url }}).
 

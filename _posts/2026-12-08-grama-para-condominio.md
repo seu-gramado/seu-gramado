@@ -60,8 +60,8 @@ Antes de pedir qualquer orçamento, faça uma lista das áreas com três informa
 | Jardins de entrada e passagem com sol | Esmeralda | Visual de tapete, aguenta circulação e pede poucos cortes |
 | Playground e áreas de recreação | Esmeralda | Resistente ao pisoteio e confortável |
 | Área pet | Esmeralda | Aguenta pisoteio e se recupera bem |
-| Canteiros sob árvores e junto a prédios | São Carlos ou Santo Agostinho | Toleram meia-sombra |
-| Campo de futebol | Bermudas Celebration ou Esmeralda | Alta resistência ao uso intenso |
+| Canteiros sob árvores e junto a prédios | São Carlos Plus | Tolera meia-sombra |
+| Campo de futebol | Esmeralda ou Batatais | Alta resistência ao uso intenso |
 | Taludes e áreas grandes com sol | Esmeralda ou Batatais | Cobrem o solo e ajudam a segurar a terra |
 
 Veja todas as gramas lado a lado em [Nossos produtos]({{ '/#produtos' | relative_url }}) e a comparação entre as duas mais usadas em [Esmeralda ou São Carlos]({{ '/blog/grama-esmeralda-ou-sao-carlos/' | relative_url }}).

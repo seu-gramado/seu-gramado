@@ -72,7 +72,7 @@ Nenhum desses problemas aparece no orçamento. Todos aparecem na reputação.
 5. **Frete claro antes do pedido.** O valor total, grama mais frete, precisa estar fechado antes de você passar o orçamento ao cliente.
 6. **Conferência antes do pagamento.** Poder conferir quantidade e qualidade antes de pagar tira o risco das suas costas.
 7. **Atendimento direto.** Quando a obra muda, você precisa falar com quem resolve, não esperar uma fila de mensagens.
-8. **Variedade de gramas.** Um mesmo fornecedor com Esmeralda, São Carlos, Bermudas e outras simplifica projetos com sol, sombra e áreas de uso intenso.
+8. **Variedade de gramas.** Um mesmo fornecedor com Esmeralda, São Carlos Plus e Batatais simplifica projetos com sol, meia-sombra e áreas grandes.
 {: .passos}
 
 {% include figura.html src="/midia/blog/social-o-que-conferir-na-entrega.jpg" alt="Arte da Seu Gramado com o checklist do que conferir quando a grama chegar. Raiz firme, verde vivo sem partes amareladas, quantidade certa com 4 placas por m² e terra úmida" legenda="O que conferir em toda carga antes de assinar o recebimento." classe="retrato" %}
