@@ -39,7 +39,7 @@
   if (form) {
     form.m2.addEventListener('input', () => {
       const m = num(form.m2.value);
-      $('#avisoOrc').textContent = m > 0 && m < 100 ? 'Nosso pedido mínimo é de 100 m². Se quiser, envie mesmo assim que a gente conversa.' : '';
+      $('#avisoOrc').textContent = m > 0 && m < 100 ? 'Não fazemos entrega de grama para metragem menor que 100 m². Entregas a partir de 100 m².' : '';
     });
     form.addEventListener('submit', async e => {
       e.preventDefault();
@@ -69,7 +69,7 @@
     titulos.forEach((h, i) => {
       if (!h.id) h.id = 'secao-' + (i + 1);
       const li = document.createElement('li');
-      li.innerHTML = `<a href="#${h.id}">${h.textContent}</a>`;
+      li.innerHTML = `<a href="#${h.id}">${h.textContent.replace(/^\d+\.\s*/, '')}</a>`;
       lista.appendChild(li);
     });
     if (window.matchMedia('(max-width:1020px)').matches) { const ind = $('#indice'); ind && ind.removeAttribute('open'); }
@@ -130,8 +130,8 @@
       r('placas').textContent = placas.toLocaleString('pt-BR');
       c.dataset.compra = compra;
       r('aviso').textContent = compra < 100
-        ? 'Abaixo de 100 m², o pedido mínimo para entrega. Dá para somar outra área da casa, juntar com um vizinho ou falar com a gente.'
-        : 'Boa! Com essa metragem a gente entrega na sua cidade. Peça o orçamento com o frete.';
+        ? 'Atenção! Não fazemos entrega de grama para metragem menor que 100 m². Entregas a partir de 100 m². Se tiver outra área para gramar, some as medidas e refaça a conta.'
+        : 'Boa! Com essa metragem nós entregamos na sua cidade. Peça o orçamento com o frete.';
     };
     [comp, larg, marg].forEach(i => i.addEventListener('input', calc));
   });
