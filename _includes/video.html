@@ -1,0 +1,12 @@
+{%- comment -%}
+  Vídeo do YouTube que só carrega quando a pessoa clica (o site continua rápido).
+  Uso no artigo: { % include video.html id="CODIGO_DO_VIDEO" titulo="Nome do vídeo" canal="Nome do canal" % }
+  O código é o que vem depois de watch?v= no link do YouTube.
+{%- endcomment -%}
+<figure class="video">
+  <button class="tela" type="button" data-yt="{{ include.id }}" aria-label="Assistir ao vídeo {{ include.titulo | escape }}">
+    <img src="https://i.ytimg.com/vi/{{ include.id }}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
+    <span class="play"><span><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></span>
+  </button>
+  <figcaption>▶ {{ include.titulo }}{% if include.canal %} · canal {{ include.canal }}{% endif %} · <a href="https://www.youtube.com/watch?v={{ include.id }}" target="_blank" rel="noopener">abrir no YouTube</a></figcaption>
+</figure>

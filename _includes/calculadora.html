@@ -1,0 +1,20 @@
+{%- comment -%}
+  Calculadora de m² e placas. Uso: { % include calculadora.html % }
+  Conta com placas de 40 x 62,5 cm (4 placas por m²) e uma margem para recortes.
+{%- endcomment -%}
+<div class="calc" data-calc>
+  <h3>Calculadora de grama</h3>
+  <p>Coloque as medidas da área em metros. Se o espaço não for retangular, divida em partes, calcule cada uma e some.</p>
+  <div class="campos">
+    <label>Comprimento (m)<input type="text" inputmode="decimal" name="comp" placeholder="Ex. 10"></label>
+    <label>Largura (m)<input type="text" inputmode="decimal" name="larg" placeholder="Ex. 8"></label>
+    <label>Formato da área<select name="margem"><option value="0.05">Retangular (+5%)</option><option value="0.1">Com cantos (+10%)</option><option value="0.15">Com curvas (+15%)</option></select></label>
+  </div>
+  <div class="resultado" aria-live="polite">
+    <div class="res"><b data-r="area">0</b><small>m² de área</small></div>
+    <div class="res"><b data-r="compra">0</b><small>m² para comprar com margem</small></div>
+    <div class="res"><b data-r="placas">0</b><small>placas de 40 × 62,5 cm</small></div>
+  </div>
+  <p class="aviso" data-r="aviso"></p>
+  <button class="btn vivo" type="button" data-orc data-calc-orc>Pedir orçamento com essa metragem</button>
+</div>

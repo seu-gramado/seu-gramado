@@ -1,0 +1,13 @@
+{%- assign _p = include.post -%}
+{%- assign _tema = site.data.temas | where: "id", _p.tema | first -%}
+{%- assign _etapa = site.data.etapas | where: "id", _p.etapa | first -%}
+{%- assign _min = _p.content | number_of_words | divided_by: 200 | plus: 1 -%}
+<a class="card" href="{{ _p.url | relative_url }}" data-etapa="{{ _p.etapa }}" data-tema="{{ _p.tema }}" data-busca="{{ _p.title | append: ' ' | append: _p.description | append: ' ' | append: _p.palavra_chave | append: ' ' | append: _tema.nome | downcase | escape }}">
+  <div class="img"><img src="{{ _p.imagem | relative_url }}" alt="{{ _p.imagem_alt | escape }}" loading="lazy" width="600" height="375"><span class="etq">{{ _etapa.nome }}</span></div>
+  <div class="txt">
+    <small>{{ _tema.nome }}</small>
+    <h3>{{ _p.title }}</h3>
+    <p>{{ _p.description | truncate: 130 }}</p>
+    <span class="rodape-card">{{ _min }} min de leitura</span>
+  </div>
+</a>

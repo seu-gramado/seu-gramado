@@ -1,0 +1,8 @@
+{%- comment -%}
+  Imagem com legenda. Uso: { % include figura.html src="/midia/blog/arquivo.jpg" alt="Descrição da imagem" legenda="Texto abaixo" classe="retrato" % }
+  Use classe="retrato" para artes verticais (posts do Instagram).
+{%- endcomment -%}
+<figure{% if include.classe %} class="{{ include.classe }}"{% endif %}>
+  <img src="{{ include.src | relative_url }}" alt="{{ include.alt | escape }}" loading="lazy">
+  {% if include.legenda %}<figcaption>{{ include.legenda }}</figcaption>{% endif %}
+</figure>
