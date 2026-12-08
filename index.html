@@ -7,7 +7,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Seu Gramado | grama em placas direto do produtor</title>
-<meta name="description" content="Grama em placas direto do produtor, com entrega em todo o Brasil a partir de 100 m², pagamento na entrega ou em até 5x sem juros.">
+<meta name="description" content="Grama em placas direto do produtor. Entregas a partir de 100 m² em todo o Brasil, com pagamento na entrega ou em até 5x sem juros.">
 <!-- Prévia do link no WhatsApp. Se o endereço do site mudar, troque nas duas linhas og:url e og:image -->
 <meta property="og:title" content="Seu Gramado">
 <meta property="og:description" content="O verde que valoriza o seu espaço. Grama em placas com entrega em todo o Brasil e pagamento na entrega.">
@@ -70,7 +70,7 @@ h1,h2{color:var(--cor)}
 <style>
 .cabeca{position:sticky;top:0;z-index:40}
 .tarja{background:var(--verde-tarja);color:var(--verde-escuro);overflow:hidden;white-space:nowrap;border-bottom:1px solid rgba(24,59,35,.12)}
-.tarja .trilho{display:inline-flex;animation:rola 30s linear infinite}
+.tarja .trilho{display:inline-flex;animation:rola 70s linear infinite}
 .tarja span{display:inline-flex;align-items:center;gap:10px;padding:9px 34px;font-size:13px;font-weight:700;letter-spacing:.06em}
 .tarja svg{width:18px;height:18px;flex:none}
 @keyframes rola{to{transform:translateX(-50%)}}
@@ -401,8 +401,8 @@ function iniciar(){
   };
 
   // tarja do topo, repetida para rolar sem emenda
-  const t = `<span>${ic.caminhao}${esc(D.tarja)}</span>`;
-  $('#tarja').innerHTML = t.repeat(8);
+  const t = [].concat(D.tarja).map(x => `<span>${ic.caminhao}${esc(x)}</span>`).join('');
+  $('#tarja').innerHTML = t.repeat(6);
 
   // capa
   document.querySelectorAll('[data-d]').forEach(el => { el.textContent = D[el.dataset.d] || ''; });
@@ -521,7 +521,7 @@ function iniciar(){
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && !jan.hidden) fechar(); });
   form.m2.addEventListener('input', () => {
     const m = parseFloat(form.m2.value.replace(',', '.'));
-    $('#avisoOrc').textContent = m > 0 && m < 100 ? 'Nosso pedido mínimo é de 100 m². Se quiser, envie mesmo assim que a gente conversa.' : '';
+    $('#avisoOrc').textContent = m > 0 && m < 100 ? 'Não fazemos entrega de grama para metragem menor que 100 m². Entregas a partir de 100 m².' : '';
   });
   form.addEventListener('submit', async e => {
     e.preventDefault();
@@ -589,7 +589,7 @@ const DADOS = {
   umami: "",
 
   // Tarja verde que passa no topo
-  tarja: "ENTREGA PARA TODO O PAÍS A PARTIR DE 100 M² · FRETE CALCULADO NA NEGOCIAÇÃO",
+  tarja: ["ENTREGAS A PARTIR DE 100 M²", "FRETE CALCULADO NA NEGOCIAÇÃO"],
 
   // Capa
   etiquetaCapa: "Direto do produtor · Itapetininga, SP",
@@ -603,7 +603,7 @@ const DADOS = {
     { numero: "até 7 dias", rotulo: "para entrega" },
     { numero: "Na entrega", rotulo: "você paga" }
   ],
-  garantias: ["Nada de pagar adiantado", "Grama colhida no dia", "A gente calcula os seus m²"],
+  garantias: ["Nada de pagar adiantado", "Grama colhida no dia", "Nós calculamos os seus m²"],
   seloGira: "SEU GRAMADO · DIRETO DO PRODUTOR · ",
 
   // Sobre nós
@@ -616,9 +616,9 @@ const DADOS = {
   diferenciais: [
     "Grama colhida fresca e entregue em poucos dias",
     "Você só paga quando recebe e confere a grama",
-    "A gente calcula os m² e orienta os próximos passos"
+    "Nós calculamos os m² e orientamos os próximos passos"
   ],
-  selo: { antes: "Entrega em todo o Brasil", destaque: "a partir de 100 m²" },
+  selo: { antes: "Entregas a partir de", destaque: "100 m² em todo o Brasil" },
 
   // Nossos produtos. sombra, pisoteio e manutenção vão de 1 (baixa) a 3 (alta)
   // folha = fina, media ou larga (muda o desenho quando não há foto). foto = caminho da imagem, se tiver
@@ -667,11 +667,11 @@ const DADOS = {
 
   // Perguntas frequentes
   duvidas: [
-    { pergunta: "Qual o pedido mínimo?", resposta: "Entregamos a partir de **100 m²**, em qualquer cidade do Brasil." },
+    { pergunta: "Qual o pedido mínimo?", resposta: "Entregas a partir de **100 m²**, em qualquer cidade do Brasil. Não fazemos entrega para metragem menor que 100 m²." },
     { pergunta: "Quanto custa o frete?", resposta: "O frete é calculado na negociação, pela nossa central, a partir do seu CEP e da metragem. Você recebe o **valor total antes de fechar**, sem surpresa." },
     { pergunta: "Como funciona o pagamento?", resposta: "Você **só paga quando a grama chega** e confere a qualidade e a quantidade. Se preferir, parcelamos **em até 5x sem juros no cartão**." },
     { pergunta: "Em quanto tempo a grama chega?", resposta: "A entrega leva de **2 a 7 dias**, conforme a região e a quantidade." },
-    { pergunta: "Vocês entregam na minha cidade?", resposta: "Sim. Entregamos em **todo o Brasil** a partir de 100 m². Manda o seu CEP que a gente confirma o prazo e o frete." },
+    { pergunta: "Vocês entregam na minha cidade?", resposta: "Sim. Entregamos em **todo o Brasil**, com entregas a partir de 100 m². Manda o seu CEP que a gente confirma o prazo e o frete." },
     { pergunta: "Quantas placas eu preciso?", resposta: "Meça o comprimento e a largura da área e multiplique um pelo outro. Na medida mais comum, **4 placas cobrem 1 m²**. Some uma pequena margem para os recortes nos cantos. Se preferir, a gente faz a conta com você." },
     { pergunta: "Qual grama é a melhor para o meu espaço?", resposta: "Depende do sol e do uso. Para quintais com sol, a **Esmeralda** é a mais escolhida. Com sombra, **São Carlos Plus** ou **Santo Agostinho**. Para muito pisoteio, **Bermudas Celebration** ou **Batatais**. Veja a seção Nossos produtos ou fale com a gente." },
     { pergunta: "A grama chega fresca?", resposta: "Sim. A grama é **colhida perto do dia da entrega**, direto do produtor, para chegar viva e bem verde. Você confere tudo antes de pagar." },
