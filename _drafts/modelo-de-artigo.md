@@ -16,7 +16,7 @@ seo_title: "Grama para sombra, quais tipos funcionam | Seu Gramado"
 # Descrição para o Google e para o WhatsApp. Entre 140 e 160 caracteres.
 description: "Escreva aqui um resumo de 140 a 160 caracteres com a palavra-chave e o benefício para o leitor."
 
-date: 2026-12-15 08:00:00 -0300
+date: 2026-12-15 08:00:00 -0300   # use um horário que JÁ PASSOU, senão o artigo não aparece
 atualizado: 2026-12-15          # mude sempre que revisar o artigo
 
 etapa: topo                     # topo (Aprender) | meio (Escolher) | fundo (Comprar)
