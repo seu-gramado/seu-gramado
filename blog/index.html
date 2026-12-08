@@ -1,0 +1,115 @@
+---
+layout: blog-base
+title: Blog Seu Gramado
+seo_title: "Blog Seu Gramado | Guias de grama, plantio, cuidados e preço"
+description: "Guias práticos sobre grama em placas. Como plantar, regar e cuidar, qual grama escolher para sol, sombra e pisoteio, quanto custa o m² e como comprar sem risco."
+imagem: /midia/blog/blog-seu-gramado-capa.jpg
+imagem_alt: Gramado verde em frente de casa
+---
+{%- assign destaque = site.posts | where: "destaque", true | first | default: site.posts.first -%}
+<section class="blog-capa">
+  <div class="wrap">
+    <div>
+      <span class="pilula">✦ Blog Seu Gramado</span>
+      <h1>Tudo para o seu gramado <em>dar certo</em></h1>
+      <p>Guias práticos de quem trabalha com grama direto do produtor. Do primeiro palpite ao gramado pronto, sem enrolação e com o que realmente funciona.</p>
+      <form class="busca" role="search" onsubmit="return false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <label class="oculto" for="campoBusca">Buscar no blog</label>
+        <input id="campoBusca" type="search" placeholder="Ex. como plantar, sombra, preço do m²" autocomplete="off">
+        <button type="button" id="botaoBusca">Buscar</button>
+      </form>
+      <div class="populares"><span>Mais buscados</span>
+        <a href="#artigos" data-termo="plantar">Como plantar</a>
+        <a href="#artigos" data-termo="preço">Preço do m²</a>
+        <a href="#artigos" data-termo="sombra">Grama para sombra</a>
+        <a href="#artigos" data-termo="placas">Quantas placas</a>
+      </div>
+    </div>
+    <div class="jornada" aria-label="Por onde começar">
+      {%- for e in site.data.etapas -%}
+      <a class="passo" href="#artigos" data-ir-etapa="{{ e.id }}">
+        <span class="n">{{ forloop.index }}</span>
+        <span><b>{{ e.chamada }}</b><small>{{ e.descricao }}</small></span>
+        <i aria-hidden="true">→</i>
+      </a>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+{% if destaque %}
+{%- assign tema_d = site.data.temas | where: "id", destaque.tema | first -%}
+<section class="secao">
+  <div class="wrap">
+    <div class="cab-secao"><div><span class="pilula">Comece por aqui</span><h2>Artigo em destaque</h2></div></div>
+    <a class="destaque" href="{{ destaque.url | relative_url }}">
+      <img src="{{ destaque.imagem | relative_url }}" alt="{{ destaque.imagem_alt | escape }}" width="1200" height="675">
+      <div class="txt">
+        <span class="pilula">{{ tema_d.icone }} {{ tema_d.nome }}</span>
+        <h3>{{ destaque.title }}</h3>
+        <p>{{ destaque.description }}</p>
+        <span class="ver-todos">Ler o guia completo →</span>
+      </div>
+    </a>
+  </div>
+</section>
+{% endif %}
+
+<section class="secao cinza">
+  <div class="wrap">
+    <div class="cab-secao">
+      <div><span class="pilula">Temas</span><h2>Escolha um assunto</h2><p class="apoio">Cada tema reúne os artigos na ordem certa, do básico até a hora de comprar.</p></div>
+    </div>
+    <div class="temas">
+      {%- for t in site.data.temas -%}
+      {%- assign qtd = site.posts | where: "tema", t.id | size -%}
+      <a class="tema" href="{{ '/blog/tema/' | append: t.id | append: '/' | relative_url }}">
+        <span class="ic" aria-hidden="true">{{ t.icone }}</span>
+        <span><b>{{ t.nome }}</b><small>{{ t.resumo }}</small><em>{% if qtd == 1 %}1 artigo{% elsif qtd > 1 %}{{ qtd }} artigos{% else %}Em breve{% endif %}</em></span>
+      </a>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+<section class="secao" id="artigos">
+  <div class="wrap">
+    <div class="cab-secao">
+      <div><span class="pilula">Todos os artigos</span><h2>Aprenda, escolha e compre</h2></div>
+    </div>
+    <div class="filtros" role="group" aria-label="Filtrar artigos">
+      <button class="chip" type="button" data-etapa="todas" aria-pressed="true">Todos</button>
+      {%- for e in site.data.etapas %}
+      <button class="chip" type="button" data-etapa="{{ e.id }}" aria-pressed="false">{{ e.chamada }}</button>
+      {%- endfor %}
+    </div>
+    <div class="cards" id="listaArtigos">
+      {%- for p in site.posts -%}{% include card-artigo.html post=p %}{%- endfor -%}
+    </div>
+    <p class="vazio" id="semResultado">Ainda não temos um artigo sobre isso. <button class="ver-todos" type="button" data-orc style="background:none;border:0;padding:0">Pergunte direto pra gente no WhatsApp</button> que a gente responde e ainda vira artigo.</p>
+  </div>
+</section>
+
+<section class="secao creme">
+  <div class="wrap estreito" style="max-width:860px">
+    <div class="cab-secao"><div><span class="pilula">Ferramenta grátis</span><h2>Quantas placas eu preciso?</h2><p class="apoio">Faça a conta em segundos. A gente usa a mesma regra no orçamento.</p></div></div>
+    {% include calculadora.html %}
+  </div>
+</section>
+
+<section class="secao">
+  <div class="wrap">
+    <div class="insta-faixa">
+      <div><b>Tem conteúdo novo toda semana no Instagram</b><p>Dicas rápidas, entregas reais e bastidores do campo em @{{ site.instagram }}.</p></div>
+      <a class="btn escuro" href="https://instagram.com/{{ site.instagram }}" target="_blank" rel="noopener">Seguir @{{ site.instagram }}</a>
+    </div>
+    <div class="faixa-cta" style="margin-top:28px">
+      <div>
+        <h2>Pronto para ter o seu gramado?</h2>
+        <p>Grama em placas direto do produtor, colhida fresca e entregue em 2 a 7 dias em todo o Brasil, a partir de 100 m². Você só paga quando a grama chega.</p>
+      </div>
+      <div class="botoes"><button class="btn vivo" type="button" data-orc>Fazer orçamento</button></div>
+    </div>
+  </div>
+</section>
