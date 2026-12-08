@@ -27,7 +27,7 @@ palavra_chave: grama para sombra
 palavras_chave:                 # 3 a 6 variações e perguntas relacionadas
   - melhor grama para sombra
   - grama que aguenta sombra
-  - grama santo agostinho
+  - grama são carlos plus
 
 imagem: /midia/blog/nome-da-imagem.jpg   # 1200 x 675, até ~250 KB, nome com a palavra-chave
 imagem_alt: "Descreva o que aparece na foto, como se contasse para quem não enxerga"
