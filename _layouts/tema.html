@@ -1,0 +1,44 @@
+---
+layout: blog-base
+---
+{%- assign tema = site.data.temas | where: "id", page.tema | first -%}
+{%- assign do_tema = site.posts | where: "tema", page.tema -%}
+<section class="tema-capa">
+  <div class="wrap">
+    <nav class="trilha" aria-label="Você está em">
+      <ol>
+        <li><a href="{{ '/' | relative_url }}">Início</a></li>
+        <li><a href="{{ '/blog/' | relative_url }}">Blog</a></li>
+        <li aria-current="page">{{ tema.nome }}</li>
+      </ol>
+    </nav>
+    <div class="ic" aria-hidden="true">{{ tema.icone }}</div>
+    <h1>{{ tema.nome }}</h1>
+    <p>{{ tema.intro }}</p>
+  </div>
+</section>
+
+<section class="secao">
+  <div class="wrap">
+    {%- for e in site.data.etapas -%}
+      {%- assign da_etapa = do_tema | where: "etapa", e.id -%}
+      <div class="grupo-etapa">
+        <h2><span class="num">{{ forloop.index }}</span>{{ e.chamada }}</h2>
+        <p>{{ e.descricao }}</p>
+        {% if da_etapa.size > 0 %}
+        <div class="cards">{% for p in da_etapa %}{% include card-artigo.html post=p %}{% endfor %}</div>
+        {% else %}
+        <div class="em-breve">Novos artigos desta etapa chegam em breve. Enquanto isso, <a href="{{ '/blog/' | relative_url }}">veja todos os artigos</a> ou <button class="ver-todos" type="button" data-orc style="background:none;border:0;padding:0">peça seu orçamento</button>.</div>
+        {% endif %}
+      </div>
+    {%- endfor -%}
+
+    <div class="faixa-cta">
+      <div>
+        <h2>Ficou alguma dúvida sobre {{ tema.nome | downcase }}?</h2>
+        <p>Fale com a gente no WhatsApp. A gente ajuda a escolher a grama, calcula os m² e passa o valor com frete.</p>
+      </div>
+      <div class="botoes"><button class="btn vivo" type="button" data-orc>Fazer orçamento</button></div>
+    </div>
+  </div>
+</section>

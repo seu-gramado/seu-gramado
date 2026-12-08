@@ -1,0 +1,149 @@
+---
+layout: blog-base
+---
+{%- assign autor = site.data.autores[page.autor] -%}
+{%- assign tema = site.data.temas | where: "id", page.tema | first -%}
+{%- assign etapa = site.data.etapas | where: "id", page.etapa | first -%}
+{%- assign minutos = content | number_of_words | divided_by: 200 | plus: 1 -%}
+{%- assign data_pub = page.date | date: "%Y-%m-%d" -%}
+{%- assign d_atu = page.atualizado | default: page.date -%}
+{%- assign data_atu = d_atu | date: "%Y-%m-%d" -%}
+{%- assign url_abs = page.url | absolute_url -%}
+<article>
+  <div class="wrap">
+    <nav class="trilha" aria-label="Você está em">
+      <ol>
+        <li><a href="{{ '/' | relative_url }}">Início</a></li>
+        <li><a href="{{ '/blog/' | relative_url }}">Blog</a></li>
+        <li><a href="{{ '/blog/tema/' | append: tema.id | append: '/' | relative_url }}">{{ tema.nome }}</a></li>
+      </ol>
+    </nav>
+
+    <header class="art-cabeca">
+      <div class="etiquetas">
+        <a class="pilula" href="{{ '/blog/tema/' | append: tema.id | append: '/' | relative_url }}">{{ tema.icone }} {{ tema.nome }}</a>
+        <span class="pilula ouro">{{ etapa.chamada }}</span>
+      </div>
+      <h1>{{ page.title }}</h1>
+      <p class="linha-fina">{{ page.description }}</p>
+      <div class="meta">
+        <span class="quem"><img src="{{ autor.foto | relative_url }}" alt="" width="38" height="38">Por {{ autor.nome }}</span>
+        <span>{% if data_atu != data_pub %}Atualizado em <time datetime="{{ data_atu }}">{% include data-pt.html d=d_atu %}</time>{% else %}Publicado em <time datetime="{{ data_pub }}">{% include data-pt.html d=page.date %}</time>{% endif %}</span>
+        <span>{{ minutos }} min de leitura</span>
+      </div>
+    </header>
+
+    <figure class="art-capa">
+      <img src="{{ page.imagem | relative_url }}" alt="{{ page.imagem_alt | escape }}" width="1200" height="675" fetchpriority="high">
+      {% if page.imagem_legenda %}<figcaption>{{ page.imagem_legenda }}</figcaption>{% endif %}
+    </figure>
+
+    <div class="art-grade">
+      <div>
+        {% if page.resposta_rapida %}
+        <div class="resposta">
+          <div class="rotulo">✦ Resposta rápida</div>
+          <p>{{ page.resposta_rapida }}</p>
+        </div>
+        {% endif %}
+
+        {% if page.pontos_chave %}
+        <div class="pontos-chave">
+          <h2>O que você vai levar deste artigo</h2>
+          <ul>{% for item in page.pontos_chave %}<li>{{ item }}</li>{% endfor %}</ul>
+        </div>
+        {% endif %}
+
+        <div class="conteudo" id="texto">
+{{ content }}
+        </div>
+
+        {% if page.faq %}
+        <section class="faq" id="perguntas-frequentes">
+          <h2>Perguntas frequentes</h2>
+          {% for f in page.faq %}
+          <details{% if forloop.first %} open{% endif %}><summary>{{ f.p }}<i aria-hidden="true"></i></summary><div>{{ f.r | markdownify }}</div></details>
+          {% endfor %}
+        </section>
+        {% endif %}
+
+        {% if page.fontes %}
+        <section class="fontes">
+          <h2>Fontes consultadas</h2>
+          <ol>{% for f in page.fontes %}<li><a href="{{ f.url }}" target="_blank" rel="noopener">{{ f.nome }}</a></li>{% endfor %}</ol>
+          <p class="rev">Revisado pela {{ autor.nome }} em {% include data-pt.html d=d_atu %}. Viu algo desatualizado? Fale com a gente no WhatsApp que a gente corrige.</p>
+        </section>
+        {% endif %}
+
+        <div class="autor">
+          <img src="{{ autor.foto | relative_url }}" alt="" width="72" height="72" loading="lazy">
+          <div>
+            <small>Quem escreveu</small>
+            <b>{{ autor.nome }}</b>
+            <p>{{ autor.bio }}</p>
+          </div>
+        </div>
+
+        <div class="partilha" id="partilha">
+          <span>Compartilhe</span>
+          <a href="https://wa.me/?text={{ page.title | append: ' ' | append: url_abs | url_encode }}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>WhatsApp</a>
+          <a href="https://www.facebook.com/sharer/sharer.php?u={{ page.url | absolute_url | url_encode }}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H8v4h2v8h4v-8h3l1-4h-4V8z"/></svg>Facebook</a>
+          <a href="https://pinterest.com/pin/create/button/?url={{ page.url | absolute_url | url_encode }}&media={{ page.imagem | absolute_url | url_encode }}&description={{ page.title | url_encode }}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.6 19.3c-.1-.8-.2-2 0-2.9l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.5 1.8-2.5.9 0 1.3.7 1.3 1.5 0 .9-.6 2.2-.9 3.4-.2 1 .5 1.9 1.6 1.9 1.9 0 3.3-2 3.3-4.9 0-2.6-1.8-4.4-4.5-4.4-3 0-4.8 2.3-4.8 4.6 0 .9.4 1.9.8 2.4l.1.4-.3 1.2c0 .2-.2.3-.4.2-1.4-.6-2.2-2.6-2.2-4.2 0-3.4 2.5-6.6 7.2-6.6 3.8 0 6.7 2.7 6.7 6.3 0 3.7-2.4 6.8-5.6 6.8-1.1 0-2.2-.6-2.5-1.3l-.7 2.6c-.2 1-.9 2.2-1.4 2.9A10 10 0 1 0 12 2z"/></svg>Pinterest</a>
+          <button type="button" data-copiar="{{ page.url | absolute_url }}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg><span>Copiar link</span></button>
+        </div>
+      </div>
+
+      <aside class="art-lateral">
+        <details class="indice" id="indice" open>
+          <summary>Neste artigo</summary>
+          <ol id="listaIndice"></ol>
+        </details>
+        <div class="card-orc">
+          <b>Quer um orçamento da sua grama?</b>
+          <p>Mande a metragem e o CEP. A gente calcula a grama e o frete e responde no WhatsApp.</p>
+          <button class="btn vivo" type="button" data-orc>Fazer orçamento</button>
+          <ul><li>Entrega em todo o Brasil</li><li>A partir de 100 m²</li><li>Você só paga na entrega</li></ul>
+        </div>
+      </aside>
+    </div>
+  </div>
+</article>
+
+<section class="secao cinza" style="margin-top:64px">
+  <div class="wrap">
+    <div class="cab-secao">
+      <div><span class="pilula">Continue lendo</span><h2>Mais sobre {{ tema.nome | downcase }}</h2></div>
+      <a class="ver-todos" href="{{ '/blog/' | relative_url }}">Ver todos os artigos →</a>
+    </div>
+    <div class="cards">
+      {%- assign mostrados = 0 -%}
+      {%- for p in site.posts -%}
+        {%- if p.url != page.url and p.tema == page.tema and mostrados < 3 -%}
+          {%- include card-artigo.html post=p -%}
+          {%- assign mostrados = mostrados | plus: 1 -%}
+        {%- endif -%}
+      {%- endfor -%}
+      {%- for p in site.posts -%}
+        {%- if p.url != page.url and p.tema != page.tema and mostrados < 3 -%}
+          {%- include card-artigo.html post=p -%}
+          {%- assign mostrados = mostrados | plus: 1 -%}
+        {%- endif -%}
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+<section class="secao">
+  <div class="wrap">
+    <div class="faixa-cta">
+      <div>
+        <h2>Grama fresca na sua porta, sem pagar adiantado</h2>
+        <p>Entregamos em todo o Brasil a partir de 100 m², em 2 a 7 dias conforme a região. Você confere a grama e só depois paga, ou parcela em até 5x sem juros no cartão.</p>
+      </div>
+      <div class="botoes">
+        <button class="btn vivo" type="button" data-orc>Fazer meu orçamento</button>
+        <a class="btn borda" href="https://instagram.com/{{ site.instagram }}" target="_blank" rel="noopener">Seguir no Instagram</a>
+      </div>
+    </div>
+  </div>
+</section>
