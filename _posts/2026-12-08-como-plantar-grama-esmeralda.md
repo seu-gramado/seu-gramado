@@ -32,7 +32,7 @@ faq:
   - p: "Dá para plantar grama no calor do verão?"
     r: "Dá, e é até uma das melhores épocas, porque a grama enraíza mais rápido no calor. O cuidado é com a rega, que precisa ser diária e nos horários mais frescos, de manhã cedo ou no fim da tarde."
   - p: "A Seu Gramado faz o plantio?"
-    r: "A Seu Gramado vende e entrega a grama em todo o Brasil, a partir de 100 m². O plantio fica com você ou com o seu jardineiro, e a gente orienta o passo a passo, do preparo do solo até a primeira rega."
+    r: "A Seu Gramado vende e entrega a grama em todo o Brasil, com entregas a partir de 100 m². O plantio fica com você ou com o seu jardineiro, e a gente orienta o passo a passo, do preparo do solo até a primeira rega."
 fontes:
   - nome: "Universidade de São Paulo (USP), material de aula sobre gramados"
     url: "https://edisciplinas.usp.br/pluginfile.php/2331322/mod_resource/content/2/Aula%20%20Gramados.pdf"
@@ -92,7 +92,7 @@ Quer ver o processo em vídeo antes de começar? Este tutorial mostra o plantio 
 
 {% include video.html id="HGnIwJMnn-Y" titulo="Como plantar grama esmeralda com qualidade profissional" %}
 
-{% include cta.html titulo="Vai plantar nas próximas semanas?" texto="A gente entrega a grama colhida fresca em 2 a 7 dias, em todo o Brasil, a partir de 100 m². Você confere tudo antes de pagar." %}
+{% include cta.html titulo="Vai plantar nas próximas semanas?" texto="Entregas a partir de 100 m², em todo o Brasil, com a grama colhida fresca e entregue em 2 a 7 dias. Você confere tudo antes de pagar." %}
 
 ## Como regar a grama recém-plantada
 

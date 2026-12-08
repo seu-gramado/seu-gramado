@@ -24,7 +24,7 @@ pontos_chave:
   - "Na Seu Gramado você confere a grama na entrega e só depois paga, ou parcela em até 5x sem juros."
 faq:
   - p: "Qual o pedido mínimo da Seu Gramado?"
-    r: "Entregamos a partir de **100 m²**, em qualquer cidade do Brasil. Se a sua área for menor, vale somar outro espaço da casa ou dividir o pedido com um vizinho."
+    r: "Entregas a partir de **100 m²**, em qualquer cidade do Brasil. Não fazemos entrega para metragem menor. Se a sua área for menor, vale somar outro espaço da casa ou dividir o pedido com um vizinho."
   - p: "O frete está incluso no preço do m²?"
     r: "Não. O frete é calculado à parte pela nossa central, a partir do seu CEP e da metragem. Você recebe o **valor total, com grama e frete**, antes de fechar o pedido."
   - p: "Quais são as formas de pagamento?"
@@ -86,7 +86,7 @@ Grama em placas é um produto vivo, pesado e com prazo curto. Por isso, quatro c
 
 ## Exemplos de quanto fica o seu gramado
 
-Com a Esmeralda a partir de R$ 4,99 o m², o valor da grama fica assim. Some o frete até a sua cidade, que a gente calcula no orçamento.
+Com a Esmeralda a partir de R$ 4,99 o m², o valor da grama fica assim. Some o frete até a sua cidade, que nós calculamos no orçamento.
 
 | Tamanho da área | Placas (aprox.) | Valor da grama |
 |---|---|---|
