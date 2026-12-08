@@ -8,6 +8,7 @@ O site usa o Jekyll, que o próprio GitHub Pages monta sozinho. A página inicia
 2. No GitHub, entre na pasta `_posts` e clique em **Add file → Create new file**.
 3. Dê o nome `AAAA-MM-DD-slug.md`, por exemplo `2026-12-15-grama-para-sombra.md`.
 4. Cole o modelo, preencha os campos e escreva o texto.
+   Atenção ao campo `date`. Use a data e um horário que já passaram. Artigo com data ou horário no futuro não aparece no site até o próximo envio de arquivos depois desse horário.
 5. Suba as imagens em `midia/blog/` (1200 × 675 px, até ~250 KB, nome com a palavra-chave).
 6. Clique em **Commit changes**. Em 1 a 3 minutos o artigo aparece no blog, na página do tema, na página inicial e no sitemap.
 
