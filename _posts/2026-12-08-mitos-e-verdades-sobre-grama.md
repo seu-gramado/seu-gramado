@@ -2,7 +2,7 @@
 title: "Mitos e verdades sobre ter grama no terreno"
 seo_title: "Mitos e verdades sobre grama e gramado | Seu Gramado"
 description: "Grama dá muito trabalho? Regar ao meio-dia queima? Sintética sai mais barata? Veja 10 mitos e verdades sobre ter gramado em casa, explicados de um jeito simples."
-date: 2026-12-08 14:00:00 -0300
+date: 2026-12-08 11:10:00 -0300
 atualizado: 2026-12-08
 etapa: topo
 tema: cuidados

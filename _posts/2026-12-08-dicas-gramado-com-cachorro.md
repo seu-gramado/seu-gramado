@@ -2,7 +2,7 @@
 title: "5 dicas para ter um gramado bonito com cachorro em casa"
 seo_title: "Grama e cachorro, 5 dicas para o gramado ficar bonito | Seu Gramado"
 description: "Cachorro e gramado podem conviver bem. Veja qual grama escolher, como evitar as manchas de xixi, como proteger a grama nova e o que fazer para recuperar as falhas."
-date: 2026-12-08 15:00:00 -0300
+date: 2026-12-08 11:20:00 -0300
 atualizado: 2026-12-08
 etapa: topo
 tema: grama-para-cada-espaco

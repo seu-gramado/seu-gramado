@@ -2,7 +2,7 @@
 title: "Como cuidar da grama no verão e manter o gramado verde no calor"
 seo_title: "Como cuidar da grama no verão, rega, corte e chuva | Seu Gramado"
 description: "Calor forte, chuva de fim de tarde e quintal cheio nas férias. Veja como regar, cortar e adubar a grama no verão e como evitar manchas, fungos e falhas."
-date: 2026-12-08 16:00:00 -0300
+date: 2026-12-08 11:30:00 -0300
 atualizado: 2026-12-08
 etapa: topo
 tema: cuidados

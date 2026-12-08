@@ -2,7 +2,7 @@
 title: "Cuidados diários com o gramado, a rotina simples que mantém a grama verde"
 seo_title: "Cuidados diários com o gramado, rotina para a grama verde | Seu Gramado"
 description: "Veja o que fazer todo dia, toda semana e todo mês para manter o gramado verde. Rega na hora certa, corte, mato, pisoteio e os sinais de que a grama precisa de atenção."
-date: 2026-12-08 13:00:00 -0300
+date: 2026-12-08 11:00:00 -0300
 atualizado: 2026-12-08
 etapa: topo
 tema: cuidados

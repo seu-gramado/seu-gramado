@@ -2,7 +2,7 @@
 title: "Grama em placas para obras, como especificar, comprar e receber sem retrabalho"
 seo_title: "Grama em placas para obras, especificação e logística | Seu Gramado"
 description: "Guia para construtoras, incorporadoras e engenheiros. Especificação da grama em placas, cálculo de quantidade e peso, cronograma, logística de descarga e recebimento na obra."
-date: 2026-12-08 18:00:00 -0300
+date: 2026-12-08 11:50:00 -0300
 atualizado: 2026-12-08
 etapa: meio
 tema: profissionais

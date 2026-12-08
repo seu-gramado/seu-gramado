@@ -2,7 +2,7 @@
 title: "Fornecedor de grama para paisagistas, por que a escolha certa protege o seu nome"
 seo_title: "Como escolher fornecedor de grama para paisagismo | Seu Gramado"
 description: "Para paisagistas e jardineiros, a grama que chega na obra é parte do seu serviço. Veja os riscos de um fornecedor ruim e um checklist para escolher quem entrega no prazo e com qualidade."
-date: 2026-12-08 17:00:00 -0300
+date: 2026-12-08 11:40:00 -0300
 atualizado: 2026-12-08
 etapa: meio
 tema: profissionais

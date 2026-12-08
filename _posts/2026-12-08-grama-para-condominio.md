@@ -2,7 +2,7 @@
 title: "Grama para condomínio, como planejar a reforma das áreas verdes e pedir orçamento"
 seo_title: "Grama para condomínio, reforma de áreas verdes e orçamento | Seu Gramado"
 description: "Guia para síndicos e administradoras. Como levantar as áreas, escolher a grama certa para cada espaço, comparar orçamentos, organizar o plantio e avisar os moradores."
-date: 2026-12-08 19:00:00 -0300
+date: 2026-12-08 12:00:00 -0300
 atualizado: 2026-12-08
 etapa: fundo
 tema: profissionais
