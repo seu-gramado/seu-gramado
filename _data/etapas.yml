@@ -1,0 +1,13 @@
+# Etapas do funil. O leitor vê o "nome"; a equipe usa o "id" no artigo (etapa: topo | meio | fundo).
+- id: topo
+  nome: Aprender
+  chamada: Quero aprender
+  descricao: Guias e dicas para quem está começando a pensar no gramado.
+- id: meio
+  nome: Escolher
+  chamada: Estou escolhendo
+  descricao: Comparativos e critérios para escolher a grama e o fornecedor certos.
+- id: fundo
+  nome: Comprar
+  chamada: Vou comprar
+  descricao: Preço, cálculo de m², frete e tudo para fechar o pedido com segurança.

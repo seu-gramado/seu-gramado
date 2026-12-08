@@ -1,0 +1,39 @@
+# Temas (clusters) do blog. Cada tema tem uma página própria em /blog/tema/<id>/
+# e funciona como página-pilar: reúne todos os artigos do assunto.
+# Para criar um tema novo, copie um bloco e crie o arquivo blog/tema-<id>.html.
+
+- id: plantio
+  nome: Plantio de grama
+  icone: "🌱"
+  resumo: Do preparo do solo à primeira rega, tudo para a grama pegar de primeira.
+  intro: "Plantar grama em placas é simples quando o terreno está bem preparado e a rega acompanha as primeiras semanas. Aqui você encontra o passo a passo completo, os erros que mais fazem a grama amarelar e o que fazer em cada tipo de espaço."
+
+- id: cuidados
+  nome: Cuidados e manutenção
+  icone: "💧"
+  resumo: Rega, corte, adubação e como recuperar um gramado que amarelou.
+  intro: "Depois que a grama pega, o segredo está na rotina. Rega na hora certa, corte na altura certa e adubação na época certa mantêm o gramado verde o ano todo, sem gastar demais."
+
+- id: tipos-de-grama
+  nome: Tipos de grama
+  icone: "🌿"
+  resumo: Esmeralda, São Carlos, Bermudas, Santo Agostinho e qual combina com você.
+  intro: "Cada grama tem um jeito. Umas pedem sol o dia todo, outras aguentam sombra, algumas suportam futebol e cachorro correndo. Compare as principais gramas vendidas no Brasil e escolha pelo seu espaço, não pelo palpite."
+
+- id: preco-e-compra
+  nome: Preço e como comprar
+  icone: "🧾"
+  resumo: Quanto custa, como calcular os m², frete, prazo e como comprar sem risco.
+  intro: "O preço da grama muda muito de uma cidade para outra, e quase sempre por causa do frete. Entenda o que entra no valor final, calcule a quantidade certa e veja o que conferir antes de pagar."
+
+- id: grama-para-cada-espaco
+  nome: Grama para cada espaço
+  icone: "🏡"
+  resumo: Quintal, calçada, talude, chácara, condomínio, pet e área de lazer.
+  intro: "Quintal com criança, calçada que pega sol forte, barranco que desmorona na chuva, chácara grande. Cada espaço pede um cuidado diferente na escolha e no plantio da grama."
+
+- id: profissionais
+  nome: Para paisagistas e obras
+  icone: "🏗️"
+  resumo: Conteúdo para paisagistas, jardineiros, construtoras e síndicos.
+  intro: "Para quem compra grama em volume. Prazos, logística de carga, cálculo de obra, especificação técnica e como garantir padrão de qualidade em projetos maiores."

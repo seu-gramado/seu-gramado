@@ -1,0 +1,11 @@
+# Autores do blog. Mostrar quem escreve (com experiência real) fortalece a confiança
+# do Google e das IAs no conteúdo. Para usar outro autor num artigo, coloque autor: <id>.
+# Dica: quando possível, crie um autor para o Marcelo (quem acompanha as entregas)
+# com foto real em midia/blog/autores/ e use nos artigos em que ele contribuiu.
+
+equipe:
+  nome: Equipe Seu Gramado
+  cargo: Grama em placas direto do produtor
+  foto: /midia/logo.png
+  bio: "Somos a Seu Gramado, de Itapetininga, no interior de São Paulo, uma das principais regiões produtoras de grama do Brasil. Acompanhamos cada pedido do cálculo dos m² até a entrega e escrevemos aqui o que aprendemos no dia a dia com clientes, paisagistas e produtores."
+  instagram: seugramado
