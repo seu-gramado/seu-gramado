@@ -1,3 +1,6 @@
+---
+# Página inicial. O bloco "Do blog" mais abaixo puxa os 3 artigos mais recentes sozinho.
+---
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -95,12 +98,12 @@ h1,h2{color:var(--cor)}
     <div class="wrap">
       <a class="marca" href="#topo"><img src="midia/logo-claro.png" alt="Seu Gramado, o verde que valoriza seu espaço"></a>
       <nav aria-label="Seções">
-        <a href="#sobre">Sobre nós</a><a href="#produtos">Nossos produtos</a><a href="#duvidas">Perguntas</a>
+        <a href="#sobre">Sobre nós</a><a href="#produtos">Nossos produtos</a><a href="#duvidas">Perguntas</a><a href="blog/">Blog</a>
         <a class="btn vivo" href="#contato">Falar com a gente</a>
       </nav>
       <button class="abre" type="button" aria-expanded="false" aria-controls="gaveta">Menu</button>
     </div>
-    <div class="gaveta" id="gaveta"><a href="#sobre">Sobre nós</a><a href="#produtos">Nossos produtos</a><a href="#duvidas">Perguntas</a><a class="btn vivo" href="#contato">Falar com a gente</a></div>
+    <div class="gaveta" id="gaveta"><a href="#sobre">Sobre nós</a><a href="#produtos">Nossos produtos</a><a href="#duvidas">Perguntas</a><a href="blog/">Blog</a><a class="btn vivo" href="#contato">Falar com a gente</a></div>
   </header>
 </div>
 
@@ -296,6 +299,33 @@ h1,h2{color:var(--cor)}
   <div class="wrap faq">
     <div class="cab"><span class="pilula">Dúvidas</span><h2 class="tit">Perguntas frequentes</h2><p class="apoio" style="margin:0">Clique na pergunta para ver a resposta.</p></div>
     <div id="faq"></div>
+  </div>
+</section>
+
+<style>
+.doblog{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.doblog a{display:flex;flex-direction:column;background:#fff;border:1px solid var(--linha);border-radius:20px;overflow:hidden;text-decoration:none;transition:box-shadow .25s,transform .25s}
+.doblog a:hover{box-shadow:0 14px 34px rgba(24,59,35,.10);transform:translateY(-2px)}
+.doblog img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.doblog .t{padding:16px 20px 20px;display:flex;flex-direction:column;gap:6px}
+.doblog small{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--cor);font-weight:600}
+.doblog h3{font-size:17px;font-weight:600;letter-spacing:-.015em;line-height:1.3}
+.doblog p{margin:0;font-size:13.5px;color:var(--apoio);line-height:1.5}
+@media(max-width:960px){.doblog{grid-template-columns:minmax(0,1fr)}}
+</style>
+<!-- Do blog: mostra sozinho os 3 artigos mais recentes -->
+<section class="secao cinza" id="blog">
+  <div class="wrap">
+    <div class="prod-topo">
+      <div><span class="pilula">Blog</span><h2 class="tit">Aprenda a cuidar do seu gramado</h2></div>
+      <p class="apoio">Guias práticos sobre plantio, cuidados, tipos de grama e preço. <a href="blog/" style="color:var(--cor);font-weight:600">Ver todos os artigos →</a></p>
+    </div>
+    <div class="doblog">
+      {%- for p in site.posts limit:3 -%}
+      {%- assign tema_p = site.data.temas | where: "id", p.tema | first -%}
+      <a href="{{ p.url | relative_url }}"><img src="{{ p.imagem | relative_url }}" alt="{{ p.imagem_alt | escape }}" loading="lazy"><div class="t"><small>{{ tema_p.nome }}</small><h3>{{ p.title }}</h3><p>{{ p.description | truncate: 110 }}</p></div></a>
+      {%- endfor -%}
+    </div>
   </div>
 </section>
 
