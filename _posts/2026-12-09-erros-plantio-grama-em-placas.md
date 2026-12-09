@@ -19,13 +19,13 @@ imagem_alt: "Placas de grama verdes e densas assentadas sobre terra preparada, c
 resposta_rapida: "Os 6 erros que mais estragam a grama em placas são deixar as placas paradas depois da entrega, plantar sem preparar o solo, deixar frestas ou sobrepor placas, errar na rega, pisar cedo demais e cortar rente ou adubar antes da hora. Para evitar todos, deixe o terreno pronto antes da entrega, plante no mesmo dia, regue bem logo depois e mantenha o solo úmido nas primeiras semanas."
 pontos_chave:
   - "A placa de grama é um pedaço vivo. Quanto menos tempo ela passa parada, melhor o resultado."
-  - "O ideal é plantar no mesmo dia da entrega, e placas empilhadas não devem passar de 24 horas."
+  - "O ideal é plantar no mesmo dia da entrega, e a grama não deve ficar parada por muitos dias."
   - "Solo mal preparado só mostra o problema semanas depois, em manchas amareladas e falhas."
   - "Nas primeiras semanas a regra é solo úmido, sem encharcar, e ninguém pisando."
   - "Primeiro corte com cerca de 20 dias e adubação só depois que a grama estiver bem enraizada."
 faq:
   - p: "Quanto tempo a grama em placas pode ficar parada antes de ser plantada?"
-    r: "O ideal é plantar no mesmo dia em que ela chega. Orientações técnicas indicam que placas empilhadas não devem passar de 24 horas. Se algo atrasar, deixe as placas na sombra, em local fresco, molhe levemente e plante o quanto antes."
+    r: "O ideal é plantar no mesmo dia em que ela chega. A grama não deve ficar parada por muitos dias. Se algo atrasar, deixe as placas na sombra, em local fresco, molhe levemente e plante o quanto antes."
   - p: "A grama chegou meio amarelada. É normal?"
     r: "Uma leve cor amarelada nas placas que viajaram em pallet é comum e costuma melhorar com a rega logo após o plantio. Se algo parecer fora do normal quando você receber a grama, fale com o atendimento no mesmo dia, enviando fotos."
   - p: "Como saber se a grama já enraizou e posso pisar?"
@@ -37,9 +37,9 @@ faq:
   - p: "A Seu Gramado entrega em Sorocaba e para o Brasil todo?"
     r: "A Seu Gramado entrega em Sorocaba e região a partir de 100 m². Para todo o Brasil, o pedido mínimo é de 500 m²."
 fontes:
-  - nome: "UC IPM, Universidade da Califórnia, sobre instalar a grama logo após a entrega e não deixar placas empilhadas por mais de 24 horas"
+  - nome: "UC IPM, Universidade da Califórnia, sobre instalar a grama logo após a entrega e não deixar as placas empilhadas por muito tempo"
     url: "https://ipm.ucanr.edu/TOOLS/TURF/SITEPREP/ordersod.html"
-  - nome: "Extensão da Universidade da Geórgia, sobre instalar a grama em até 24 a 48 horas após a colheita"
+  - nome: "Extensão da Universidade da Geórgia, sobre instalar a grama pouco tempo depois da colheita"
     url: "https://site.extension.uga.edu/gmanr/2025/01/installing-turfgrass-in-the-winter/"
   - nome: "Extensão da Universidade Estadual de Oklahoma, sobre tempo de armazenamento e qualidade de placas de grama"
     url: "https://extension.okstate.edu/fact-sheets/how-storage-time-and-harvest-season-impact-the-success-of-planting-bermudagrass-and-zoysiagrass-sod"
@@ -76,7 +76,7 @@ Nesse intervalo, qualquer deslize, como calor demais, falta de água ou pisoteio
 
 ## Erro 1. Deixar a grama parada depois que ela chega
 
-Placas empilhadas ficam sem luz, sem água e retêm calor. Quanto mais tempo passam assim, mais as folhas e as raízes sofrem. Estudos de universidades que pesquisam gramados, inclusive com grama esmeralda, mostram que a qualidade da placa cai conforme os dias parada passam, e orientações técnicas indicam que o ideal é plantar no mesmo dia e que **placas empilhadas não devem passar de 24 horas**.
+Placas empilhadas ficam sem luz, sem água e retêm calor. Quanto mais tempo passam assim, mais as folhas e as raízes sofrem. Estudos de universidades que pesquisam gramados, inclusive com grama esmeralda, mostram que a qualidade da placa cai conforme os dias parada passam, e orientações técnicas indicam que o ideal é plantar no mesmo dia e que **a grama não deve ficar parada por muitos dias**.
 
 **O que fazer no lugar.** Combine a entrega para um dia em que tudo esteja pronto e plante a grama no mesmo dia. Se algum imprevisto acontecer, deixe as placas na sombra, em local fresco, molhe levemente e plante o quanto antes.
 
@@ -161,8 +161,6 @@ As causas mais comuns são solo mal preparado ou compactado, falta ou excesso de
 Se a grama já apresenta falhas, chame o nosso atendimento e envie fotos para a gente ajudar a identificar a causa. Para dúvidas sobre adubo ou pragas, vale consultar uma loja de jardinagem ou um agrônomo.
 
 ## O que deixar pronto antes de pedir a grama?
-
-{% include figura.html src="/midia/blog/social-o-que-conferir-na-entrega.jpg" alt="Arte da Seu Gramado com o que conferir quando a grama chega. Raiz firme, verde vivo, quantidade certa e terra úmida" legenda="Confira esses quatro pontos assim que a grama chegar. Essa dica também está no nosso Instagram @seugramado." classe="retrato" %}
 
 - **Meça a área e calcule as placas.** Em 100 m² são cerca de 400 placas, mais uma pequena margem para recortes.
 - **Deixe o solo limpo, afofado e nivelado** antes da entrega.
