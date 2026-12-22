@@ -39,7 +39,7 @@
   if (form) {
     form.m2.addEventListener('input', () => {
       const m = num(form.m2.value);
-      $('#avisoOrc').textContent = m > 0 && m < 100 ? 'Não fazemos entrega de grama para metragem menor que 100 m². Entregas a partir de 100 m².' : '';
+      $('#avisoOrc').textContent = m > 0 && m < 100 ? 'O pedido mínimo é de 100 m² em Sorocaba e região e de 500 m² no resto do Brasil.' : m >= 100 && m < 500 ? 'Entregamos essa metragem em Sorocaba e região. No resto do Brasil, o pedido mínimo é de 500 m².' : '';
     });
     form.addEventListener('submit', async e => {
       e.preventDefault();
@@ -130,7 +130,9 @@
       r('placas').textContent = placas.toLocaleString('pt-BR');
       c.dataset.compra = compra;
       r('aviso').textContent = compra < 100
-        ? 'Atenção! Não fazemos entrega de grama para metragem menor que 100 m². Entregas a partir de 100 m². Se tiver outra área para gramar, some as medidas e refaça a conta.'
+        ? 'Atenção! O pedido mínimo é de 100 m² em Sorocaba e região e de 500 m² no resto do Brasil. Se tiver outra área para gramar, some as medidas e refaça a conta.'
+        : compra < 500
+        ? 'Entregamos essa metragem em Sorocaba e região. No resto do Brasil, o pedido mínimo é de 500 m².'
         : 'Boa! Com essa metragem nós entregamos na sua cidade. Peça o orçamento com o frete.';
     };
     [comp, larg, marg].forEach(i => i.addEventListener('input', calc));
