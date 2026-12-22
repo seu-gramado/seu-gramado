@@ -30,7 +30,7 @@ faq:
   - p: "Posso receber a grama na obra sem a minha equipe no local?"
     r: "Não é o ideal. Alguém precisa conferir a carga, indicar o local de descarga e, de preferência, começar o plantio no mesmo dia. Grama empilhada ao sol perde qualidade rápido."
   - p: "A Seu Gramado atende paisagistas?"
-    r: "Sim. Atendemos pedidos grandes e recorrentes, com prazo combinado e atendimento direto. Entregas a partir de 100 m², em todo o Brasil, com pagamento na entrega."
+    r: "Sim. Atendemos pedidos grandes e recorrentes, com prazo combinado e atendimento direto. Entregas a partir de 100 m² em Sorocaba e região e de 500 m² no resto do Brasil, com pagamento na entrega."
 fontes:
   - nome: "Prefeitura de Belo Horizonte, caderno técnico de plantio de grama em placas (exigência de RENASEM)"
     url: "https://prefeitura.pbh.gov.br/sites/default/files/estrutura-de-governo/sudecap/normas-padroes/VA-CADERNO/Capitulo21/CAP21-22-08-02.pdf"
@@ -85,7 +85,7 @@ Nenhum desses problemas aparece no orçamento. Todos aparecem na reputação.
 - **Tenha alguém para receber.** Conferir a carga, indicar o local de descarga e assinar o recebimento é parte do serviço.
 - **Registre o que funcionou.** Anote espécie, quantidade, prazo e como o gramado pegou em cada obra. Esse histórico vira argumento de venda com o próximo cliente.
 
-{% include cta.html titulo="Compra grama com frequência para seus clientes?" texto="Atendemos paisagistas com prazo combinado e atendimento direto. Entregas a partir de 100 m², em todo o Brasil, com pagamento na entrega." botao="Falar sobre um pedido" %}
+{% include cta.html titulo="Compra grama com frequência para seus clientes?" texto="Atendemos paisagistas com prazo combinado e atendimento direto. Entregas a partir de 100 m² em Sorocaba e região e de 500 m² no resto do Brasil, com pagamento na entrega." botao="Falar sobre um pedido" %}
 
 ## Por que a origem da grama importa
 

@@ -71,7 +71,7 @@ Grama mais alta faz sombra no próprio solo, segura a umidade e protege a base d
 
 O verão é uma boa época para adubar, porque a grama está crescendo e aproveita os nutrientes. Siga a dose da embalagem, prefira aplicar de manhã ou com o tempo nublado e **regue logo depois**. Adubo em excesso ou aplicado no sol forte sobre a grama seca pode queimar as folhas.
 
-{% include cta.html titulo="Aproveitar o verão para fazer o gramado?" texto="No calor a grama enraíza mais rápido. Nós calculamos a metragem e o frete, e você só paga quando a grama chega. Entregas a partir de 100 m²." %}
+{% include cta.html titulo="Aproveitar o verão para fazer o gramado?" texto="No calor a grama enraíza mais rápido. Nós calculamos a metragem e o frete, e você só paga quando a grama chega. Entregas a partir de 100 m² em Sorocaba e região e de 500 m² no resto do Brasil." %}
 
 ## Chuva de verão, poças e fungos
 

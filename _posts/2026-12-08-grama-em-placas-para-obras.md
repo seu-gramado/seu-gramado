@@ -30,7 +30,7 @@ faq:
   - p: "A grama pode ficar alguns dias no canteiro antes do plantio?"
     r: "O ideal é plantar no mesmo dia. Se não der, mantenha as placas na sombra, sem desmontar demais os paletes, e molhe levemente. Quanto mais tempo empilhada, mais a grama sofre."
   - p: "A Seu Gramado atende construtoras?"
-    r: "Sim. Atendemos pedidos grandes com prazo combinado e atendimento direto, em todo o Brasil. Entregas a partir de 100 m², com pagamento na entrega depois da conferência."
+    r: "Sim. Atendemos pedidos grandes com prazo combinado e atendimento direto, em todo o Brasil. Entregas a partir de 100 m² em Sorocaba e região e de 500 m² no resto do Brasil, com pagamento na entrega depois da conferência."
 fontes:
   - nome: "DER-ES, especificação técnica de fornecimento de grama esmeralda em placas (medidas e peso)"
     url: "https://der.es.gov.br/Media/der/Documentos/Tabela%20Referencial%20de%20Pre%C3%A7o/Referencial%20de%20Edifica%C3%A7%C3%B5es/CADERNO_ESPECIFICACOES/2003-PAISAGISMO.pdf"

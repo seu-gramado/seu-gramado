@@ -78,7 +78,7 @@ Nos caminhos que ele sempre percorre, como ao longo da cerca ou do portão, um *
 
 Grama recém-plantada ainda está criando raiz. Cachorro correndo, freando e cavando pode soltar as placas nas primeiras semanas. Mantenha o pet fora da área nas duas a três primeiras semanas e espere uns **dois meses** para liberar as brincadeiras mais pesadas. O [passo a passo do plantio]({{ '/blog/como-plantar-grama-esmeralda/' | relative_url }}) mostra como saber quando a raiz pegou.
 
-{% include cta.html titulo="Vai fazer o gramado do seu pet?" texto="Mande a metragem e o CEP. Nós calculamos a grama e o frete, e você só paga quando ela chega. Entregas a partir de 100 m²." %}
+{% include cta.html titulo="Vai fazer o gramado do seu pet?" texto="Mande a metragem e o CEP. Nós calculamos a grama e o frete, e você só paga quando ela chega. Entregas a partir de 100 m² em Sorocaba e região e de 500 m² no resto do Brasil." %}
 
 ## 5. Cuidado com adubos e produtos de jardim
 

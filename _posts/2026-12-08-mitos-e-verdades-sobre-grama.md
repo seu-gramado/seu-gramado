@@ -84,7 +84,7 @@ Quem pensa em colocar grama no terreno costuma ouvir de tudo. Que dá trabalho d
 
 **Mito.** A grama antiga e o mato competem com a nova, deixam o terreno ondulado e podem voltar a brotar no meio das placas. O certo é retirar a cobertura velha com as raízes antes de preparar o solo.
 
-{% include cta.html titulo="Pronto para ter um gramado de verdade?" texto="Nós calculamos a quantidade de placas e o frete até a sua cidade. Entregas a partir de 100 m²." %}
+{% include cta.html titulo="Pronto para ter um gramado de verdade?" texto="Nós calculamos a quantidade de placas e o frete até a sua cidade. Entregas a partir de 100 m² em Sorocaba e região e de 500 m² no resto do Brasil." %}
 
 ## Sobre custo e compra
 

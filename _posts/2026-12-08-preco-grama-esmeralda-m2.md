@@ -3,7 +3,7 @@ title: "Quanto custa a grama Esmeralda por m² em 2026 e o que muda o preço"
 seo_title: "Preço da grama esmeralda por m² em 2026, com frete e cálculo | Seu Gramado"
 description: "Veja quanto custa o m² da grama esmeralda em cada região, por que o frete muda tanto o valor final, quantas placas comprar e os sinais de que a grama barata pode sair cara."
 date: 2026-12-08 10:00:00 -0300
-atualizado: 2026-12-08
+atualizado: 2026-12-22
 etapa: fundo
 tema: preco-e-compra
 destaque: true
@@ -16,7 +16,7 @@ palavras_chave:
   - comprar grama esmeralda direto do produtor
 imagem: /midia/blog/preco-grama-esmeralda-m2.jpg
 imagem_alt: "Frente de casa com gramado de grama Esmeralda e caminho de pedras até o portão"
-resposta_rapida: "Em dezembro de 2026, anúncios de grama Esmeralda em placas vão de cerca de R$ 3,50 a R$ 5,00 o m² perto dos produtores do interior de São Paulo e passam de R$ 10 a R$ 16 o m² em cidades longe deles, sem contar o frete. Na Seu Gramado, a Esmeralda parte de R$ 4,99 o m², com pedido mínimo de 100 m², e o frete é calculado pelo seu CEP antes de você fechar. Cada m² leva 4 placas de 40 × 62,5 cm."
+resposta_rapida: "Em dezembro de 2026, anúncios de grama Esmeralda em placas vão de cerca de R$ 3,50 a R$ 5,00 o m² perto dos produtores do interior de São Paulo e passam de R$ 10 a R$ 16 o m² em cidades longe deles, sem contar o frete. Na Seu Gramado, a Esmeralda sai a partir de R$ 4,99 o m², com pedido mínimo de 100 m² em Sorocaba e região e de 500 m² no resto do Brasil, e o frete é calculado pelo seu CEP antes de você fechar. Cada m² leva 4 placas de 40 × 62,5 cm."
 pontos_chave:
   - "O frete é o que mais muda o preço final, porque grama é pesada, cerca de 20 kg por m²."
   - "Cada m² usa 4 placas de 40 × 62,5 cm. Compre de 5% a 15% a mais para os recortes."
@@ -24,7 +24,7 @@ pontos_chave:
   - "Na Seu Gramado você confere a grama na entrega e só depois paga, ou parcela em até 5x sem juros."
 faq:
   - p: "Qual o pedido mínimo da Seu Gramado?"
-    r: "Entregas a partir de **100 m²**, em qualquer cidade do Brasil. Não fazemos entrega para metragem menor. Se a sua área for menor, vale somar outro espaço da casa ou dividir o pedido com um vizinho."
+    r: "Em **Sorocaba e região**, a partir de **100 m²**. No **resto do Brasil**, a partir de **500 m²**. Se a sua área for menor, vale somar outro espaço da casa ou dividir o pedido com um vizinho."
   - p: "O frete está incluso no preço do m²?"
     r: "Não. O frete é calculado à parte pela nossa central, a partir do seu CEP e da metragem. Você recebe o **valor total, com grama e frete**, antes de fechar o pedido."
   - p: "Quais são as formas de pagamento?"
@@ -72,7 +72,7 @@ Levantamos anúncios de grama Esmeralda em placas publicados no MF Rural, site d
 
 Para quem faz orçamento de obra, a tabela SINAPI de maio de 2026 traz um custo médio nacional de **R$ 18 por m²** para grama em placas, sem plantio. É um valor de referência para obras públicas, mais alto que o preço direto do produtor.
 
-{% include figura.html src="/midia/blog/social-conheca-grama-esmeralda.jpg" alt="Arte da Seu Gramado apresentando a grama Esmeralda, a mais vendida do Brasil, que ama sol pleno, resiste ao pisoteio, tem folhas finas e macias e manutenção simples, a partir de R$ 4,99 o m²" legenda="Na Seu Gramado, a Esmeralda parte de R$ 4,99 o m² (dezembro de 2026). O frete é calculado pelo CEP." classe="retrato" %}
+{% include figura.html src="/midia/blog/social-conheca-grama-esmeralda.jpg" alt="Arte da Seu Gramado apresentando a grama Esmeralda, a mais vendida do Brasil, que ama sol pleno, resiste ao pisoteio, tem folhas finas e macias e manutenção simples, a partir de R$ 4,99 o m²" legenda="Na Seu Gramado, a Esmeralda sai a partir de R$ 4,99 o m² (dezembro de 2026). O frete é calculado pelo CEP." classe="retrato" %}
 
 ## Por que o preço muda tanto de uma cidade para outra
 
@@ -88,7 +88,7 @@ Grama em placas é um produto vivo, pesado e com prazo curto. Por isso, quatro c
 
 Com a Esmeralda a partir de R$ 4,99 o m², o valor da grama fica assim. Some o frete até a sua cidade, que nós calculamos no orçamento.
 
-| Tamanho da área | Placas (aprox.) | Valor da grama |
+| Tamanho da área | Placas (aprox.) | Valor da grama, a partir de |
 |---|---|---|
 | 100 m² | 400 | R$ 499,00 |
 | 200 m² | 800 | R$ 998,00 |
@@ -144,4 +144,4 @@ Ainda está decidindo o tipo de grama? Veja [Esmeralda ou São Carlos, qual esco
 
 ## Resumo do preço
 
-O m² da grama Esmeralda varia de cerca de R$ 3,50 perto dos produtores a mais de R$ 16 em regiões distantes, e o frete é o que mais pesa nessa diferença. Na Seu Gramado, a Esmeralda parte de R$ 4,99 o m², o pedido mínimo é de 100 m², o frete vem calculado antes de fechar e o pagamento é só na entrega. <a href="{{ '/#contato' | relative_url }}" data-orc>Peça o seu orçamento</a> e receba o valor total, com grama e frete, antes de decidir.
+O m² da grama Esmeralda varia de cerca de R$ 3,50 perto dos produtores a mais de R$ 16 em regiões distantes, e o frete é o que mais pesa nessa diferença. Na Seu Gramado, a Esmeralda sai a partir de R$ 4,99 o m², o pedido mínimo é de 100 m² em Sorocaba e região e de 500 m² no resto do Brasil, o frete vem calculado antes de fechar e o pagamento é só na entrega. <a href="{{ '/#contato' | relative_url }}" data-orc>Peça o seu orçamento</a> e receba o valor total, com grama e frete, antes de decidir.

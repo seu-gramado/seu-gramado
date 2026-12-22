@@ -89,7 +89,7 @@ O melhor horário é **de manhã cedo**. Especialistas da Universidade Estadual 
 - **Soltar o solo onde há muito pisoteio.** Em áreas que viram poça ou ficam duras, perfure o solo com um garfo de jardim para a água e o ar entrarem.
 - **Corrigir desníveis.** Uma camada fina de areia ou terra peneirada sobre as partes baixas ajuda a nivelar sem sufocar a grama.
 
-{% include cta.html titulo="Vai renovar o gramado ou começar do zero?" texto="Nós calculamos a metragem e o frete até a sua cidade. Entregas a partir de 100 m², e você só paga quando a grama chega." %}
+{% include cta.html titulo="Vai renovar o gramado ou começar do zero?" texto="Nós calculamos a metragem e o frete até a sua cidade. Entregas a partir de 100 m² em Sorocaba e região e de 500 m² no resto do Brasil, e você só paga quando a grama chega." %}
 
 ## Sinais de alerta e o que eles querem dizer
 

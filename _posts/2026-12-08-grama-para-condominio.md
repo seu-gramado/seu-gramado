@@ -30,7 +30,7 @@ faq:
   - p: "A Seu Gramado faz o plantio?"
     r: "A Seu Gramado vende e entrega a grama. O plantio fica com a equipe de jardinagem do condomínio ou com uma empresa contratada, e nós orientamos o passo a passo e combinamos a entrega no dia do plantio."
   - p: "Qual o pedido mínimo para condomínio?"
-    r: "Entregas a partir de 100 m², em todo o Brasil, com o frete calculado na negociação e pagamento na entrega depois da conferência."
+    r: "Entregas a partir de 100 m² em Sorocaba e região e de 500 m² no resto do Brasil, com o frete calculado na negociação e pagamento na entrega depois da conferência."
 desdobramento:
   - "Post para síndicos 'O jardim é o cartão de visita do condomínio'"
   - "Modelo de aviso aos moradores em arte para stories"
@@ -78,7 +78,7 @@ Orçamentos de grama só são comparáveis quando falam da mesma coisa. Peça qu
 
 Desconfie de valores muito abaixo dos outros. Grama fina ou colhida há dias sai cara depois, como mostramos nos [5 sinais de que a grama barata pode sair cara]({{ '/blog/preco-grama-esmeralda-m2/' | relative_url }}#grama-barata-demais-5-sinais-de-que-pode-sair-cara).
 
-{% include cta.html titulo="Precisa de uma proposta para o condomínio?" texto="Mande as metragens, o CEP e a data desejada. Nós montamos o orçamento por área, com grama e frete. Entregas a partir de 100 m², com pagamento na entrega." botao="Pedir proposta para o condomínio" %}
+{% include cta.html titulo="Precisa de uma proposta para o condomínio?" texto="Mande as metragens, o CEP e a data desejada. Nós montamos o orçamento por área, com grama e frete. Entregas a partir de 100 m² em Sorocaba e região e de 500 m² no resto do Brasil, com pagamento na entrega." botao="Pedir proposta para o condomínio" %}
 
 ## 5. Aprovação e calendário
 
